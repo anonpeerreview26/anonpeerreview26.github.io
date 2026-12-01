@@ -1,0 +1,1524 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d5" for="node" attr.name="venue" attr.type="double" />
+  <key id="d4" for="node" attr.name="venue" attr.type="string" />
+  <key id="d3" for="node" attr.name="year" attr.type="long" />
+  <key id="d2" for="node" attr.name="types" attr.type="string" />
+  <key id="d1" for="node" attr.name="authors" attr.type="string" />
+  <key id="d0" for="node" attr.name="node_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="#NASTYWOMEN: RECLAIMING THE TWITTERVERSE FROM MISOGYNY">
+      <data key="d0">Publication</data>
+      <data key="d1">GINA MASULLO CHEN, PAROMITA PAIN &amp; JINGLUN ZHANG</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="5_INCEL COMMUNITY_INCELS_INCEL_INCELS INVOLUNTARY">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="#SAYHERNAME: USING DIGITAL ACTIVISM TO DOCUMENT VIOLENCE AGAINST BLACK WOMEN">
+      <data key="d0">Publication</data>
+      <data key="d1">SHERRI WILLIAMS</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2016</data>
+      <data key="d4">FEMINIST MEDIA STUDIES</data>
+    </node>
+    <node id="FEEL WHAT I FEEL': MAKING DA(R)TA WITH TEEN GIRLS FOR CREATIVE ACTIVISMS ON HOW SEXUAL VIOLENCE MATTERS">
+      <data key="d0">Publication</data>
+      <data key="d1">EMMA RENOLD</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">JOURNAL OF GENDER STUDIES</data>
+    </node>
+    <node id="10_FEMINIST ACTIVISM_DIGITAL FEMINISM_DIGITAL ACTIVISM_ACTIVISM">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="WE WANT THAT FOR OURSELVES': HOW GIRLS AND YOUNG WOMEN ARE USING ICTS TO COUNTER VIOLENCE AND DEMAND THEIR RIGHTS">
+      <data key="d0">Publication</data>
+      <data key="d1">SARA BAKER</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">GENDER &amp; DEVELOPMENT</data>
+    </node>
+    <node id="4_ONLINE GENDER BASED VIOLENCE_GENDER BASED VIOLENCE_GENDER BASED VIOLENCE GBV_VIOLENCE WOMAN GIRL">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="&quot;A STALKER'S PARADISE&quot;: HOW INTIMATE PARTNER ABUSERS EXPLOIT TECHNOLOGY">
+      <data key="d0">Publication</data>
+      <data key="d1">DIANA FREED, JACKELINE PALMER, DIANA MINCHALA, KAREN LEVY, THOMAS RISTENPART &amp; NICOLA DELL</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2018</data>
+      <data key="d4">CHI CONFERENCE ON HUMAN FACTORS IN COMPUTING SYSTEMS</data>
+    </node>
+    <node id="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="&quot;I REALISED IT WAS ABOUT THEM ... NOT ME&quot;: WOMEN SPORTS JOURNALISTS AND HARASSMENT">
+      <data key="d0">Publication</data>
+      <data key="d1">TRACY EVERBACH</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="16_GENDER BASED HARASSMENT_GENDER BASED VIOLENCE_GENDER DISCRIMINATION_MASCULINITY">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="&quot;PRIVACY IS NOT FOR ME, IT'S FOR THOSE RICH WOMEN&quot;: PERFORMATIVE PRIVACY PRACTICES ON MOBILE PHONES BY WOMEN IN SOUTH ASIA">
+      <data key="d0">Publication</data>
+      <data key="d1">NITHYA SAMBASIVAN, GAREN CHECKLEY, AMNA BATOOL, NOVA AHMED, DAVID NEMER, LAURA SANELY GAYTAN-LUGO, TARA MATTHEWS, SUNNY CONSOLVO &amp; ELIZABETH CHURCHILL</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2018</data>
+      <data key="d4">USENIX SYMPOSIUM ON USABLE PRIVACY AND SECURITY (SOUPS)</data>
+    </node>
+    <node id="9_DATING APPS_DATING APP_DATING PLATFORM_DATING APPLICATION">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="&quot;REVENGE PORN&quot; REFORM: A VIEW FROM THE FRONT LINES">
+      <data key="d0">Publication</data>
+      <data key="d1">MARY ANNE FRANKS</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">FLORIDA LAW REVIEW</data>
+    </node>
+    <node id="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="A LARGE LABELED CORPUS FOR ONLINE HARASSMENT RESEARCH">
+      <data key="d0">Publication</data>
+      <data key="d1">JENNIFER GOLBECK, ZAHRA ASHKTORAB, RASHAD O BANJO, ALEXANDRA BERLINGER, SIDDHARTH BHAGWAN, CODY BUNTAIN, PAUL CHEAKALOS, ALICIA A GELLER, QUINT GERGORY, RAJESH KUMAR GNANASEKARAN, RAJA RAJAN GUNASEKARAN, KELLY M HOFFMAN, JENNY HOTTLE, VICHITA JIENJITLERT, SHIVIKA KHARE, RYAN LAU, MARIANNA J MARTINDALE, SHALMALI NAIK, HEATHER L NIXON, PIYUSH RAMACHANDRAN, KRISTINE M ROGERS, LISA ROGERS, MEGHNA SARDANA SARIN, GAURAV SHAHANE, JAYANEE THANKI, PRIYANKA VENGATARAMAN, ZIJIAN WAN &amp; DEREK MICHAEL WU</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2017</data>
+      <data key="d4">ACM WEB SCIENCE CONFERENCE</data>
+    </node>
+    <node id="3_ABUSIVE LANGUAGE_ONLINE HARASSMENT_ABUSIVE_SOCIAL MEDIUM PLATFORM">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="A MEDIA ARCHAEOLOGY OF THE CREEPSHOT">
+      <data key="d0">Publication</data>
+      <data key="d1">CHRISSY THOMPSON &amp; MARK A WOOD</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">FEMINIST MEDIA STUDIES</data>
+    </node>
+    <node id="A PARTNER IN TRAFFICKING: THE ROLE OF INTERNET TECHNOLOGIES IN THE FACILITATION OF HUMAN TRAFFICKING">
+      <data key="d0">Publication</data>
+      <data key="d1">RENATA ARRONTE</data>
+      <data key="d2">DISSERTATION/THESIS</data>
+      <data key="d3">2018</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="A SPACE FOR WOMEN: ONLINE COMMENTING FORUMS AS INDICATORS OF CIVILITY AND FEMINIST COMMUNITY-BUILDING">
+      <data key="d0">Publication</data>
+      <data key="d1">JOY JENKINS &amp; J DAVID WOLFGANG</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="TO CATCH A CATFISH: A STATUTORY SOLUTION FOR VICTIMS OF ONLINE IMPERSONATION">
+      <data key="d0">Publication</data>
+      <data key="d1">COLLEEN M KOCH</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">COLORADO LAW REVIEW</data>
+    </node>
+    <node id="A STUDY OF SEXUAL VIOLENCE IN THE DIGITAL AGE: WORKING WITH TECHNOLOGY-FACILITATED SEXUAL VIOLENCE AGAINST WOMEN WITHIN SEXUAL VIOLENCE SUPPORT SERVICES">
+      <data key="d0">Publication</data>
+      <data key="d1">FOZIHA HAMID</data>
+      <data key="d2">DISSERTATION/THESIS</data>
+      <data key="d3">2018</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="A SYSTEMATIC REVIEW OF THE CURRENT KNOWLEDGE REGARDING REVENGE PORNOGRAPHY AND NON-CONSENSUAL SHARING OF SEXUALLY EXPLICIT MEDIA">
+      <data key="d0">Publication</data>
+      <data key="d1">KATE WALKER &amp; EMMA SLEATH</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">AGGRESSION AND VIOLENT BEHAVIOR</data>
+    </node>
+    <node id="ABUSIVE AND OFFENSIVE ONLINE COMMUNICATIONS: A SCOPING REPORT">
+      <data key="d0">Publication</data>
+      <data key="d1">THE LAW COMMISSION</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2018</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="AN EXAMINATION OF NONCONSENSUAL PORNOGRAPHY WEBSITES">
+      <data key="d0">Publication</data>
+      <data key="d1">CAROLYN A UHL, KATLIN J RHYNER, CHERYL A TERRANCE &amp; NOËL R LUGO</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">FEMINISM &amp; PSYCHOLOGY</data>
+    </node>
+    <node id="AN EXAMINATION OF THE PARTNER CYBER ABUSE QUESTIONNAIRE IN A COLLEGE STUDENT SAMPLE.">
+      <data key="d0">Publication</data>
+      <data key="d1">CAITLIN WOLFORD-CLEVENGER, HEATHER ZAPOR, HOPE BRASFIELD, JENIIMARIE FEBRES, JOANNA ELMQUIST, MEAGAN J BREM, RYAN C SHOREY &amp; GREGORY L STUART</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2016</data>
+      <data key="d4">PSYCHOLOGY OF VIOLENCE</data>
+    </node>
+    <node id="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="ANALYSING ABUSIVE TEXT MESSAGES TO DETECT DIGITAL DATING ABUSE">
+      <data key="d0">Publication</data>
+      <data key="d1">TANIA ROY, JEROME MCCLENDON &amp; LARRY F HODGES</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2018</data>
+      <data key="d4">IEEE INTERNATIONAL CONFERENCE ON HEALTHCARE INFORMATICS (ICHI)</data>
+    </node>
+    <node id="ASSESS RISK OF HARASSMENT, STALKING ESCALATING TO VIOLENCE">
+      <data key="d0">Publication</data>
+      <data key="d1">CLAUDINE MCCARTHY</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">CAMPUS LEGAL ADVISOR</data>
+    </node>
+    <node id="6_CYBERSTALKING PERPETRATION_CYBER STALKING_CYBER STALKING CYBER_CYBERSTALKING VICTIMISATION">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="ATTACKS AND HARASSMENT: THE IMPACT ON FEMALE JOURNALISTS AND THEIR REPORTING">
+      <data key="d0">Publication</data>
+      <data key="d1">MICHELLE FERRIER</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2018</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="8_ONLINE HARASSMENT_HARASSMENT ONLINE_HARASSMENT_ONLINE ABUSE">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="BELL HOOKS AND CONSCIOUSNESS-RAISING: ARGUMENT FOR A FOURTH WAVE OF FEMINISM">
+      <data key="d0">Publication</data>
+      <data key="d1">KATIE BLEVINS</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="BEYOND 'REVENGE PORN': THE CONTINUUM OF IMAGE-BASED SEXUAL ABUSE">
+      <data key="d0">Publication</data>
+      <data key="d1">CLARE MCGLYNN, ERIKA RACKLEY &amp; RUTH HOUGHTON</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">FEMINIST LEGAL STUDIES</data>
+    </node>
+    <node id="BEYOND PRIVACY: BODILY INTEGRITY AS AN ALTERNATIVE FRAMEWORK FOR UNDERSTANDING NON-CONSENSUAL PORNOGRAPHY">
+      <data key="d0">Publication</data>
+      <data key="d1">PJ PATELLA-REY</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">INFORMATION, COMMUNICATION &amp; SOCIETY</data>
+    </node>
+    <node id="BEYOND THE 'SEXT': TECHNOLOGY-FACILITATED SEXUAL VIOLENCE AND HARASSMENT AGAINST ADULT WOMEN">
+      <data key="d0">Publication</data>
+      <data key="d1">NICOLA HENRY &amp; ANASTASIA POWELL</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2015</data>
+      <data key="d4">AUSTRALIAN &amp; NEW ZEALAND JOURNAL OF CRIMINOLOGY</data>
+    </node>
+    <node id="BLURRED LINES? RESPONDING TO 'SEXTING' AND GENDER-BASED VIOLENCE AMONG YOUNG PEOPLE">
+      <data key="d0">Publication</data>
+      <data key="d1">ANASTASIA POWELL &amp; NICOLA HENRY</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2014</data>
+      <data key="d4">CHILDREN AUSTRALIA</data>
+    </node>
+    <node id="BROTHERS: MALE DOMINANCE AND TECHNOLOGICAL CHANGE">
+      <data key="d0">Publication</data>
+      <data key="d1">CYNTHIA COCKBURN</data>
+      <data key="d2">BOOK</data>
+      <data key="d3">1983</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="CELEBRITY VICTIMS AND WIMPY SNOWFLAKES: USING PERSONAL NARRATIVES TO CHALLENGE DIGITALLY MEDIATED RAPE CULTURE">
+      <data key="d0">Publication</data>
+      <data key="d1">JESSICA RINGROSE &amp; KAITLYN REGEHR</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="CHARACTERISATIONS OF ONLINE HARASSMENT: COMPARING POLICIES ACROSS SOCIAL MEDIA PLATFORMS">
+      <data key="d0">Publication</data>
+      <data key="d1">JESSICA PATER, MOON K KIM, ELIZABETH D MYNATT &amp; CASEY FIESLER</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2016</data>
+      <data key="d4">INTERNATIONAL CONFERENCE ON SUPPORTING GROUP WORK</data>
+    </node>
+    <node id="COMBATING THE DIGITAL SPIRAL OF SILENCE: ACADEMIC ACTIVISTS VERSUS SOCIAL MEDIA TROLLS">
+      <data key="d0">Publication</data>
+      <data key="d1">CANDI CARTER OLSON &amp; VICTORIA LAPOE</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="CONFIGURING CONSENT: EMERGING TECHNOLOGIES, UNAUTHORISED SEXUAL IMAGES AND SEXUAL ASSAULT">
+      <data key="d0">Publication</data>
+      <data key="d1">ANASTASIA POWELL</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2010</data>
+      <data key="d4">AUSTRALIAN &amp; NEW ZEALAND JOURNAL OF CRIMINOLOGY</data>
+    </node>
+    <node id="CONTESTATION ON REDDIT, GAMERGATE, AND MOVEMENT BARRIERS">
+      <data key="d0">Publication</data>
+      <data key="d1">BERTAN BUYUKOZTURK, SHAWN GAULDEN &amp; BENJAMIN DOWD-ARROW</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">SOCIAL MOVEMENT STUDIES</data>
+    </node>
+    <node id="CORRELATES OF CYBER DATING ABUSE AMONG TEENS">
+      <data key="d0">Publication</data>
+      <data key="d1">JANINE M ZWEIG, PAMELA LACHMAN, JENNIFER YAHNER &amp; MEREDITH DANK</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2014</data>
+      <data key="d4">JOURNAL OF YOUTH AND ADOLESCENCE</data>
+    </node>
+    <node id="CRIMINALISING REVENGE PORN">
+      <data key="d0">Publication</data>
+      <data key="d1">DANIELLE KEATS CITRON &amp; MARY ANNE FRANKS</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2014</data>
+      <data key="d4">WAKE FOREST LAW REVIEW</data>
+    </node>
+    <node id="CROSSING BOUNDARIES ONLINE IN ROMANTIC RELATIONSHIPS: AN EXPLORATORY STUDY OF THE PERCEPTIONS OF IMPACT ON PARTNERS BY CYBERSTALKING OFFENDERS">
+      <data key="d0">Publication</data>
+      <data key="d1">CATHERINE D MARCUM, GEORGE E HIGGINS &amp; JASON NICHOLSON</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">DEVIANT BEHAVIOR</data>
+    </node>
+    <node id="CYBER ABUSE AND TITLE IX: A RESOURCE FOR CAMPUS SAFETY OFFICIALS">
+      <data key="d0">Publication</data>
+      <data key="d1">BREAK THE CYCLE &amp; CALCASA</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2018</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="CYBER- AND TRADITIONAL PEER VICTIMISATION: UNIQUE RELATIONSHIPS WITH ADOLESCENT WELL-BEING.">
+      <data key="d0">Publication</data>
+      <data key="d1">SARA WIGDERSON &amp; MICHAEL LYNCH</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2013</data>
+      <data key="d4">PSYCHOLOGY OF VIOLENCE</data>
+    </node>
+    <node id="CYBER DATING ABUSE: PREVALENCE, CONTEXT, AND RELATIONSHIP WITH OFFLINE DATING AGGRESSION">
+      <data key="d0">Publication</data>
+      <data key="d1">ERIKA BORRAJO, MANUEL GAMEZ-GUADIX &amp; ESTHER CALVETE</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2015</data>
+      <data key="d4">PSYCHOLOGICAL REPORTS</data>
+    </node>
+    <node id="CYBER HARM: CONCEPTS, TAXONOMY AND MEASUREMENT">
+      <data key="d0">Publication</data>
+      <data key="d1">EVA IGNATUSCHTSCHENKO, TAYLOR ROBERTS &amp; PAUL CORNISH</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2016</data>
+      <data key="d4">SSRN ELECTRONIC JOURNAL</data>
+    </node>
+    <node id="CYBER PARTNER ABUSE: A SYSTEMATIC REVIEW">
+      <data key="d0">Publication</data>
+      <data key="d1">SARAH TAYLOR &amp; YAN XIA</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">VIOLENCE AND VICTIMS</data>
+    </node>
+    <node id="CYBER SAFETY IN REMOTE ABORIGINAL COMMUNITIES: FINAL REPORT">
+      <data key="d0">Publication</data>
+      <data key="d1">ELLIE RENNIE, TYSON YUNKAPORTA &amp; INDIGO HOLCOMBE-JAMES</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2018</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="CYBER STALKING AND CYBER HARASSMENT LEGISLATION IN THE UNITED STATES: A QUALITATIVE ANALYSIS">
+      <data key="d0">Publication</data>
+      <data key="d1">STEVEN D HAZELWOOD &amp; SARAH KOON-MAGNIN</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2013</data>
+      <data key="d4">INTERNATIONAL JOURNAL OF CYBER CRIMINOLOGY</data>
+    </node>
+    <node id="CYBER VIOLENCE AGAINST WOMEN AND GIRLS">
+      <data key="d0">Publication</data>
+      <data key="d1">EIGE</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2017</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="11_ONLINE VIOLENCE WOMAN_ONLINE GENDER BASED VIOLENCE_CYBER VIOLENCE WOMAN_VIOLENCE WOMAN GIRL">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="CYBER-HARASSMENT VICTIMISATION IN PORTUGAL: PREVALENCE, FEAR AND HELP-SEEKING AMONG ADOLESCENTS">
+      <data key="d0">Publication</data>
+      <data key="d1">FILIPA PEREIRA, BRIAN H SPITZBERG &amp; MARLENE MATOS</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2016</data>
+      <data key="d4">COMPUTERS IN HUMAN BEHAVIOR</data>
+    </node>
+    <node id="CYBER-MISOGYNY: SHOULD 'REVENGE PORN' BE REGULATED IN SCOTLAND, AND IF SO, HOW?">
+      <data key="d0">Publication</data>
+      <data key="d1">RACHEL HILL</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2015</data>
+      <data key="d4">SCRIPTED</data>
+    </node>
+    <node id="CYBERSTALKING IN THE UNITED KINGDOM">
+      <data key="d0">Publication</data>
+      <data key="d1">CARSTEN MAPLE, EMMA SHORT &amp; ANTONY BROWN</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2011</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="CYBER-VIOLENCE AGAINST WOMEN">
+      <data key="d0">Publication</data>
+      <data key="d1">JESSICA WEST</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2014</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="CYBER-VIOLENCE: DIGITAL ABUSE IN THE CONTEXT OF DOMESTIC VIOLENCE">
+      <data key="d0">Publication</data>
+      <data key="d1">HADEEL AL-ALOSI</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">UNIVERSITY OF NEW SOUTH WALES LAW JOURNAL</data>
+    </node>
+    <node id="DICK PICS ON BLAST: A WOMAN'S RESISTANCE TO ONLINE SEXUAL HARASSMENT USING HUMOUR, ART AND INSTAGRAM">
+      <data key="d0">Publication</data>
+      <data key="d1">LAURA VITIS &amp; FAIRLEIGH EVELYN GILMOUR</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">CRIME, MEDIA, CULTURE: AN INTERNATIONAL JOURNAL</data>
+    </node>
+    <node id="DIGITAL DATING ABUSE MEASURES: A CRITICAL REVIEW">
+      <data key="d0">Publication</data>
+      <data key="d1">CYNTHIA BROWN &amp; KELSEY HEGARTY</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">AGGRESSION AND VIOLENT BEHAVIOR</data>
+    </node>
+    <node id="DIGITAL HARASSMENT OF WOMEN LEADERS: A REVIEW OF THE EVIDENCE">
+      <data key="d0">Publication</data>
+      <data key="d1">SOPHIE STEVENS &amp; ERIKA FRASER</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2018</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="DIGITAL PORTRAITS: PHOTO-SHARING AFTER DOMESTIC VIOLENCE">
+      <data key="d0">Publication</data>
+      <data key="d1">RACHEL CLARKE, PETER WRIGHT, MADELINE BALAAM &amp; JOHN MCCARTHY</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2013</data>
+      <data key="d4">CHI CONFERENCE ON HUMAN FACTORS IN COMPUTING SYSTEMS</data>
+    </node>
+    <node id="DIGITAL STRATEGY FOR THE SOCIAL INCLUSION OF SURVIVORS OF DOMESTIC VIOLENCE">
+      <data key="d0">Publication</data>
+      <data key="d1">AAD VAN MOORSEL, MARTIN EMMS, GEMMA RENDELL &amp; BUDI ARIEF</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2011</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="DIGITAL TECHNOLOGIES AND INTIMATE PARTNER VIOLENCE: A QUALITATIVE ANALYSIS WITH MULTIPLE STAKEHOLDERS">
+      <data key="d0">Publication</data>
+      <data key="d1">DIANA FREED, JACKELINE PALMER, DIANA MINCHALA, KAREN LEVY, THOMAS RISTENPART &amp; NICOLA DELL</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">PROCEEDINGS OF THE ACM ON HUMAN-COMPUTER INTERACTION</data>
+    </node>
+    <node id="DIGITAL TECHNOLOGIES AND THEIR ROLE IN INTIMATE PARTNER VIOLENCE">
+      <data key="d0">Publication</data>
+      <data key="d1">ROXANNE LEITÃO</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2018</data>
+      <data key="d4">CHI CONFERENCE ON HUMAN FACTORS IN COMPUTING SYSTEMS</data>
+    </node>
+    <node id="DOING IT THE HARD WAY: INVESTIGATIONS OF GENDER AND TECHNOLOGY">
+      <data key="d0">Publication</data>
+      <data key="d1">SALLY HACKER</data>
+      <data key="d2">BOOK</data>
+      <data key="d3">1990</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="DOMESTIC VIOLENCE AND INFORMATION COMMUNICATION TECHNOLOGIES">
+      <data key="d0">Publication</data>
+      <data key="d1">JILL P DIMOND, CASEY FIESLER &amp; AMY BRUCKMAN</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2011</data>
+      <data key="d4">INTERACTING WITH COMPUTERS</data>
+    </node>
+    <node id="DON'T MESS WITH MY HAPPY PLACE: UNDERSTANDING MISOGYNY IN FANDOM COMMUNITIES">
+      <data key="d0">Publication</data>
+      <data key="d1">GWENDELYN S NISBETT</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="DRINKING MALE TEARS: LANGUAGE, THE MANOSPHERE, AND NETWORKED HARASSMENT">
+      <data key="d0">Publication</data>
+      <data key="d1">ALICE E MARWICK &amp; ROBYN CAPLAN</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">FEMINIST MEDIA STUDIES</data>
+    </node>
+    <node id="ELECTRONIC FOOTPRINTS IN THE SAND: TECHNOLOGIES FOR ASSISTING DOMESTIC VIOLENCE SURVIVORS">
+      <data key="d0">Publication</data>
+      <data key="d1">MARTIN EMMS, BUDI ARIEF &amp; AAD VAN MOORSEL</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2014</data>
+      <data key="d4">PRIVACY TECHNOLOGIES AND POLICY</data>
+    </node>
+    <node id="EMBODIED HARMS: GENDER, SHAME, AND TECHNOLOGY-FACILITATED SEXUAL VIOLENCE">
+      <data key="d0">Publication</data>
+      <data key="d1">NICOLA HENRY &amp; ANASTASIA POWELL</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2015</data>
+      <data key="d4">VIOLENCE AGAINST WOMEN</data>
+    </node>
+    <node id="EXPLOITING A DYSTOPIC FUTURE TO UNSETTLE OUR PRESENT-DAY THINKING ABOUT SEXUAL VIOLENCE PREVENTION">
+      <data key="d0">Publication</data>
+      <data key="d1">RENA BIVENS</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">ADA: A JOURNAL OF GENDER, NEW MEDIA, AND TECHNOLOGY</data>
+    </node>
+    <node id="EXPLORATORY INVESTIGATION ON THEORETICAL PREDICTORS OF THE ELECTRONIC LEASH">
+      <data key="d0">Publication</data>
+      <data key="d1">CATHERINE D MARCUM, GEORGE E HIGGINS &amp; BETHANY POFF</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2016</data>
+      <data key="d4">COMPUTERS IN HUMAN BEHAVIOR</data>
+    </node>
+    <node id="EXPLORING CYBER HARRASSMENT AMONG WOMEN WHO USE SOCIAL MEDIA">
+      <data key="d0">Publication</data>
+      <data key="d1">SLOANE BURKE WINKELMAN, JODY OOMEN EARLY, ASHLEY D WALKER, LAWRENCE CHU &amp; ALICE YICK-FLANAGAN</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2015</data>
+      <data key="d4">UNIVERSAL JOURNAL OF PUBLIC HEALTH</data>
+    </node>
+    <node id="FEMINIST KILLJOYS AND WOMEN SCORNED: AN ANALYSIS OF NEWS AND COMMENTARY ON THE SEXUAL VIOLENCE ALLEGATIONS AGAINST JULIAN ASSANGE">
+      <data key="d0">Publication</data>
+      <data key="d1">CAROL HARRINGTON</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">FEMINIST CRIMINOLOGY</data>
+    </node>
+    <node id="FIFTEEN MINUTES OF UNWANTED FAME: DETECTING AND CHARACTERISING DOXING">
+      <data key="d0">Publication</data>
+      <data key="d1">PETER SNYDER, PERIWINKLE DOERFLER, CHRIS KANICH &amp; DAMON MCCOY</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2017</data>
+      <data key="d4">INTERNET MEASUREMENT CONFERENCE</data>
+    </node>
+    <node id="FIGHTING FOR RECOGNITION: ONLINE ABUSE OF WOMEN BLOGGERS IN GERMANY, SWITZERLAND, THE UNITED KINGDOM, AND THE UNITED STATES">
+      <data key="d0">Publication</data>
+      <data key="d1">STINE ECKERT</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">NEW MEDIA &amp; SOCIETY</data>
+    </node>
+    <node id="GAMERGATE: A CASE STUDY IN ONLINE HARASSMENT">
+      <data key="d0">Publication</data>
+      <data key="d1">SARAH A AGHAZADEH, ALISON BURNS, JUN CHU, HAZEL FEIGENBLATT, ELIZABETH LARIBEE, LUCY MAYNARD, AMY L M MEYERS, JESSICA L O'BRIEN &amp; LEAH RUFUS</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">ONLINE HARASSMENT</data>
+    </node>
+    <node id="GAYDAR: FACEBOOK FRIENDSHIPS EXPOSE SEXUAL ORIENTATION">
+      <data key="d0">Publication</data>
+      <data key="d1">CARTER JERNIGAN &amp; BEHRAM F T MISTREE</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2009</data>
+      <data key="d4">FIRST MONDAY</data>
+    </node>
+    <node id="GENDER-BASED HARASSMENT IN CYBERSPACE. THE CASE OF PIKARA MAGAZINE">
+      <data key="d0">Publication</data>
+      <data key="d1">ALBERTO JONAY RODRÍGUEZ-DARIAS &amp; LAURA AGUILERA-ÁVILA</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">WOMEN'S STUDIES INTERNATIONAL FORUM</data>
+    </node>
+    <node id="HAS CYBER TECHNOLOGY PRODUCED A NEW GROUP OF PEER AGGRESSORS?">
+      <data key="d0">Publication</data>
+      <data key="d1">ALLISON G DEMPSEY, MICHAEL L SULKOWSKI, JACK DEMPSEY &amp; ERIC A STORCH</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2011</data>
+      <data key="d4">CYBERPSYCHOLOGY, BEHAVIOR, AND SOCIAL NETWORKING</data>
+    </node>
+    <node id="HOW DO ICTS MEDIATE GENDER-BASED VIOLENCE IN JAMAICA?">
+      <data key="d0">Publication</data>
+      <data key="d1">DHANARAJ THAKUR</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">GENDER &amp; DEVELOPMENT</data>
+    </node>
+    <node id="IMAGE-BASED ABUSE. NATIONAL SURVEY: SUMMARY REPORT">
+      <data key="d0">Publication</data>
+      <data key="d1">ESAFETY COMMISSIONER</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2017</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="IMAGE-BASED SEXUAL ABUSE (CE)">
+      <data key="d0">Publication</data>
+      <data key="d1">CLARE MCGLYNN &amp; ERIKA RACKLEY</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">OXFORD JOURNAL OF LEGAL STUDIES</data>
+    </node>
+    <node id="INTERNET ACCESS AND USE IN DOMESTIC VIOLENCE SHELTERS: POLICY, CAPACITY, AND MANAGEMENT BARRIERS">
+      <data key="d0">Publication</data>
+      <data key="d1">LYNN WESTBROOK</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2013</data>
+      <data key="d4">JOURNAL OF SOCIAL WORK</data>
+    </node>
+    <node id="INTIMATE PARTNER VIOLENCE, TECHNOLOGY, AND STALKING">
+      <data key="d0">Publication</data>
+      <data key="d1">CYNTHIA SOUTHWORTH, JERRY FINN, SHAWNDELL DAWSON, CYNTHIA FRASER &amp; SARAH TUCKER</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2007</data>
+      <data key="d4">VIOLENCE AGAINST WOMEN</data>
+    </node>
+    <node id="INTIMATE SURVEILLANCE">
+      <data key="d0">Publication</data>
+      <data key="d1">KAREN LEVY</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2014</data>
+      <data key="d4">IDAHO LAW REVIEW</data>
+    </node>
+    <node id="KNOW HOW TO COMPLY WITH TRAINING REQUIREMENTS FOR STALKING PREVENTION, AWARENESS">
+      <data key="d0">Publication</data>
+      <data key="d1">CLAUDINE MCCARTHY</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">STUDENT AFFAIRS TODAY</data>
+    </node>
+    <node id="LAW'S EXPRESSIVE VALUE IN COMBATING CYBER GENDER HARASSMENT">
+      <data key="d0">Publication</data>
+      <data key="d1">DANIELLE KEATS CITRON</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2009</data>
+      <data key="d4">MICHIGAN LAW REVIEW</data>
+    </node>
+    <node id="LEAVE A COMMENT: CONSUMER RESPONSES TO ADVERTISING FEATURING &quot;REAL&quot; WOMEN">
+      <data key="d0">Publication</data>
+      <data key="d1">AMANDA MABRY-FLYNN &amp; SARA CHAMPLIN</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="LEGAL RESPONSES TO NON-CONSENSUAL SMARTPHONE RECORDINGS IN THE CONTEXT OF DOMESTIC AND FAMILY VIOLENCE">
+      <data key="d0">Publication</data>
+      <data key="d1">HEATHER DOUGLAS &amp; MARK BURDON</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">UNIVERSITY OF NEW SOUTH WALES LAW JOURNAL</data>
+    </node>
+    <node id="LIMITATIONS OF &quot;JUST GENDER&quot;: THE NEED FOR AN INTERSECTIONAL REFRAMING OF ONLINE HARASSMENT DISCOURSE AND RESEARCH">
+      <data key="d0">Publication</data>
+      <data key="d1">LUCY HACKWORTH</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="LOOKING OUT FOR EACH OTHER ONLINE: DIGITAL OUTREACH, EMOTIONAL SURVEILLANCE AND SAFE(R) SPACES">
+      <data key="d0">Publication</data>
+      <data key="d1">JULIE BROWNLIE</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">EMOTION, SPACE AND SOCIETY</data>
+    </node>
+    <node id="MAINSTREAMING MISOGYNY: THE BEGINNING OF THE END AND THE END OF THE BEGINNING IN GAMERGATE COVERAGE">
+      <data key="d0">Publication</data>
+      <data key="d1">DAVID NIEBORG &amp; MAXWELL FOXMAN</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="MEASURING PAKASTANI WOMEN'S EXPERIENCES OF ONLINE VIOLENCE">
+      <data key="d0">Publication</data>
+      <data key="d1">DIGITAL RIGHTS FOUNDATION</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2017</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="MEASURING THE IMPACT OF TECHNOLOGY ON COUPLE RELATIONSHIPS: THE DEVELOPMENT OF THE TECHNOLOGY AND INTIMATE RELATIONSHIP ASSESSMENT">
+      <data key="d0">Publication</data>
+      <data key="d1">EMILY C CAMPBELL &amp; CHRISTINE E MURRAY</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2015</data>
+      <data key="d4">JOURNAL OF COUPLE &amp; RELATIONSHIP THERAPY</data>
+    </node>
+    <node id="MEDIATED MISOGYNOIR: INTERSECTING RACE AND GENDER IN ONLINE HARASSMENT">
+      <data key="d0">Publication</data>
+      <data key="d1">STEPHANIE MADDEN, MELISSA JANOSKE, ROWENA BRIONES WINKLER &amp; AMANDA NELL EDGAR</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="MICROPHONE SMART DEVICE FINGERPRINTING FROM VIDEO RECORDINGS: PROJECT AVICAO - AUTHORS AND VICTIMS IDENTIFICATION OF CHILD ABUSE ONLINE.">
+      <data key="d0">Publication</data>
+      <data key="d1">P FERRARA &amp; L BESLAY</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2018</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="MISOGYNISTIC TWEET DETECTION: MODELLING CNN WITH SMALL DATASETS">
+      <data key="d0">Publication</data>
+      <data key="d1">MD ABUL BASHAR, RICHI NAYAK, NICOLAS SUZOR &amp; BRIDGET WEIR</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2018</data>
+      <data key="d4">AUSTRALASIAN DATA MINING CONFERENCE</data>
+    </node>
+    <node id="MISOGYNY IN THE 2016 U.S. PRESIDENTIAL ELECTION">
+      <data key="d0">Publication</data>
+      <data key="d1">DUSTIN HARP</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="MOBILE PHONES, GENDER?BASED VIOLENCE, AND DISTRUST IN STATE SERVICES: CASE STUDIES FROM SOLOMON ISLANDS AND PAPUA NEW GUINEA">
+      <data key="d0">Publication</data>
+      <data key="d1">STEPHANIE KETTERER HOBBIS</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">ASIA PACIFIC VIEWPOINT</data>
+    </node>
+    <node id="MODELLING OF AGENT-BASED COMPLEX NETWORK UNDER CYBER-VIOLENCE">
+      <data key="d0">Publication</data>
+      <data key="d1">CHUANCHAO HUANG, BIN HU, GUOYIN JIANG &amp; RUIXIAN YANG</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2016</data>
+      <data key="d4">PHYSICA A: STATISTICAL MECHANICS AND ITS APPLICATIONS</data>
+    </node>
+    <node id="MORE THAN 'REVENGE PORN': IMAGE-BASED SEXUAL ABUSE AND THE REFORM OF IRISH LAW">
+      <data key="d0">Publication</data>
+      <data key="d1">CLARE MCGLYNN &amp; ERIKA RACKLEY</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">IRISH PROBATION JOURNAL</data>
+    </node>
+    <node id="MORE THAN REVENGE: ADDRESSING THE HARMS OF REVENGE PORNOGRAPHY">
+      <data key="d0">Publication</data>
+      <data key="d1">ASHER FLYNN, NICOLA HENRY &amp; ANASTASIA POWELL</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2016</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="NATTERING ON THE NET: WOMEN, POWER AND CYBERSPACE: NATTERING ON THE INTERNET">
+      <data key="d0">Publication</data>
+      <data key="d1">DALE SPENDER</data>
+      <data key="d2">BOOK</data>
+      <data key="d3">1995</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="NATURE AND PREVALENCE OF CYBER VIOLENCE AGAINST WOMEN AND GIRLS">
+      <data key="d0">Publication</data>
+      <data key="d1">ERIKA FRASER &amp; LAURA MARTINEAU-SEARLE</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2018</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="NETWORKED INDIVIDUALS, GENDERED VIOLENCE: A LITERATURE REVIEW OF CYBERVIOLENCE">
+      <data key="d0">Publication</data>
+      <data key="d1">EMMA LOUISE BACKE, PAMELA LILLESTON &amp; JENNIFER MCCLEARY-SILLS</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">VIOLENCE AND GENDER</data>
+    </node>
+    <node id="NEW DIRECTIONS FOR PREVENTING DATING VIOLENCE IN ADOLESCENCE: THE STUDY OF GENDER MODELS">
+      <data key="d0">Publication</data>
+      <data key="d1">CHIARA SANTORO, BELÉN MARTÍNEZ-FERRER, CARMEN MONREAL GIMENO &amp; GONZALO MUSITU</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">FRONTIERS IN PSYCHOLOGY</data>
+    </node>
+    <node id="NEW TECHNOLOGIES, UNAUTHORISED VISUAL IMAGES AND SEXUAL ASSAULT">
+      <data key="d0">Publication</data>
+      <data key="d1">ANASTASIA POWELL</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2009</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="NO VENGEANCE FOR 'REVENGE PORN' VICTIMS: UNRAVELING WHY THIS LATEST FEMALE-CENTRIC, INTIMATE-PARTNER OFFENSE IS STILL LEGAL, AND WHY WE SHOULD CRIMINALISE IT">
+      <data key="d0">Publication</data>
+      <data key="d1">SARAH BLOOM</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2016</data>
+      <data key="d4">FORDHAM URBAN LAW JOURNAL</data>
+    </node>
+    <node id="NOT JUST 'REVENGE PORNOGRAPHY': AUSTRALIANS' EXPERIENCES OF IMAGE-BASED ABUSE">
+      <data key="d0">Publication</data>
+      <data key="d1">NICOLA HENRY, ANASTASIA POWELL &amp; ASHER FLYNN</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2018</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="ON MISOGYNOIR: CITATION, ERASURE, AND PLAGIARISM">
+      <data key="d0">Publication</data>
+      <data key="d1">MOYA BAILEY</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">FEMINIST MEDIA STUDIES</data>
+    </node>
+    <node id="ONLINE ABUSE OF FEMINISTS AS AN EMERGING FORM OF VIOLENCE AGAINST WOMEN AND GIRLS">
+      <data key="d0">Publication</data>
+      <data key="d1">RUTH LEWIS, MICHAEL ROWE &amp; CLARE WIPER</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2016</data>
+      <data key="d4">BRITISH JOURNAL OF CRIMINOLOGY</data>
+    </node>
+    <node id="ONLINE FEMINIST PRACTICE, PARTICIPATORY ACTIVISM AND PUBLIC POLICIES AGAINST GENDER-BASED VIOLENCE IN SPAIN">
+      <data key="d0">Publication</data>
+      <data key="d1">SONIA NÚÑEZ PUENTE, DIANA FERNÁNDEZ ROMERO &amp; SUSANA VÁZQUEZ CUPEIRO</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">FEMINIST THEORY</data>
+    </node>
+    <node id="ONLINE HARASSMENT AND CONTENT MODERATION: THE CASE OF BLOCKLISTS">
+      <data key="d0">Publication</data>
+      <data key="d1">SHAGUN JHAVER, SUCHETA GHOSHAL, AMY BRUCKMAN &amp; ERIC GILBERT</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">ACM TRANSACTIONS ON COMPUTER-HUMAN INTERACTION</data>
+    </node>
+    <node id="ONLINE HARASSMENT, DIGITAL ABUSE, AND CYBERSTALKING IN AMERICA">
+      <data key="d0">Publication</data>
+      <data key="d1">AMANDA LENHART, MICHELE L YBARRA, KATHRYN ZICKUHR &amp; MYESHIA PRICE-FEENEY</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2016</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="PATTERNS OF CYBER HARASSMENT AND PERPETRATION AMONG COLLEGE STUDENTS IN THE UNITED STATES: A TEST OF ROUTINE ACTIVITIES THEORY">
+      <data key="d0">Publication</data>
+      <data key="d1">S ELIZABETH WICK, CRAIG NAGOSHI, RANDY BASHAM, CATHELEEN JORDAN, YOUN KYOUNG KIM, ANH PHUONG NGUYEN &amp; PETER LEHMANN</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">INTERNATIONAL JOURNAL OF CYBER CRIMINOLOGY</data>
+    </node>
+    <node id="PERSPECTIVES AND POLICIES ON THE DIGITAL SAFETY OF VULNERABLE COMMUNITIES">
+      <data key="d0">Publication</data>
+      <data key="d1">DILLON ROSEEN &amp; SPANDANA SINGH</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2018</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="POLICING IMAGE-BASED SEXUAL ABUSE: STAKEHOLDER PERSPECTIVES">
+      <data key="d0">Publication</data>
+      <data key="d1">NICOLA HENRY, ASHER FLYNN &amp; ANASTASIA POWELL</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">POLICE PRACTICE AND RESEARCH</data>
+    </node>
+    <node id="POLICING TECHNOLOGY-FACILITATED SEXUAL VIOLENCE AGAINST ADULT VICTIMS: POLICE AND SERVICE SECTOR PERSPECTIVES">
+      <data key="d0">Publication</data>
+      <data key="d1">ANASTASIA POWELL &amp; NICOLA HENRY</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">POLICING AND SOCIETY</data>
+    </node>
+    <node id="POTENTIAL FOR SOCIAL MEDIA TO CHALLENGE GENDER-BASED VIOLENCE IN INDIA: A QUANTITATIVE ANALYSIS OF TWITTER USE">
+      <data key="d0">Publication</data>
+      <data key="d1">TILLY A GURMAN, CATHERINE NICHOLS &amp; ELYSSA S GREENBERG</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">GENDER &amp; DEVELOPMENT</data>
+    </node>
+    <node id="PREVALENCE AND CORRELATES OF THE PERPETRATION OF CYBER DATING ABUSE AMONG EARLY ADOLESCENTS">
+      <data key="d0">Publication</data>
+      <data key="d1">MELISSA PESKIN, CHRISTINE MARKHAM, ROSS SHEGOG, JEFF R TEMPLE, ELIZABETH R BAUMLER, ROBERT C ADDY, BELINDA HERNANDEZ, PAULA CUCCARO, EFRAT K GABAY, MELANIE THIEL &amp; SUSAN TORTOLERO EMERY</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">JOURNAL OF YOUTH AND ADOLESCENCE</data>
+    </node>
+    <node id="PRIVATE SECURITY COMPANIES AND DOMESTIC VIOLENCE: A WELCOME NEW DEVELOPMENT?">
+      <data key="d0">Publication</data>
+      <data key="d1">DIARMAID HARKIN &amp; KATE FITZ-GIBBON</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">CRIMINOLOGY &amp; CRIMINAL JUSTICE</data>
+    </node>
+    <node id="PROSPECTIVE PREDICTORS OF TECHNOLOGY-BASED SEXUAL COERCION BY COLLEGE MALES.">
+      <data key="d0">Publication</data>
+      <data key="d1">MARTIE THOMPSON &amp; DEIDRA J MORRISON</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2013</data>
+      <data key="d4">PSYCHOLOGY OF VIOLENCE</data>
+    </node>
+    <node id="PSYCHOLOGICAL ABUSE IN THE CONTEXT OF SOCIAL MEDIA">
+      <data key="d0">Publication</data>
+      <data key="d1">VICTORIA L STEPHENSON, BRITTANY M WICKHAM &amp; NICOLE M CAPEZZA</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">VIOLENCE AND GENDER</data>
+    </node>
+    <node id="RECHARGE: WOMEN'S TECHNOLOGY SAFETY, LEGAL RESOURCES, RESEARCH &amp; TRAINING">
+      <data key="d0">Publication</data>
+      <data key="d1">DELANIE WOODLOCK</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2015</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="14_TECHNOLOGY FACILITATED GENDER BASED VIOLENCE_FACILITATED GENDER BASED VIOLENCE_GENDER BASED VIOLENCE_FACILITATED GENDER BASED VIOLENCE TFGBV">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="REMOTE CONTROL">
+      <data key="d0">Publication</data>
+      <data key="d1">DELANIE WOODLOCK</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2015</data>
+      <data key="d4">DVRCV ADVOCATE</data>
+    </node>
+    <node id="REPORT OF THE SPECIAL RAPPORTEUR ON VIOLENCE AGAINST WOMEN, ITS CAUSES AND CONSEQUENCES ON ONLINE VIOLENCE AGAINST WOMEN AND GIRLS FROM A HUMAN RIGHTS PERSPECTIVE">
+      <data key="d0">Publication</data>
+      <data key="d1">UN</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2018</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="RESISTING RAPE CULTURE IN DIGITAL SOCIETY">
+      <data key="d0">Publication</data>
+      <data key="d1">ANASTASIA POWELL &amp; LISA SUGIURA</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">THE ROUTLEDGE INTERNATIONAL HANDBOOK OF VIOLENCE STUDIES</data>
+    </node>
+    <node id="RESPONDING TO VIOLENCE AGAINST WOMEN AND GIRLS IN THE CYBER AGE">
+      <data key="d0">Publication</data>
+      <data key="d1">SHAHANOOR CHOWDHURY</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2016</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="REVENGE PORN AND MENTAL HEALTH: A QUALITATIVE ANALYSIS OF THE MENTAL HEALTH EFFECTS OF REVENGE PORN ON FEMALE SURVIVORS">
+      <data key="d0">Publication</data>
+      <data key="d1">SAMANTHA BATES</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">FEMINIST CRIMINOLOGY</data>
+    </node>
+    <node id="ROMANTIC PARTNER MONITORING AFTER BREAKUPS: ATTACHMENT, DEPENDENCE, DISTRESS, AND POST-DISSOLUTION ONLINE SURVEILLANCE VIA SOCIAL NETWORKING SITES">
+      <data key="d0">Publication</data>
+      <data key="d1">JESSE FOX &amp; ROBERT S TOKUNAGA</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2015</data>
+      <data key="d4">CYBERPSYCHOLOGY, BEHAVIOR, AND SOCIAL NETWORKING</data>
+    </node>
+    <node id="SECONDLOOK: PARTICIPATORY DESIGN PROCESS TO CREATE A PHONE APP THAT DETECTS DIGITAL DATING ABUSE">
+      <data key="d0">Publication</data>
+      <data key="d1">TANIA ROY, LARRY F HODGES, SHAUNDRA BRYANT DAILY &amp; JEROME MCCLENDON</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2016</data>
+      <data key="d4">IEEE INTERNATIONAL CONFERENCE ON HEALTHCARE INFORMATICS (ICHI)</data>
+    </node>
+    <node id="SECURITY AND PRIVACY EXPERIENCES AND PRACTICES OF SURVIVORS OF INTIMATE PARTNER ABUSE">
+      <data key="d0">Publication</data>
+      <data key="d1">TARA MATTHEWS, KATHLEEN O'LEARY, ANNA TURNER, MANYA SLEEPER, JILL PALZKILL WOELFER, MARTIN SHELTON, CORI MANTHORNE, ELIZABETH CHURCHILL &amp; SUNNY CONSOLVO</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">IEEE SECURITY &amp; PRIVACY</data>
+    </node>
+    <node id="SEDUCTIVE EVENTS: A CRITICAL EXAMINATION OF YOUTH SEXTING">
+      <data key="d0">Publication</data>
+      <data key="d1">KAREN HOLT</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">JOURNAL OF QUALITATIVE CRIMINAL JUSTICE &amp; CRIMINOLOGY</data>
+    </node>
+    <node id="SENSIBLE PRIVACY: HOW WE CAN PROTECT DOMESTIC VIOLENCE SURVIVORS WITHOUT FACILITATING MISUSE">
+      <data key="d0">Publication</data>
+      <data key="d1">BUDI ARIEF, KOVILA COOPAMOOTOO, MARTIN EMMS &amp; AAD VAN MOORSEL</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2014</data>
+      <data key="d4">WORKSHOP ON PRIVACY IN THE ELECTRONIC SOCIETY</data>
+    </node>
+    <node id="SEX &amp; SURVEILLANCE: GENDER, PRIVACY &amp; THE SEXUALISATION OF POWER IN PRISON">
+      <data key="d0">Publication</data>
+      <data key="d1">TERESA A MILLER</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2000</data>
+      <data key="d4">GEORGE MASON UNIVERSITY CIVIL RIGHTS LAW JOURNAL</data>
+    </node>
+    <node id="SEXTORTION IN THE FAR EAST">
+      <data key="d0">Publication</data>
+      <data key="d1">RYAN FLORES, AKIRA URANO, NORIAKI HAYASHI, LION GU, PHILIPPE LIN &amp; JOEY COSTOYA</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2015</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="SEXTORTION: CYBERSECURITY, TEENAGERS, AND REMOTE SEXUAL ASSAULT">
+      <data key="d0">Publication</data>
+      <data key="d1">BENJAMIN WITTES, CODY POPLIN, QUINTA JURECIC &amp; CLARA SPERA</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2016</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="SEXUAL PRIVACY">
+      <data key="d0">Publication</data>
+      <data key="d1">DANIELLE KEATS CITRON</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">YALE LAW REVIEW</data>
+    </node>
+    <node id="SEXUAL VIOLENCE IN A DIGITAL AGE">
+      <data key="d0">Publication</data>
+      <data key="d1">ANASTASIA POWELL &amp; NICOLA HENRY</data>
+      <data key="d2">BOOK</data>
+      <data key="d3">2017</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="SEXUAL VIOLENCE IN THE DIGITAL AGE: THE SCOPE AND LIMITS OF CRIMINAL LAW">
+      <data key="d0">Publication</data>
+      <data key="d1">NICOLA HENRY &amp; ANASTASIA POWELL</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2016</data>
+      <data key="d4">SOCIAL &amp; LEGAL STUDIES</data>
+    </node>
+    <node id="SPOUSE-BUSTING: INTIMACY, ADULTERY, AND SURVEILLANCE TECHNOLOGY">
+      <data key="d0">Publication</data>
+      <data key="d1">MELISSA GREGG</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2013</data>
+      <data key="d4">SURVEILLANCE &amp; SOCIETY</data>
+    </node>
+    <node id="SPYING INC.">
+      <data key="d0">Publication</data>
+      <data key="d1">DANIELLE KEATS CITRON</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2015</data>
+      <data key="d4">WASHINGTON AND LEE LAW REVIEW</data>
+    </node>
+    <node id="12_STALKERWARE_ANTI STALKING_PRIVACY_SURVEILLANCE">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="STORIES FROM SURVIVORS: PRIVACY &amp; SECURITY PRACTICES WHEN COPING WITH INTIMATE PARTNER ABUSE">
+      <data key="d0">Publication</data>
+      <data key="d1">TARA MATTHEWS, KATHLEEN O'LEARY, ANNA TURNER, MANYA SLEEPER, JILL PALZKILL WOELFER, MARTIN SHELTON, CORI MANTHORNE, ELIZABETH CHURCHILL &amp; SUNNY CONSOLVO</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2017</data>
+      <data key="d4">CHI CONFERENCE ON HUMAN FACTORS IN COMPUTING SYSTEMS</data>
+    </node>
+    <node id="SUBMISSION OF THE CITIZEN LAB TO THE UNITED NATIONS SPECIAL RAPPORTEUR ON VIOLENCE AGAINST WOMEN, ITS CAUSES AND CONSEQUENCES">
+      <data key="d0">Publication</data>
+      <data key="d1">RONALD DEIBERT, LEX GILL, TAMIR ISRAEL, CHELSEY LEGGE, IRENE POETRANTO &amp; AMITPAL SINGH</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2017</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="SURVIVING A CYBERSTALKER: HOW TO PREVENT AND SURVIVE CYBERABUSE AND STALKING">
+      <data key="d0">Publication</data>
+      <data key="d1">ALEXIS MOORE</data>
+      <data key="d2">BOOK</data>
+      <data key="d3">2017</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="TACKLING DOMESTIC ABUSE IN A DIGITAL AGE A RECOMMENDATIONS REPORT ON ONLINE ABUSE BY THE ALL-PARTY PARLIAMENTARY GROUP ON DOMESTIC VIOLENCE">
+      <data key="d0">Publication</data>
+      <data key="d1">LUCY HADLEY</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2017</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="TECH VS ABUSE- RESEARCH FINDINGS">
+      <data key="d0">Publication</data>
+      <data key="d1">SNOOK, CHAYN &amp; SAFELIVES</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2017</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="TECHNOLOGY FACILITATED COERCIVE CONTROL: DOMESTIC VIOLENCE AND THE COMPETING ROLES OF DIGITAL MEDIA PLATFORMS">
+      <data key="d0">Publication</data>
+      <data key="d1">MOLLY DRAGIEWICZ, JEAN BURGESS, ARIADNA MATAMOROS FERNANDEZ, MICHAEL SALTER, NICOLAS SUZOR, DELANIE WOODLOCK &amp; BRIDGET HARRIS</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">FEMINIST MEDIA STUDIES</data>
+    </node>
+    <node id="TECHNOLOGY-BASED ABUSE: INTIMATE PARTNER VIOLENCE AND THE USE OF INFORMATION COMMUNICATION TECHNOLOGIES">
+      <data key="d0">Publication</data>
+      <data key="d1">MEGAN LINDSAY BROWN, LAUREN REED &amp; JILL THERESA MESSING</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="TECHNOLOGY-FACILITATED COERCIVE CONTROL: THE ROUTLEDGE INTERNATIONAL HANDBOOK OF VIOLENCE STUDIES">
+      <data key="d0">Publication</data>
+      <data key="d1">MOLLY DRAGIEWICZ, DELANIE WOODLOCK, BRIDGET HARRIS &amp; CLAIRE REID</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">TECHNOLOGY-FACILITATED COERCIVE CONTROL</data>
+    </node>
+    <node id="TECHNOLOGY-FACILITATED GENDER-BASED VIOLENCE: WHAT IS IT, AND HOW DO WE MEASURE IT">
+      <data key="d0">Publication</data>
+      <data key="d1">ICRW</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2018</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="TECHNOLOGY-FACILITATED SEXUAL VIOLENCE: A LITERATURE REVIEW OF EMPIRICAL RESEARCH">
+      <data key="d0">Publication</data>
+      <data key="d1">NICOLA HENRY &amp; ANASTASIA POWELL</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">TRAUMA, VIOLENCE, &amp; ABUSE</data>
+    </node>
+    <node id="THE ABUSE OF TECHNOLOGY IN DOMESTIC VIOLENCE AND STALKING">
+      <data key="d0">Publication</data>
+      <data key="d1">DELANIE WOODLOCK</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">VIOLENCE AGAINST WOMEN</data>
+    </node>
+    <node id="THE CYBER AGGRESSION IN RELATIONSHIPS SCALE: A NEW MULTIDIMENSIONAL MEASURE OF TECHNOLOGY-BASED INTIMATE PARTNER AGGRESSION">
+      <data key="d0">Publication</data>
+      <data key="d1">LAURA E WATKINS, ROSALITA C MALDONADO &amp; DAVID DILILLO</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">ASSESSMENT</data>
+    </node>
+    <node id="THE DEVELOPMENT AND VALIDATION OF THE CYBER DATING ABUSE QUESTIONNAIRE AMONG YOUNG COUPLES">
+      <data key="d0">Publication</data>
+      <data key="d1">ERIKA BORRAJO, MANUEL GAMEZ-GUADIX, NOEMÍ PEREDA &amp; ESTHER CALVETE</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2015</data>
+      <data key="d4">COMPUTERS IN HUMAN BEHAVIOR</data>
+    </node>
+    <node id="THE GENDER-TECHNOLOGY DIVIDE OR PERCEPTIONS OF NON-USE?">
+      <data key="d0">Publication</data>
+      <data key="d1">NEHA KUMAR</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2015</data>
+      <data key="d4">FIRST MONDAY</data>
+    </node>
+    <node id="THE GLOBAL ANTI-STREET HARASSMENT MOVEMENT: DIGITALLY-ENABLED FEMINIST ACTIVISM">
+      <data key="d0">Publication</data>
+      <data key="d1">KAREN DESBOROUGH</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="THE INTERSECTION BETWEEN INTIMATE PARTNER ABUSE, TECHNOLOGY, AND CYBERCRIME: EXAMINING THE VIRTUAL ENEMY">
+      <data key="d0">Publication</data>
+      <data key="d1">JORDANA N NAVARRO, SHELLY CLEVENGER &amp; CATHERINE D MARCUM</data>
+      <data key="d2">BOOK</data>
+      <data key="d3">2016</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="THE LONGITUDINAL IMPACT OF AN INTERNET SAFETY DECISION AID FOR ABUSED WOMEN">
+      <data key="d0">Publication</data>
+      <data key="d1">NANCY GLASS, NANCY PERRIN, GINGER C HANSON, TINA BLOOM, JILL THERESA MESSING, AMBER S CLOUGH, JACQUELYN C CAMPBELL, ANDREA C GIELEN, JAMES CASE &amp; KAREN B EDEN</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">AMERICAN JOURNAL OF PREVENTIVE MEDICINE</data>
+    </node>
+    <node id="THE PERSISTENCE OF MISOGYNY: FROM THE STREETS, TO OUR SCREENS, TO THE WHITE HOUSE">
+      <data key="d0">Publication</data>
+      <data key="d1">JACQUELINE RYAN VICKERY &amp; TRACY EVERBACH</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="THE PLEASURES AND PERILS OF TECHNOLOGY IN INTIMATE RELATIONSHIPS">
+      <data key="d0">Publication</data>
+      <data key="d1">CHRISTINE E MURRAY &amp; EMILY C CAMPBELL</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2015</data>
+      <data key="d4">JOURNAL OF COUPLE &amp; RELATIONSHIP THERAPY</data>
+    </node>
+    <node id="THE RATE OF CYBER DATING ABUSE AMONG TEENS AND HOW IT RELATES TO OTHER FORMS OF TEEN DATING VIOLENCE">
+      <data key="d0">Publication</data>
+      <data key="d1">JANINE M ZWEIG, MEREDITH DANK, JENNIFER YAHNER &amp; PAMELA LACHMAN</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2013</data>
+      <data key="d4">JOURNAL OF YOUTH AND ADOLESCENCE</data>
+    </node>
+    <node id="THE ROLE OF DOMINANCE, CYBER AGGRESSION PERPETRATION, AND GENDER ON EMERGING ADULTS' PERPETRATION OF INTIMATE PARTNER VIOLENCE.">
+      <data key="d0">Publication</data>
+      <data key="d1">MELISSA P SCHNURR, DUHITA MAHATMYA &amp; RICHARD A BASCHE</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2013</data>
+      <data key="d4">PSYCHOLOGY OF VIOLENCE</data>
+    </node>
+    <node id="THE ROLE OF TECHNOLOGY IN YOUTH HARASSMENT VICTIMISATION">
+      <data key="d0">Publication</data>
+      <data key="d1">KIMBERLY MITCHELL, LISA JONES, HEATHER TURNER, DARA BLACHMAN-DEMNER &amp; KRISTEN KRACKE</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2016</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="THE SPYWARE USED IN INTIMATE PARTNER VIOLENCE">
+      <data key="d0">Publication</data>
+      <data key="d1">RAHUL CHATTERJEE, PERIWINKLE DOERFLER, HADAS ORGAD, SAM HAVRON, JACKELINE PALMER, DIANA FREED, KAREN LEVY, NICOLA DELL, DAMON MCCOY &amp; THOMAS RISTENPART</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2018</data>
+      <data key="d4">IEEE SYMPOSIUM ON SECURITY AND PRIVACY (SP)</data>
+    </node>
+    <node id="THE USE OF MISOGYNISTIC TERMS ON TWITTER">
+      <data key="d0">Publication</data>
+      <data key="d1">DEMOS</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2016</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="THE VARIETIES OF FEMINIST COUNTERSPEECH IN THE MISOGYNISTIC ONLINE WORLD">
+      <data key="d0">Publication</data>
+      <data key="d1">SCOTT R STROUD &amp; WILLIAM COX</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="THEORETICAL ANALYSIS OF CYBER-INTERPERSONAL VIOLENCE VICTIMISATION AND OFFENDING USING CYBER-ROUTINE ACTIVITIES THEORY">
+      <data key="d0">Publication</data>
+      <data key="d1">KYUNG-SHICK CHOI &amp; JIN R LEE</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">COMPUTERS IN HUMAN BEHAVIOR</data>
+    </node>
+    <node id="THIS ISN'T NEW: GENDER, PUBLICS, AND THE INTERNET">
+      <data key="d0">Publication</data>
+      <data key="d1">JACQUELINE RYAN VICKERY</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="TOXICTWITTER: VIOLENCE AND ABUSE AGAINST WOMEN ONLINE">
+      <data key="d0">Publication</data>
+      <data key="d1">AMNESTY GLOBAL</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2017</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="TROLLBUSTERS: FIGHTING ONLINE HARASSMENT OF WOMEN JOURNALISTS">
+      <data key="d0">Publication</data>
+      <data key="d1">MICHELLE FERRIER &amp; NISHA GARUD-PATKAR</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="TWITTER WARS: HOW THE KENTUCKY GENERAL ASSEMBLY AND COURTS SHOULD STRIKE BACK AGAINST VIRTUAL VICTIM-BLAMING IN SEXUAL ASSAULT CASES">
+      <data key="d0">Publication</data>
+      <data key="d1">JOHN SLACK</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">LOUISVILLE LAW REVIEW</data>
+    </node>
+    <node id="UK-BASED POLICE OFFICERS' PERCEPTIONS OF, AND ROLE IN INVESTIGATING, CYBER-HARASSMENT AS A CRIME">
+      <data key="d0">Publication</data>
+      <data key="d1">CATHERINE M MILLMAN, BELINDA WINDER &amp; MARK D GRIFFITHS</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2017</data>
+      <data key="d4">INTERNATIONAL JOURNAL OF TECHNOETHICS</data>
+    </node>
+    <node id="UNDERSTANDING ROMANCE FRAUD: INSIGHTS FROM DOMESTIC VIOLENCE RESEARCH">
+      <data key="d0">Publication</data>
+      <data key="d1">CASSANDRA CROSS, MOLLY DRAGIEWICZ &amp; KELLY RICHARDS</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">THE BRITISH JOURNAL OF CRIMINOLOGY</data>
+    </node>
+    <node id="UNDERSTANDING SOCIAL MEDIA DISCLOSURES OF SEXUAL ABUSE THROUGH THE LENSES OF SUPPORT SEEKING AND ANONYMITY">
+      <data key="d0">Publication</data>
+      <data key="d1">NAZANIN ANDALIBI, OLIVER L HAIMSON, MUNMUN DE CHODHURY &amp; ANDREA FORTE</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2016</data>
+      <data key="d4">CHI CONFERENCE ON HUMAN FACTORS IN COMPUTING SYSTEMS</data>
+    </node>
+    <node id="UNEASY ACCESS: PRIVACY FOR WOMEN IN A FREE SOCIETY">
+      <data key="d0">Publication</data>
+      <data key="d1">ANITA L ALLEN</data>
+      <data key="d2">BOOK</data>
+      <data key="d3">1988</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="UNPOPULAR PRIVACY: WHAT MUST WE HIDE? (STUDIES IN FEMINIST PHILOSOPHY)">
+      <data key="d0">Publication</data>
+      <data key="d1">ANITA L ALLEN</data>
+      <data key="d2">BOOK</data>
+      <data key="d3">2011</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="UNSOLICITED DICK PICS: EROTICA, EXHIBITIONISM OR ENTITLEMENT?">
+      <data key="d0">Publication</data>
+      <data key="d1">REBECCA M HAYES &amp; MOLLY DRAGIEWICZ</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">WOMENS STUDIES INTERNATIONAL FORUM</data>
+    </node>
+    <node id="UPSKIRTING: A STATUTORY ANALYSIS OF LEGISLATIVE RESPONSES TO VIDEO VOYEURISM 10 YEARS DOWN THE ROAD">
+      <data key="d0">Publication</data>
+      <data key="d1">WESLEY MCCANN, AMELIE PEDNEAULT, MARY K STOHR &amp; CRAIG HEMMENS</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">CRIMINAL JUSTICE REVIEW</data>
+    </node>
+    <node id="VIOLENCE AGAINST WOMEN: AN EU-WIDE SURVEY. MAIN RESULTS REPORT 2014">
+      <data key="d0">Publication</data>
+      <data key="d1">EUROPEAN UNION AGENCY FOR FUNDAMENTAL RIGHTS</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2014</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="DOMESTIC VIOLENCE IN THE DIGITAL AGE: TOWARDS THE CREATION OF A COMPREHENSIVE CYBERSTALKING STATUTE">
+      <data key="d0">Publication</data>
+      <data key="d1">AILY SHIMIZU</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2013</data>
+      <data key="d4">BERKELEY JOURNAL OF GENDER, LAW &amp; JUSTICE</data>
+    </node>
+    <node id="VIOLENCE OR PLEASURE? SURVEILLANCE AND THE (NON-)CONSENSUAL UPSKIRT">
+      <data key="d0">Publication</data>
+      <data key="d1">JULIA CHAN</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">PORN STUDIES</data>
+    </node>
+    <node id="VIRTUALISED VIOLENCE AND ANONYMOUS JURIES: UNPACKING STEUBENVILLE'S &quot;BIG RED&quot; SEXUAL ASSAULT CASE AND THE ROLE OF SOCIAL MEDIA">
+      <data key="d0">Publication</data>
+      <data key="d1">JORDAN FAIRBAIRN &amp; DALE SPENCER</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">FEMINIST CRIMINOLOGY</data>
+    </node>
+    <node id="VULNERABLE AND ONLINE: FANDOM'S CASE FOR STRONGER PRIVACY NORMS AND TOOLS">
+      <data key="d0">Publication</data>
+      <data key="d1">BRIANNA DYM &amp; CASEY FIESLER</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2018</data>
+      <data key="d4">CONFERENCE ON COMPUTER-SUPPORTED COOPERATIVE WORK AND SOCIAL COMPUTING</data>
+    </node>
+    <node id="WHAT CAN WE DO ABOUT MEDIATED MISOGYNY?">
+      <data key="d0">Publication</data>
+      <data key="d1">JACQUELINE RYAN VICKERY, TRACY EVERBACH, LINDSAY BLACKWELL, MARY ANNE FRANKS, BARBARA FRIEDMAN, SHEILA GIBBONS, TARLETON GILLESPIE &amp; ADRIENNE MASSANARI</data>
+      <data key="d2">BOOK CHAPTER</data>
+      <data key="d3">2018</data>
+      <data key="d4">MEDIATING MISOGYNY: GENDER, TECHNOLOGY, AND HARASSMENT</data>
+    </node>
+    <node id="WHAT WORKS TO PREVENT CYBER VIOLENCE AGAINST WOMEN AND GIRLS">
+      <data key="d0">Publication</data>
+      <data key="d1">BECKY FAITH &amp; ERIKA FRASER</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2018</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="WHY PRIVACY ISN'T EVERYTHING: FEMINIST REFLECTIONS ON PERSONAL ACCOUNTABILITY (FEMINIST CONSTRUCTIONS)">
+      <data key="d0">Publication</data>
+      <data key="d1">ANITA L ALLEN</data>
+      <data key="d2">BOOK</data>
+      <data key="d3">2003</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="WOMEN AND ONLINE VIOLENCE IN KENYA">
+      <data key="d0">Publication</data>
+      <data key="d1">NASUBO ONGOMA &amp; TESS WANDIA</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2018</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="WOMEN SCHOLARS' EXPERIENCES WITH ONLINE HARASSMENT AND ABUSE: SELF-PROTECTION, RESISTANCE, ACCEPTANCE, AND SELF-BLAME">
+      <data key="d0">Publication</data>
+      <data key="d1">GEORGE VELETSIANOS, SHANDELL HOULDEN, JAIGRIS HODSON &amp; CHANDELL GOSSE</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">2018</data>
+      <data key="d4">NEW MEDIA &amp; SOCIETY</data>
+    </node>
+    <node id="WOMEN'S SAFETY IN PUBLIC SPACES: EXAMINING THE EFFICACY OF PANIC BUTTONS IN NEW DELHI">
+      <data key="d0">Publication</data>
+      <data key="d1">NAVEENA KARUSALA &amp; NEHA KUMAR</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2017</data>
+      <data key="d4">CHI CONFERENCE ON HUMAN FACTORS IN COMPUTING SYSTEMS</data>
+    </node>
+    <node id="WORKPLACE HARASSMENT THROUGH ICT">
+      <data key="d0">Publication</data>
+      <data key="d1">AGNES OWUATO ODONGO &amp; GIDEON CHERUIYOT RONO</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2017</data>
+      <data key="d4">INTERNATIONAL CONFERENCE ON THEORY AND PRACTICE OF ELECTRONIC GOVERNANCE</data>
+    </node>
+    <node id="THE DARK SIDE OF EMPLOYEE EMAIL">
+      <data key="d0">Publication</data>
+      <data key="d1">JANICE C SIPIOR &amp; BURKE T WARD</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">1999</data>
+      <data key="d4">COMMUNICATIONS OF THE ACM</data>
+    </node>
+    <node id="ERFARINGER MED DIGITALE KRENKELSER I NORGE - KUN">
+      <data key="d0">Publication</data>
+      <data key="d1">HELGA EGGEBO, LINDIS SLOAN &amp; MARI HELENDATTER AARBAKKE</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2016</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="IS INFORMATION ENOUGH? EGOVERNMENT AND THE INFORMATION RESPONSE FOR WOMEN EXPERIENCING DOMESTIC VIOLENCE">
+      <data key="d0">Publication</data>
+      <data key="d1">NADINE WATHEN &amp; SANDRA MCKEOWN</data>
+      <data key="d2">CONFERENCE PAPER</data>
+      <data key="d3">2013</data>
+      <data key="d4">PROCEEDINGS OF THE ANNUAL CONFERENCE OF CAIS / ACTES DU CONGRÈS ANNUEL DE L'ACSI</data>
+    </node>
+    <node id="TECHNOLOGY-FACILITATED STALKING: FINDINGS AND RESOURCES FROM THE SMARTSAFE PROJECT">
+      <data key="d0">Publication</data>
+      <data key="d1">DELANIE WOODLOCK</data>
+      <data key="d2">REPORT</data>
+      <data key="d3">2014</data>
+      <data key="d5">nan</data>
+    </node>
+    <node id="TRUE THREATS OF COERCIVE CONTROL: STALKING COMMUNICATIONS, COUNTERMAN V. COLOURADO, AND THE FIRST AMENDMENT">
+      <data key="d0">Publication</data>
+      <data key="d1">MYRON MINN-THU-AYE</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">1998</data>
+      <data key="d4">SETON HALL LAW REVIEW</data>
+    </node>
+    <edge source="#NASTYWOMEN: RECLAIMING THE TWITTERVERSE FROM MISOGYNY" target="5_INCEL COMMUNITY_INCELS_INCEL_INCELS INVOLUNTARY" />
+    <edge source="5_INCEL COMMUNITY_INCELS_INCEL_INCELS INVOLUNTARY" target="DRINKING MALE TEARS: LANGUAGE, THE MANOSPHERE, AND NETWORKED HARASSMENT" />
+    <edge source="5_INCEL COMMUNITY_INCELS_INCEL_INCELS INVOLUNTARY" target="MISOGYNY IN THE 2016 U.S. PRESIDENTIAL ELECTION" />
+    <edge source="5_INCEL COMMUNITY_INCELS_INCEL_INCELS INVOLUNTARY" target="ON MISOGYNOIR: CITATION, ERASURE, AND PLAGIARISM" />
+    <edge source="5_INCEL COMMUNITY_INCELS_INCEL_INCELS INVOLUNTARY" target="THE PERSISTENCE OF MISOGYNY: FROM THE STREETS, TO OUR SCREENS, TO THE WHITE HOUSE" />
+    <edge source="5_INCEL COMMUNITY_INCELS_INCEL_INCELS INVOLUNTARY" target="THE USE OF MISOGYNISTIC TERMS ON TWITTER" />
+    <edge source="5_INCEL COMMUNITY_INCELS_INCEL_INCELS INVOLUNTARY" target="WHAT CAN WE DO ABOUT MEDIATED MISOGYNY?" />
+    <edge source="FEEL WHAT I FEEL': MAKING DA(R)TA WITH TEEN GIRLS FOR CREATIVE ACTIVISMS ON HOW SEXUAL VIOLENCE MATTERS" target="10_FEMINIST ACTIVISM_DIGITAL FEMINISM_DIGITAL ACTIVISM_ACTIVISM" />
+    <edge source="10_FEMINIST ACTIVISM_DIGITAL FEMINISM_DIGITAL ACTIVISM_ACTIVISM" target="BELL HOOKS AND CONSCIOUSNESS-RAISING: ARGUMENT FOR A FOURTH WAVE OF FEMINISM" />
+    <edge source="10_FEMINIST ACTIVISM_DIGITAL FEMINISM_DIGITAL ACTIVISM_ACTIVISM" target="CELEBRITY VICTIMS AND WIMPY SNOWFLAKES: USING PERSONAL NARRATIVES TO CHALLENGE DIGITALLY MEDIATED RAPE CULTURE" />
+    <edge source="10_FEMINIST ACTIVISM_DIGITAL FEMINISM_DIGITAL ACTIVISM_ACTIVISM" target="ONLINE FEMINIST PRACTICE, PARTICIPATORY ACTIVISM AND PUBLIC POLICIES AGAINST GENDER-BASED VIOLENCE IN SPAIN" />
+    <edge source="10_FEMINIST ACTIVISM_DIGITAL FEMINISM_DIGITAL ACTIVISM_ACTIVISM" target="RESISTING RAPE CULTURE IN DIGITAL SOCIETY" />
+    <edge source="10_FEMINIST ACTIVISM_DIGITAL FEMINISM_DIGITAL ACTIVISM_ACTIVISM" target="THE GLOBAL ANTI-STREET HARASSMENT MOVEMENT: DIGITALLY-ENABLED FEMINIST ACTIVISM" />
+    <edge source="WE WANT THAT FOR OURSELVES': HOW GIRLS AND YOUNG WOMEN ARE USING ICTS TO COUNTER VIOLENCE AND DEMAND THEIR RIGHTS" target="4_ONLINE GENDER BASED VIOLENCE_GENDER BASED VIOLENCE_GENDER BASED VIOLENCE GBV_VIOLENCE WOMAN GIRL" />
+    <edge source="4_ONLINE GENDER BASED VIOLENCE_GENDER BASED VIOLENCE_GENDER BASED VIOLENCE GBV_VIOLENCE WOMAN GIRL" target="HOW DO ICTS MEDIATE GENDER-BASED VIOLENCE IN JAMAICA?" />
+    <edge source="4_ONLINE GENDER BASED VIOLENCE_GENDER BASED VIOLENCE_GENDER BASED VIOLENCE GBV_VIOLENCE WOMAN GIRL" target="MOBILE PHONES, GENDER?BASED VIOLENCE, AND DISTRUST IN STATE SERVICES: CASE STUDIES FROM SOLOMON ISLANDS AND PAPUA NEW GUINEA" />
+    <edge source="4_ONLINE GENDER BASED VIOLENCE_GENDER BASED VIOLENCE_GENDER BASED VIOLENCE GBV_VIOLENCE WOMAN GIRL" target="NETWORKED INDIVIDUALS, GENDERED VIOLENCE: A LITERATURE REVIEW OF CYBERVIOLENCE" />
+    <edge source="4_ONLINE GENDER BASED VIOLENCE_GENDER BASED VIOLENCE_GENDER BASED VIOLENCE GBV_VIOLENCE WOMAN GIRL" target="POTENTIAL FOR SOCIAL MEDIA TO CHALLENGE GENDER-BASED VIOLENCE IN INDIA: A QUANTITATIVE ANALYSIS OF TWITTER USE" />
+    <edge source="4_ONLINE GENDER BASED VIOLENCE_GENDER BASED VIOLENCE_GENDER BASED VIOLENCE GBV_VIOLENCE WOMAN GIRL" target="IS INFORMATION ENOUGH? EGOVERNMENT AND THE INFORMATION RESPONSE FOR WOMEN EXPERIENCING DOMESTIC VIOLENCE" />
+    <edge source="&quot;A STALKER'S PARADISE&quot;: HOW INTIMATE PARTNER ABUSERS EXPLOIT TECHNOLOGY" target="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="CYBER HARM: CONCEPTS, TAXONOMY AND MEASUREMENT" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="CYBER PARTNER ABUSE: A SYSTEMATIC REVIEW" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="CYBER SAFETY IN REMOTE ABORIGINAL COMMUNITIES: FINAL REPORT" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="DIGITAL STRATEGY FOR THE SOCIAL INCLUSION OF SURVIVORS OF DOMESTIC VIOLENCE" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="DIGITAL TECHNOLOGIES AND INTIMATE PARTNER VIOLENCE: A QUALITATIVE ANALYSIS WITH MULTIPLE STAKEHOLDERS" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="DIGITAL TECHNOLOGIES AND THEIR ROLE IN INTIMATE PARTNER VIOLENCE" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="DOMESTIC VIOLENCE AND INFORMATION COMMUNICATION TECHNOLOGIES" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="ELECTRONIC FOOTPRINTS IN THE SAND: TECHNOLOGIES FOR ASSISTING DOMESTIC VIOLENCE SURVIVORS" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="INTERNET ACCESS AND USE IN DOMESTIC VIOLENCE SHELTERS: POLICY, CAPACITY, AND MANAGEMENT BARRIERS" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="LEGAL RESPONSES TO NON-CONSENSUAL SMARTPHONE RECORDINGS IN THE CONTEXT OF DOMESTIC AND FAMILY VIOLENCE" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="MICROPHONE SMART DEVICE FINGERPRINTING FROM VIDEO RECORDINGS: PROJECT AVICAO - AUTHORS AND VICTIMS IDENTIFICATION OF CHILD ABUSE ONLINE." />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="PERSPECTIVES AND POLICIES ON THE DIGITAL SAFETY OF VULNERABLE COMMUNITIES" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="PRIVATE SECURITY COMPANIES AND DOMESTIC VIOLENCE: A WELCOME NEW DEVELOPMENT?" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="REMOTE CONTROL" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="SECURITY AND PRIVACY EXPERIENCES AND PRACTICES OF SURVIVORS OF INTIMATE PARTNER ABUSE" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="SENSIBLE PRIVACY: HOW WE CAN PROTECT DOMESTIC VIOLENCE SURVIVORS WITHOUT FACILITATING MISUSE" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="STORIES FROM SURVIVORS: PRIVACY &amp; SECURITY PRACTICES WHEN COPING WITH INTIMATE PARTNER ABUSE" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="TECH VS ABUSE- RESEARCH FINDINGS" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="TECHNOLOGY FACILITATED COERCIVE CONTROL: DOMESTIC VIOLENCE AND THE COMPETING ROLES OF DIGITAL MEDIA PLATFORMS" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="TECHNOLOGY-BASED ABUSE: INTIMATE PARTNER VIOLENCE AND THE USE OF INFORMATION COMMUNICATION TECHNOLOGIES" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="TECHNOLOGY-FACILITATED COERCIVE CONTROL: THE ROUTLEDGE INTERNATIONAL HANDBOOK OF VIOLENCE STUDIES" />
+    <edge source="1_INTIMATE PARTNER VIOLENCE_TECHNOLOGY FACILITATED ABUSE_DOMESTIC FAMILY VIOLENCE_DOMESTIC VIOLENCE" target="THE LONGITUDINAL IMPACT OF AN INTERNET SAFETY DECISION AID FOR ABUSED WOMEN" />
+    <edge source="&quot;I REALISED IT WAS ABOUT THEM ... NOT ME&quot;: WOMEN SPORTS JOURNALISTS AND HARASSMENT" target="16_GENDER BASED HARASSMENT_GENDER BASED VIOLENCE_GENDER DISCRIMINATION_MASCULINITY" />
+    <edge source="16_GENDER BASED HARASSMENT_GENDER BASED VIOLENCE_GENDER DISCRIMINATION_MASCULINITY" target="GAMERGATE: A CASE STUDY IN ONLINE HARASSMENT" />
+    <edge source="16_GENDER BASED HARASSMENT_GENDER BASED VIOLENCE_GENDER DISCRIMINATION_MASCULINITY" target="MAINSTREAMING MISOGYNY: THE BEGINNING OF THE END AND THE END OF THE BEGINNING IN GAMERGATE COVERAGE" />
+    <edge source="&quot;PRIVACY IS NOT FOR ME, IT'S FOR THOSE RICH WOMEN&quot;: PERFORMATIVE PRIVACY PRACTICES ON MOBILE PHONES BY WOMEN IN SOUTH ASIA" target="9_DATING APPS_DATING APP_DATING PLATFORM_DATING APPLICATION" />
+    <edge source="9_DATING APPS_DATING APP_DATING PLATFORM_DATING APPLICATION" target="INTIMATE SURVEILLANCE" />
+    <edge source="9_DATING APPS_DATING APP_DATING PLATFORM_DATING APPLICATION" target="SPOUSE-BUSTING: INTIMACY, ADULTERY, AND SURVEILLANCE TECHNOLOGY" />
+    <edge source="9_DATING APPS_DATING APP_DATING PLATFORM_DATING APPLICATION" target="UNDERSTANDING ROMANCE FRAUD: INSIGHTS FROM DOMESTIC VIOLENCE RESEARCH" />
+    <edge source="9_DATING APPS_DATING APP_DATING PLATFORM_DATING APPLICATION" target="UNEASY ACCESS: PRIVACY FOR WOMEN IN A FREE SOCIETY" />
+    <edge source="9_DATING APPS_DATING APP_DATING PLATFORM_DATING APPLICATION" target="UNPOPULAR PRIVACY: WHAT MUST WE HIDE? (STUDIES IN FEMINIST PHILOSOPHY)" />
+    <edge source="&quot;REVENGE PORN&quot; REFORM: A VIEW FROM THE FRONT LINES" target="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="A MEDIA ARCHAEOLOGY OF THE CREEPSHOT" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="TO CATCH A CATFISH: A STATUTORY SOLUTION FOR VICTIMS OF ONLINE IMPERSONATION" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="A SYSTEMATIC REVIEW OF THE CURRENT KNOWLEDGE REGARDING REVENGE PORNOGRAPHY AND NON-CONSENSUAL SHARING OF SEXUALLY EXPLICIT MEDIA" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="AN EXAMINATION OF NONCONSENSUAL PORNOGRAPHY WEBSITES" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="BEYOND 'REVENGE PORN': THE CONTINUUM OF IMAGE-BASED SEXUAL ABUSE" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="BEYOND PRIVACY: BODILY INTEGRITY AS AN ALTERNATIVE FRAMEWORK FOR UNDERSTANDING NON-CONSENSUAL PORNOGRAPHY" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="BEYOND THE 'SEXT': TECHNOLOGY-FACILITATED SEXUAL VIOLENCE AND HARASSMENT AGAINST ADULT WOMEN" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="BLURRED LINES? RESPONDING TO 'SEXTING' AND GENDER-BASED VIOLENCE AMONG YOUNG PEOPLE" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="CRIMINALISING REVENGE PORN" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="CYBER-MISOGYNY: SHOULD 'REVENGE PORN' BE REGULATED IN SCOTLAND, AND IF SO, HOW?" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="IMAGE-BASED ABUSE. NATIONAL SURVEY: SUMMARY REPORT" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="IMAGE-BASED SEXUAL ABUSE (CE)" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="MORE THAN 'REVENGE PORN': IMAGE-BASED SEXUAL ABUSE AND THE REFORM OF IRISH LAW" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="MORE THAN REVENGE: ADDRESSING THE HARMS OF REVENGE PORNOGRAPHY" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="NEW TECHNOLOGIES, UNAUTHORISED VISUAL IMAGES AND SEXUAL ASSAULT" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="NO VENGEANCE FOR 'REVENGE PORN' VICTIMS: UNRAVELING WHY THIS LATEST FEMALE-CENTRIC, INTIMATE-PARTNER OFFENSE IS STILL LEGAL, AND WHY WE SHOULD CRIMINALISE IT" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="NOT JUST 'REVENGE PORNOGRAPHY': AUSTRALIANS' EXPERIENCES OF IMAGE-BASED ABUSE" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="POLICING IMAGE-BASED SEXUAL ABUSE: STAKEHOLDER PERSPECTIVES" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="PROSPECTIVE PREDICTORS OF TECHNOLOGY-BASED SEXUAL COERCION BY COLLEGE MALES." />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="REVENGE PORN AND MENTAL HEALTH: A QUALITATIVE ANALYSIS OF THE MENTAL HEALTH EFFECTS OF REVENGE PORN ON FEMALE SURVIVORS" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="SEDUCTIVE EVENTS: A CRITICAL EXAMINATION OF YOUTH SEXTING" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="SEX &amp; SURVEILLANCE: GENDER, PRIVACY &amp; THE SEXUALISATION OF POWER IN PRISON" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="SEXTORTION IN THE FAR EAST" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="SEXTORTION: CYBERSECURITY, TEENAGERS, AND REMOTE SEXUAL ASSAULT" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="SEXUAL PRIVACY" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="SEXUAL VIOLENCE IN THE DIGITAL AGE: THE SCOPE AND LIMITS OF CRIMINAL LAW" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="UNSOLICITED DICK PICS: EROTICA, EXHIBITIONISM OR ENTITLEMENT?" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="UPSKIRTING: A STATUTORY ANALYSIS OF LEGISLATIVE RESPONSES TO VIDEO VOYEURISM 10 YEARS DOWN THE ROAD" />
+    <edge source="0_IMAGE BASED SEXUAL ABUSE_BASED SEXUAL ABUSE_SEXUAL ABUSE_TECHNOLOGY FACILITATED SEXUAL VIOLENCE" target="VIOLENCE OR PLEASURE? SURVEILLANCE AND THE (NON-)CONSENSUAL UPSKIRT" />
+    <edge source="A LARGE LABELED CORPUS FOR ONLINE HARASSMENT RESEARCH" target="3_ABUSIVE LANGUAGE_ONLINE HARASSMENT_ABUSIVE_SOCIAL MEDIUM PLATFORM" />
+    <edge source="3_ABUSIVE LANGUAGE_ONLINE HARASSMENT_ABUSIVE_SOCIAL MEDIUM PLATFORM" target="ANALYSING ABUSIVE TEXT MESSAGES TO DETECT DIGITAL DATING ABUSE" />
+    <edge source="3_ABUSIVE LANGUAGE_ONLINE HARASSMENT_ABUSIVE_SOCIAL MEDIUM PLATFORM" target="LEAVE A COMMENT: CONSUMER RESPONSES TO ADVERTISING FEATURING &quot;REAL&quot; WOMEN" />
+    <edge source="3_ABUSIVE LANGUAGE_ONLINE HARASSMENT_ABUSIVE_SOCIAL MEDIUM PLATFORM" target="MISOGYNISTIC TWEET DETECTION: MODELLING CNN WITH SMALL DATASETS" />
+    <edge source="3_ABUSIVE LANGUAGE_ONLINE HARASSMENT_ABUSIVE_SOCIAL MEDIUM PLATFORM" target="MODELLING OF AGENT-BASED COMPLEX NETWORK UNDER CYBER-VIOLENCE" />
+    <edge source="A SPACE FOR WOMEN: ONLINE COMMENTING FORUMS AS INDICATORS OF CIVILITY AND FEMINIST COMMUNITY-BUILDING" target="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="CHARACTERISATIONS OF ONLINE HARASSMENT: COMPARING POLICIES ACROSS SOCIAL MEDIA PLATFORMS" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="DICK PICS ON BLAST: A WOMAN'S RESISTANCE TO ONLINE SEXUAL HARASSMENT USING HUMOUR, ART AND INSTAGRAM" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="DIGITAL HARASSMENT OF WOMEN LEADERS: A REVIEW OF THE EVIDENCE" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="EXPLORING CYBER HARRASSMENT AMONG WOMEN WHO USE SOCIAL MEDIA" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="FIGHTING FOR RECOGNITION: ONLINE ABUSE OF WOMEN BLOGGERS IN GERMANY, SWITZERLAND, THE UNITED KINGDOM, AND THE UNITED STATES" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="GENDER-BASED HARASSMENT IN CYBERSPACE. THE CASE OF PIKARA MAGAZINE" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="LAW'S EXPRESSIVE VALUE IN COMBATING CYBER GENDER HARASSMENT" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="LIMITATIONS OF &quot;JUST GENDER&quot;: THE NEED FOR AN INTERSECTIONAL REFRAMING OF ONLINE HARASSMENT DISCOURSE AND RESEARCH" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="MEDIATED MISOGYNOIR: INTERSECTING RACE AND GENDER IN ONLINE HARASSMENT" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="ONLINE ABUSE OF FEMINISTS AS AN EMERGING FORM OF VIOLENCE AGAINST WOMEN AND GIRLS" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="ONLINE HARASSMENT AND CONTENT MODERATION: THE CASE OF BLOCKLISTS" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="POLICING TECHNOLOGY-FACILITATED SEXUAL VIOLENCE AGAINST ADULT VICTIMS: POLICE AND SERVICE SECTOR PERSPECTIVES" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="THE VARIETIES OF FEMINIST COUNTERSPEECH IN THE MISOGYNISTIC ONLINE WORLD" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="THIS ISN'T NEW: GENDER, PUBLICS, AND THE INTERNET" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="TOXICTWITTER: VIOLENCE AND ABUSE AGAINST WOMEN ONLINE" />
+    <edge source="7_ONLINE SEXUAL HARASSMENT_HARASSMENT ONLINE_ONLINE HARASSMENT_HARASSMENT SOCIAL" target="WORKPLACE HARASSMENT THROUGH ICT" />
+    <edge source="AN EXAMINATION OF THE PARTNER CYBER ABUSE QUESTIONNAIRE IN A COLLEGE STUDENT SAMPLE." target="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="CORRELATES OF CYBER DATING ABUSE AMONG TEENS" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="CROSSING BOUNDARIES ONLINE IN ROMANTIC RELATIONSHIPS: AN EXPLORATORY STUDY OF THE PERCEPTIONS OF IMPACT ON PARTNERS BY CYBERSTALKING OFFENDERS" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="CYBER- AND TRADITIONAL PEER VICTIMISATION: UNIQUE RELATIONSHIPS WITH ADOLESCENT WELL-BEING." />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="CYBER DATING ABUSE: PREVALENCE, CONTEXT, AND RELATIONSHIP WITH OFFLINE DATING AGGRESSION" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="CYBER-HARASSMENT VICTIMISATION IN PORTUGAL: PREVALENCE, FEAR AND HELP-SEEKING AMONG ADOLESCENTS" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="DIGITAL DATING ABUSE MEASURES: A CRITICAL REVIEW" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="EXPLORATORY INVESTIGATION ON THEORETICAL PREDICTORS OF THE ELECTRONIC LEASH" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="GAYDAR: FACEBOOK FRIENDSHIPS EXPOSE SEXUAL ORIENTATION" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="HAS CYBER TECHNOLOGY PRODUCED A NEW GROUP OF PEER AGGRESSORS?" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="MEASURING THE IMPACT OF TECHNOLOGY ON COUPLE RELATIONSHIPS: THE DEVELOPMENT OF THE TECHNOLOGY AND INTIMATE RELATIONSHIP ASSESSMENT" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="NEW DIRECTIONS FOR PREVENTING DATING VIOLENCE IN ADOLESCENCE: THE STUDY OF GENDER MODELS" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="PREVALENCE AND CORRELATES OF THE PERPETRATION OF CYBER DATING ABUSE AMONG EARLY ADOLESCENTS" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="PSYCHOLOGICAL ABUSE IN THE CONTEXT OF SOCIAL MEDIA" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="ROMANTIC PARTNER MONITORING AFTER BREAKUPS: ATTACHMENT, DEPENDENCE, DISTRESS, AND POST-DISSOLUTION ONLINE SURVEILLANCE VIA SOCIAL NETWORKING SITES" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="THE CYBER AGGRESSION IN RELATIONSHIPS SCALE: A NEW MULTIDIMENSIONAL MEASURE OF TECHNOLOGY-BASED INTIMATE PARTNER AGGRESSION" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="THE DEVELOPMENT AND VALIDATION OF THE CYBER DATING ABUSE QUESTIONNAIRE AMONG YOUNG COUPLES" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="THE PLEASURES AND PERILS OF TECHNOLOGY IN INTIMATE RELATIONSHIPS" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="THE RATE OF CYBER DATING ABUSE AMONG TEENS AND HOW IT RELATES TO OTHER FORMS OF TEEN DATING VIOLENCE" />
+    <edge source="2_CYBER DATING ABUSE_DATING ABUSE_CYBER DATING_DATING VIOLENCE" target="THE ROLE OF DOMINANCE, CYBER AGGRESSION PERPETRATION, AND GENDER ON EMERGING ADULTS' PERPETRATION OF INTIMATE PARTNER VIOLENCE." />
+    <edge source="ASSESS RISK OF HARASSMENT, STALKING ESCALATING TO VIOLENCE" target="6_CYBERSTALKING PERPETRATION_CYBER STALKING_CYBER STALKING CYBER_CYBERSTALKING VICTIMISATION" />
+    <edge source="6_CYBERSTALKING PERPETRATION_CYBER STALKING_CYBER STALKING CYBER_CYBERSTALKING VICTIMISATION" target="CYBER STALKING AND CYBER HARASSMENT LEGISLATION IN THE UNITED STATES: A QUALITATIVE ANALYSIS" />
+    <edge source="6_CYBERSTALKING PERPETRATION_CYBER STALKING_CYBER STALKING CYBER_CYBERSTALKING VICTIMISATION" target="CYBERSTALKING IN THE UNITED KINGDOM" />
+    <edge source="6_CYBERSTALKING PERPETRATION_CYBER STALKING_CYBER STALKING CYBER_CYBERSTALKING VICTIMISATION" target="INTIMATE PARTNER VIOLENCE, TECHNOLOGY, AND STALKING" />
+    <edge source="6_CYBERSTALKING PERPETRATION_CYBER STALKING_CYBER STALKING CYBER_CYBERSTALKING VICTIMISATION" target="KNOW HOW TO COMPLY WITH TRAINING REQUIREMENTS FOR STALKING PREVENTION, AWARENESS" />
+    <edge source="6_CYBERSTALKING PERPETRATION_CYBER STALKING_CYBER STALKING CYBER_CYBERSTALKING VICTIMISATION" target="PATTERNS OF CYBER HARASSMENT AND PERPETRATION AMONG COLLEGE STUDENTS IN THE UNITED STATES: A TEST OF ROUTINE ACTIVITIES THEORY" />
+    <edge source="6_CYBERSTALKING PERPETRATION_CYBER STALKING_CYBER STALKING CYBER_CYBERSTALKING VICTIMISATION" target="SURVIVING A CYBERSTALKER: HOW TO PREVENT AND SURVIVE CYBERABUSE AND STALKING" />
+    <edge source="6_CYBERSTALKING PERPETRATION_CYBER STALKING_CYBER STALKING CYBER_CYBERSTALKING VICTIMISATION" target="THE ABUSE OF TECHNOLOGY IN DOMESTIC VIOLENCE AND STALKING" />
+    <edge source="6_CYBERSTALKING PERPETRATION_CYBER STALKING_CYBER STALKING CYBER_CYBERSTALKING VICTIMISATION" target="THE ROLE OF TECHNOLOGY IN YOUTH HARASSMENT VICTIMISATION" />
+    <edge source="6_CYBERSTALKING PERPETRATION_CYBER STALKING_CYBER STALKING CYBER_CYBERSTALKING VICTIMISATION" target="THEORETICAL ANALYSIS OF CYBER-INTERPERSONAL VIOLENCE VICTIMISATION AND OFFENDING USING CYBER-ROUTINE ACTIVITIES THEORY" />
+    <edge source="6_CYBERSTALKING PERPETRATION_CYBER STALKING_CYBER STALKING CYBER_CYBERSTALKING VICTIMISATION" target="UK-BASED POLICE OFFICERS' PERCEPTIONS OF, AND ROLE IN INVESTIGATING, CYBER-HARASSMENT AS A CRIME" />
+    <edge source="6_CYBERSTALKING PERPETRATION_CYBER STALKING_CYBER STALKING CYBER_CYBERSTALKING VICTIMISATION" target="TRUE THREATS OF COERCIVE CONTROL: STALKING COMMUNICATIONS, COUNTERMAN V. COLOURADO, AND THE FIRST AMENDMENT" />
+    <edge source="ATTACKS AND HARASSMENT: THE IMPACT ON FEMALE JOURNALISTS AND THEIR REPORTING" target="8_ONLINE HARASSMENT_HARASSMENT ONLINE_HARASSMENT_ONLINE ABUSE" />
+    <edge source="8_ONLINE HARASSMENT_HARASSMENT ONLINE_HARASSMENT_ONLINE ABUSE" target="COMBATING THE DIGITAL SPIRAL OF SILENCE: ACADEMIC ACTIVISTS VERSUS SOCIAL MEDIA TROLLS" />
+    <edge source="8_ONLINE HARASSMENT_HARASSMENT ONLINE_HARASSMENT_ONLINE ABUSE" target="TROLLBUSTERS: FIGHTING ONLINE HARASSMENT OF WOMEN JOURNALISTS" />
+    <edge source="8_ONLINE HARASSMENT_HARASSMENT ONLINE_HARASSMENT_ONLINE ABUSE" target="WOMEN SCHOLARS' EXPERIENCES WITH ONLINE HARASSMENT AND ABUSE: SELF-PROTECTION, RESISTANCE, ACCEPTANCE, AND SELF-BLAME" />
+    <edge source="CYBER VIOLENCE AGAINST WOMEN AND GIRLS" target="11_ONLINE VIOLENCE WOMAN_ONLINE GENDER BASED VIOLENCE_CYBER VIOLENCE WOMAN_VIOLENCE WOMAN GIRL" />
+    <edge source="11_ONLINE VIOLENCE WOMAN_ONLINE GENDER BASED VIOLENCE_CYBER VIOLENCE WOMAN_VIOLENCE WOMAN GIRL" target="CYBER-VIOLENCE AGAINST WOMEN" />
+    <edge source="11_ONLINE VIOLENCE WOMAN_ONLINE GENDER BASED VIOLENCE_CYBER VIOLENCE WOMAN_VIOLENCE WOMAN GIRL" target="MEASURING PAKASTANI WOMEN'S EXPERIENCES OF ONLINE VIOLENCE" />
+    <edge source="11_ONLINE VIOLENCE WOMAN_ONLINE GENDER BASED VIOLENCE_CYBER VIOLENCE WOMAN_VIOLENCE WOMAN GIRL" target="NATURE AND PREVALENCE OF CYBER VIOLENCE AGAINST WOMEN AND GIRLS" />
+    <edge source="11_ONLINE VIOLENCE WOMAN_ONLINE GENDER BASED VIOLENCE_CYBER VIOLENCE WOMAN_VIOLENCE WOMAN GIRL" target="REPORT OF THE SPECIAL RAPPORTEUR ON VIOLENCE AGAINST WOMEN, ITS CAUSES AND CONSEQUENCES ON ONLINE VIOLENCE AGAINST WOMEN AND GIRLS FROM A HUMAN RIGHTS PERSPECTIVE" />
+    <edge source="11_ONLINE VIOLENCE WOMAN_ONLINE GENDER BASED VIOLENCE_CYBER VIOLENCE WOMAN_VIOLENCE WOMAN GIRL" target="RESPONDING TO VIOLENCE AGAINST WOMEN AND GIRLS IN THE CYBER AGE" />
+    <edge source="11_ONLINE VIOLENCE WOMAN_ONLINE GENDER BASED VIOLENCE_CYBER VIOLENCE WOMAN_VIOLENCE WOMAN GIRL" target="VIOLENCE AGAINST WOMEN: AN EU-WIDE SURVEY. MAIN RESULTS REPORT 2014" />
+    <edge source="11_ONLINE VIOLENCE WOMAN_ONLINE GENDER BASED VIOLENCE_CYBER VIOLENCE WOMAN_VIOLENCE WOMAN GIRL" target="WHAT WORKS TO PREVENT CYBER VIOLENCE AGAINST WOMEN AND GIRLS" />
+    <edge source="RECHARGE: WOMEN'S TECHNOLOGY SAFETY, LEGAL RESOURCES, RESEARCH &amp; TRAINING" target="14_TECHNOLOGY FACILITATED GENDER BASED VIOLENCE_FACILITATED GENDER BASED VIOLENCE_GENDER BASED VIOLENCE_FACILITATED GENDER BASED VIOLENCE TFGBV" />
+    <edge source="14_TECHNOLOGY FACILITATED GENDER BASED VIOLENCE_FACILITATED GENDER BASED VIOLENCE_GENDER BASED VIOLENCE_FACILITATED GENDER BASED VIOLENCE TFGBV" target="TECHNOLOGY-FACILITATED GENDER-BASED VIOLENCE: WHAT IS IT, AND HOW DO WE MEASURE IT" />
+    <edge source="SPYING INC." target="12_STALKERWARE_ANTI STALKING_PRIVACY_SURVEILLANCE" />
+    <edge source="12_STALKERWARE_ANTI STALKING_PRIVACY_SURVEILLANCE" target="THE SPYWARE USED IN INTIMATE PARTNER VIOLENCE" />
+    <edge source="12_STALKERWARE_ANTI STALKING_PRIVACY_SURVEILLANCE" target="TECHNOLOGY-FACILITATED STALKING: FINDINGS AND RESOURCES FROM THE SMARTSAFE PROJECT" />
+  </graph>
+</graphml>

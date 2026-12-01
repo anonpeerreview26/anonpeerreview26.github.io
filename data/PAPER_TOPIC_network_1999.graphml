@@ -1,0 +1,61 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d5" for="node" attr.name="venue" attr.type="string" />
+  <key id="d4" for="node" attr.name="venue" attr.type="double" />
+  <key id="d3" for="node" attr.name="year" attr.type="long" />
+  <key id="d2" for="node" attr.name="types" attr.type="string" />
+  <key id="d1" for="node" attr.name="authors" attr.type="string" />
+  <key id="d0" for="node" attr.name="node_type" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="BROTHERS: MALE DOMINANCE AND TECHNOLOGICAL CHANGE">
+      <data key="d0">Publication</data>
+      <data key="d1">CYNTHIA COCKBURN</data>
+      <data key="d2">BOOK</data>
+      <data key="d3">1983</data>
+      <data key="d4">nan</data>
+    </node>
+    <node id="DOING IT THE HARD WAY: INVESTIGATIONS OF GENDER AND TECHNOLOGY">
+      <data key="d0">Publication</data>
+      <data key="d1">SALLY HACKER</data>
+      <data key="d2">BOOK</data>
+      <data key="d3">1990</data>
+      <data key="d4">nan</data>
+    </node>
+    <node id="NATTERING ON THE NET: WOMEN, POWER AND CYBERSPACE: NATTERING ON THE INTERNET">
+      <data key="d0">Publication</data>
+      <data key="d1">DALE SPENDER</data>
+      <data key="d2">BOOK</data>
+      <data key="d3">1995</data>
+      <data key="d4">nan</data>
+    </node>
+    <node id="UNEASY ACCESS: PRIVACY FOR WOMEN IN A FREE SOCIETY">
+      <data key="d0">Publication</data>
+      <data key="d1">ANITA L ALLEN</data>
+      <data key="d2">BOOK</data>
+      <data key="d3">1988</data>
+      <data key="d4">nan</data>
+    </node>
+    <node id="9_DATING APPS_DATING APP_DATING PLATFORM_DATING APPLICATION">
+      <data key="d0">Topic</data>
+    </node>
+    <node id="THE DARK SIDE OF EMPLOYEE EMAIL">
+      <data key="d0">Publication</data>
+      <data key="d1">JANICE C SIPIOR &amp; BURKE T WARD</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">1999</data>
+      <data key="d5">COMMUNICATIONS OF THE ACM</data>
+    </node>
+    <node id="TRUE THREATS OF COERCIVE CONTROL: STALKING COMMUNICATIONS, COUNTERMAN V. COLOURADO, AND THE FIRST AMENDMENT">
+      <data key="d0">Publication</data>
+      <data key="d1">MYRON MINN-THU-AYE</data>
+      <data key="d2">JOURNAL ARTICLE</data>
+      <data key="d3">1998</data>
+      <data key="d5">SETON HALL LAW REVIEW</data>
+    </node>
+    <node id="6_CYBERSTALKING PERPETRATION_CYBER STALKING_CYBER STALKING CYBER_CYBERSTALKING VICTIMISATION">
+      <data key="d0">Topic</data>
+    </node>
+    <edge source="UNEASY ACCESS: PRIVACY FOR WOMEN IN A FREE SOCIETY" target="9_DATING APPS_DATING APP_DATING PLATFORM_DATING APPLICATION" />
+    <edge source="TRUE THREATS OF COERCIVE CONTROL: STALKING COMMUNICATIONS, COUNTERMAN V. COLOURADO, AND THE FIRST AMENDMENT" target="6_CYBERSTALKING PERPETRATION_CYBER STALKING_CYBER STALKING CYBER_CYBERSTALKING VICTIMISATION" />
+  </graph>
+</graphml>

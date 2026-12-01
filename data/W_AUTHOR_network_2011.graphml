@@ -1,0 +1,190 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d0" for="node" attr.name="papers" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="CYNTHIA COCKBURN">
+      <data key="d0">1</data>
+    </node>
+    <node id="ANASTASIA POWELL">
+      <data key="d0">2</data>
+    </node>
+    <node id="SALLY HACKER">
+      <data key="d0">1</data>
+    </node>
+    <node id="DANIELLE KEATS CITRON">
+      <data key="d0">1</data>
+    </node>
+    <node id="DALE SPENDER">
+      <data key="d0">1</data>
+    </node>
+    <node id="TERESA A MILLER">
+      <data key="d0">1</data>
+    </node>
+    <node id="ANITA L ALLEN">
+      <data key="d0">3</data>
+    </node>
+    <node id="MYRON MINN-THU-AYE">
+      <data key="d0">1</data>
+    </node>
+    <node id="ANTONY BROWN">
+      <data key="d0">1</data>
+    </node>
+    <node id="CARSTEN MAPLE">
+      <data key="d0">1</data>
+    </node>
+    <node id="EMMA SHORT">
+      <data key="d0">1</data>
+    </node>
+    <node id="BUDI ARIEF">
+      <data key="d0">1</data>
+    </node>
+    <node id="MARTIN EMMS">
+      <data key="d0">1</data>
+    </node>
+    <node id="GEMMA RENDELL">
+      <data key="d0">1</data>
+    </node>
+    <node id="AAD VAN MOORSEL">
+      <data key="d0">1</data>
+    </node>
+    <node id="AMY BRUCKMAN">
+      <data key="d0">1</data>
+    </node>
+    <node id="JILL P DIMOND">
+      <data key="d0">1</data>
+    </node>
+    <node id="CASEY FIESLER">
+      <data key="d0">1</data>
+    </node>
+    <node id="CARTER JERNIGAN">
+      <data key="d0">1</data>
+    </node>
+    <node id="BEHRAM F T MISTREE">
+      <data key="d0">1</data>
+    </node>
+    <node id="ALLISON G DEMPSEY">
+      <data key="d0">1</data>
+    </node>
+    <node id="JACK DEMPSEY">
+      <data key="d0">1</data>
+    </node>
+    <node id="ERIC A STORCH">
+      <data key="d0">1</data>
+    </node>
+    <node id="MICHAEL L SULKOWSKI">
+      <data key="d0">1</data>
+    </node>
+    <node id="SHAWNDELL DAWSON">
+      <data key="d0">1</data>
+    </node>
+    <node id="JERRY FINN">
+      <data key="d0">1</data>
+    </node>
+    <node id="CYNTHIA FRASER">
+      <data key="d0">1</data>
+    </node>
+    <node id="CYNTHIA SOUTHWORTH">
+      <data key="d0">1</data>
+    </node>
+    <node id="SARAH TUCKER">
+      <data key="d0">1</data>
+    </node>
+    <node id="JANICE C SIPIOR">
+      <data key="d0">1</data>
+    </node>
+    <node id="BURKE T WARD">
+      <data key="d0">1</data>
+    </node>
+    <edge source="ANTONY BROWN" target="CARSTEN MAPLE" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ANTONY BROWN" target="EMMA SHORT" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CARSTEN MAPLE" target="EMMA SHORT" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="BUDI ARIEF" target="MARTIN EMMS" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="BUDI ARIEF" target="GEMMA RENDELL" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="BUDI ARIEF" target="AAD VAN MOORSEL" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="MARTIN EMMS" target="GEMMA RENDELL" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="MARTIN EMMS" target="AAD VAN MOORSEL" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="GEMMA RENDELL" target="AAD VAN MOORSEL" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="AMY BRUCKMAN" target="JILL P DIMOND" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="AMY BRUCKMAN" target="CASEY FIESLER" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JILL P DIMOND" target="CASEY FIESLER" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CARTER JERNIGAN" target="BEHRAM F T MISTREE" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ALLISON G DEMPSEY" target="JACK DEMPSEY" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ALLISON G DEMPSEY" target="ERIC A STORCH" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ALLISON G DEMPSEY" target="MICHAEL L SULKOWSKI" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JACK DEMPSEY" target="ERIC A STORCH" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JACK DEMPSEY" target="MICHAEL L SULKOWSKI" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ERIC A STORCH" target="MICHAEL L SULKOWSKI" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="SHAWNDELL DAWSON" target="JERRY FINN" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="SHAWNDELL DAWSON" target="CYNTHIA FRASER" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="SHAWNDELL DAWSON" target="CYNTHIA SOUTHWORTH" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="SHAWNDELL DAWSON" target="SARAH TUCKER" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JERRY FINN" target="CYNTHIA FRASER" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JERRY FINN" target="CYNTHIA SOUTHWORTH" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JERRY FINN" target="SARAH TUCKER" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CYNTHIA FRASER" target="CYNTHIA SOUTHWORTH" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CYNTHIA FRASER" target="SARAH TUCKER" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CYNTHIA SOUTHWORTH" target="SARAH TUCKER" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JANICE C SIPIOR" target="BURKE T WARD" id="0">
+      <data key="d1">1</data>
+    </edge>
+  </graph>
+</graphml>

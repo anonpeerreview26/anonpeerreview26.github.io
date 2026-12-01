@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d0" for="node" attr.name="papers" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="CYNTHIA COCKBURN">
+      <data key="d0">1</data>
+    </node>
+    <node id="SALLY HACKER">
+      <data key="d0">1</data>
+    </node>
+    <node id="DALE SPENDER">
+      <data key="d0">1</data>
+    </node>
+    <node id="ANITA L ALLEN">
+      <data key="d0">1</data>
+    </node>
+    <node id="MYRON MINN-THU-AYE">
+      <data key="d0">1</data>
+    </node>
+    <node id="JANICE C SIPIOR">
+      <data key="d0">1</data>
+    </node>
+    <node id="BURKE T WARD">
+      <data key="d0">1</data>
+    </node>
+    <edge source="JANICE C SIPIOR" target="BURKE T WARD" id="0">
+      <data key="d1">1</data>
+    </edge>
+  </graph>
+</graphml>

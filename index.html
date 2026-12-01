@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TECH ABUSE RESEARCH DATABASE</title>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.8.5/d3.min.js"></script>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+  :root {
+    --bg: #FFFFFF; --bg2: #E7E7E7; --bg3: #E7E7E7;
+    --border: #2a2f3f; --text: #ff7c24; --text-dim: #498fb3;
+    --text-muted: #000000; --accent: #ff7c24; --accent2: #ff7c24;
+    --new: #e63ebf; --mono: 'Poppins', sans-serif; --sans: 'Poppins', sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  [hidden] { display: none !important; }
+  body { background: var(--bg); color: var(--text); font-family: var(--sans); height: 100vh; display: flex; flex-direction: column; overflow: hidden; }
+
+  header { padding: 16px 28px; border-bottom: 1px solid var(--border); display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; background: var(--bg2); flex-shrink: 0; }
+  footer { padding: 8px 28px; border-top: 1px solid var(--border); background: var(--bg2); font-family: var(--mono); font-size: 11px; color: var(--text-dim); flex-shrink: 0; }
+  footer a { color: var(--accent2); }
+  .header-left h1 { font-size: 15px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent2); font-family: var(--mono); }
+  .header-left p { font-size: 12px; color: var(--text-dim); margin-top: 2px; font-family: var(--mono); }
+
+  /* Network dropdown */
+  .network-picker { display: flex; align-items: center; gap: 10px; }
+  .network-picker label { font-family: var(--mono); font-size: 10px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-dim); }
+  .network-picker select { font-size: 13px; padding: 8px 12px; min-width: min(300px, 60vw); border-color: var(--accent); }
+
+  .main { display: flex; flex: 1; overflow: hidden; }
+  .sidebar { width: 270px; background: var(--bg2); border-right: 1px solid var(--border); display: flex; flex-direction: column; flex-shrink: 0; overflow-y: auto; }
+
+  .search-box { padding: 14px 16px; border-bottom: 1px solid var(--border); position: relative; }
+  .search-box input { width: 100%; background: var(--bg3); border: 1px solid var(--border); color: var(--text); padding: 8px 10px 8px 32px; border-radius: 6px; font-family: var(--mono); font-size: 11px; outline: none; transition: border-color 0.15s; }
+  .search-box input:focus { border-color: var(--accent); }
+  .search-box input::placeholder { color: var(--text-muted); }
+  .search-icon { position: absolute; left: 24px; top: 50%; transform: translateY(-50%); color: var(--text-muted); font-size: 13px; pointer-events: none; }
+  .search-results { position: absolute; top: calc(100% - 2px); left: 16px; right: 16px; background: var(--bg3); border: 1px solid var(--accent); border-top: none; border-radius: 0 0 6px 6px; z-index: 200; max-height: 180px; overflow-y: auto; }
+  .search-result-item { padding: 7px 10px; font-family: var(--mono); font-size: 11px; color: var(--text-dim); cursor: pointer; border-bottom: 1px solid var(--border); transition: background 0.1s; }
+  .search-result-item:last-child { border-bottom: none; }
+  .search-result-item:hover { background: rgba(99,102,241,0.15); color: var(--accent2); }
+  .search-result-item mark { background: none; color: var(--accent2); font-weight: 600; }
+
+  .spinner { font-size: 24px; display: block; animation: spin 1.5s linear infinite; }
+  @keyframes spin { to { transform: rotate(360deg); } }  
+
+  .error-state { padding: 16px; background: rgba(239,68,68,0.08); border: 1px solid rgba(239,68,68,0.2); border-radius: 6px; margin: 16px; font-family: var(--mono); font-size: 11px; color: #fca5a5; line-height: 1.6; }
+
+  .section { padding: 0 16px 12px; }
+  .section-title { font-family: var(--mono); font-size: 12px; font-weight: 500; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-dim); margin-bottom: 10px; padding-top: 12px; border-top: 1px solid var(--border); }
+  .info-text { font-size: 12px; line-height: 1.6; color: var(--text-dim); }
+  .tag { display: inline-block; margin-top: 8px; padding: 2px 8px; border-radius: 10px; border: 1px solid var(--border); font-family: var(--mono); font-size: 10px; color: var(--accent2); }
+
+  /* Community slider */
+  .comm-slider-row { display: flex; align-items: center; gap: 10px; margin-bottom: 10px; }
+  .comm-slider-label { font-family: var(--mono); font-size: 11px; color: var(--text-dim); white-space: nowrap; }
+  .comm-slider-value { font-family: var(--mono); font-size: 13px; color: var(--accent2); min-width: 32px; text-align: right; }
+  input[type="range"].comm-slider { flex: 1; -webkit-appearance: none; appearance: none; height: 3px; background: var(--border); border-radius: 2px; outline: none; }
+  input[type="range"].comm-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 12px; height: 12px; border-radius: 50%; background: var(--accent); cursor: pointer; border: 2px solid var(--bg); }
+
+  .full-select { width: 100%; margin-bottom: 10px; }
+  .degree-bar { height: 8px; border-radius: 4px; margin: 2px 0 4px; }
+  .degree-ends { display: flex; justify-content: space-between; font-family: var(--mono); font-size: 10px; color: var(--text-dim); }
+
+  #community-items { max-height: 260px; overflow-y: auto; padding-right: 4px; }
+  .comm-item { display: flex; align-items: center; gap: 8px; padding: 3px 0; }
+  .comm-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
+  .comm-label { font-size: 10px; font-family: var(--mono); color: var(--text-dim); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .comm-count { font-size: 10px; font-family: var(--mono); color: var(--text-dim); margin-left: auto; padding-left: 6px; }
+
+  .stat-row { display: flex; justify-content: space-between; align-items: baseline; padding: 7px 0; border-bottom: 1px solid rgba(42,47,63,0.5); }
+  .stat-label { font-size: 11px; color: var(--text-dim); font-family: var(--mono); }
+  .stat-value { font-size: 14px; font-weight: 500; font-family: var(--mono); color: var(--text); }
+  .stat-value.highlight { color: var(--accent2); }
+
+  .canvas-container { flex: 1; position: relative; overflow: hidden; }
+  #network-svg { width: 100%; height: 100%; }
+
+  .link.dimmed { stroke-opacity: 0.04 !important; }
+  .link.highlighted { stroke-opacity: 0.9 !important; stroke: rgba(61, 60, 60, 0.9) !important; }
+
+  .node circle { cursor: pointer; }
+  .node.dimmed circle { opacity: 0.08; }
+  .node.dimmed text { opacity: 0.04; }
+  .node.search-highlight circle { stroke: #fff !important; stroke-width: 3px !important; filter: drop-shadow(0 0 10px rgba(255,255,255,0.9)); }
+  .node.neighbor-highlight circle { stroke: rgba(255,255,255,0.55) !important; stroke-width: 2px !important; }
+  .node text { pointer-events: none; font-family: var(--mono); font-size: var(--label-size, 9px); /* size: set LABEL_FONT_SIZE / labelFontSize in the script */ fill: #1f2937; text-anchor: middle; paint-order: stroke; stroke: rgba(255,255,255,0.8); stroke-width: 2px; stroke-linejoin: round; }
+  /* label colours: fill = letters; stroke = halo behind the letters (stroke-width 0 removes it) */
+
+  .canvas-loading { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; background: #E7E7E7; font-family: var(--mono); font-size: 11px; color: var(--text-dim); z-index: 60; }
+
+  .search-banner { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); background: var(--bg2); border: 1px solid var(--accent); border-radius: 12px; padding: 6px 16px; font-family: var(--mono); font-size: 11px; color: var(--accent2); pointer-events: none; opacity: 0; transition: opacity 0.3s; white-space: normal; max-width: min(700px, 90%); z-index: 50; display: flex; align-items: center; gap: 12px; }
+  .search-banner.visible { opacity: 1; pointer-events: all; }
+  .search-banner-clear { background: none; border: none; color: var(--text-dim); cursor: pointer; font-size: 13px; line-height: 1; padding: 0; }
+  .search-banner-clear:hover { color: var(--text); }
+  #search-banner-text strong { font-size: 12px; }                                          /* title: bold, like the tooltip */
+  #search-banner-text span { display: block; color: var(--text-dim); line-height: 1.6; }  /* type / authors rows: blue, like the tooltip */
+
+  .group-label { font-family: var(--mono); font-size: 16px; font-weight: 600; fill: var(--text); pointer-events: none; }
+  .tooltip { position: absolute; background: var(--bg2); border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; font-family: var(--mono); font-size: 11px; pointer-events: none; opacity: 0; transition: opacity 0.15s; max-width: 350px; z-index: 100; }
+  .tooltip.visible { opacity: 1; }
+  .tooltip strong { color: var(--accent2); font-size: 12px; display: block; margin-bottom: 4px; }
+  .tooltip span { color: var(--text-dim); display: block; line-height: 1.6; }
+  .tooltip .comm-badge { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 5px; vertical-align: middle; }
+
+  .btn { background: var(--bg3); border: 1px solid var(--border); color: var(--text); padding: 7px 16px; border-radius: 6px; font-family: var(--mono); font-size: 11px; cursor: pointer; transition: all 0.15s; letter-spacing: 0.05em; white-space: nowrap; }
+  .btn:hover { border-color: var(--accent); color: var(--accent2); }
+  .fit-btn { position: absolute; right: 14px; bottom: 14px; z-index: 50; }
+
+  select { background: var(--bg3); border: 1px solid var(--border); color: var(--text); padding: 6px 10px; border-radius: 6px; font-family: var(--mono); font-size: 11px; cursor: pointer; outline: none; }
+  select optgroup, select option { background: var(--bg3); color: var(--text); }
+
+  /* Timeline (cumulative networks by year) */
+  .year-display { font-family: var(--mono); font-size: 40px; font-weight: 300; color: var(--accent); line-height: 1; letter-spacing: -0.02em; }
+  .controls { padding: 12px 28px; border-top: 1px solid var(--border); background: var(--bg2); display: flex; align-items: center; gap: 16px; flex-wrap: wrap; flex-shrink: 0; }
+  .btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+  .btn:disabled { opacity: 0.3; cursor: not-allowed; }
+  .slider-container { flex: 1; min-width: 180px; display: flex; align-items: center; gap: 12px; }
+  .slider-label, .speed-label { font-family: var(--mono); font-size: 11px; color: var(--text-dim); white-space: nowrap; }
+  .speed-control { display: flex; align-items: center; gap: 8px; }
+  input[type="range"].year-slider { flex: 1; -webkit-appearance: none; appearance: none; height: 3px; background: var(--border); border-radius: 2px; outline: none; }
+  input[type="range"].year-slider::-webkit-slider-thumb { -webkit-appearance: none; width: 14px; height: 14px; border-radius: 50%; background: var(--accent); cursor: pointer; border: 2px solid var(--bg); }
+  .stat-value.positive { color: var(--new); }
+  @keyframes pulse { from { opacity: 0.9; transform: scale(1); } to { opacity: 0; transform: scale(2.5); } }
+  .new-node-pulse { fill: none; stroke: var(--new); stroke-width: 1.5; pointer-events: none; transform-box: fill-box; transform-origin: center; animation: pulse 1.4s ease-out forwards; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-left">
+    <h1>TECH ABUSE RESEARCH DATABASE</h1>
+    <p>Networks of the Tech Abuse Research Field</p>
+  </div>
+  <div class="year-display" id="year-display" hidden></div>
+  <div class="network-picker">
+    <label for="network-select">Network</label>
+    <select id="network-select"></select>
+  </div>
+</header>
+
+<div class="main">
+  <div class="sidebar">
+    <div class="search-box" id="search-box">
+      <span class="search-icon">⌕</span>
+      <input type="text" id="search-input" placeholder="Search..." autocomplete="off" spellcheck="false">
+      <div class="search-results" id="search-results" style="display:none"></div>
+    </div>
+
+    <div id="error-container"></div>
+
+    <div class="section" id="info-section" style="display:none">
+      <div class="section-title">About this network</div>
+      <p class="info-text" id="info-text"></p>
+      <span class="tag" id="info-tag"></span>
+    </div>
+
+    <!-- Node colouring: none / degree / community -->
+    <div class="section" id="color-section" style="display:none">
+      <div class="section-title">Colour nodes by</div>
+      <select id="color-by" class="full-select">
+        <option value="none">None</option>
+        <option value="degree">Degree (number of connections)</option>
+        <option value="community">Community</option>
+      </select>
+      <div id="attr-legend" hidden></div>
+      <div id="degree-legend" hidden>
+        <div class="degree-bar" id="degree-bar"></div>
+        <div class="degree-ends"><span>0 connections</span><span id="degree-max">—</span></div>
+      </div>
+      <div id="comm-controls" hidden>
+        <div class="comm-slider-row">
+          <span class="comm-slider-label">resolution</span>
+          <input type="range" class="comm-slider" id="comm-slider" min="0" max="0" value="0">
+          <span class="comm-slider-value" id="comm-slider-val">—</span>
+        </div>
+        <div id="community-items"></div>
+      </div>
+    </div>
+
+    <div class="section" id="stats-panel" style="display:none">
+      <div class="section-title">Network Statistics</div>
+      <div class="stat-row"><span class="stat-label">nodes</span><span class="stat-value highlight" id="stat-nodes">—</span></div>
+      <div class="stat-row"><span class="stat-label">edges</span><span class="stat-value highlight" id="stat-edges">—</span></div>
+      <div class="stat-row" id="row-new-nodes" hidden><span class="stat-label" id="label-new-nodes">new</span><span class="stat-value positive" id="stat-new-nodes">—</span></div>
+      <div class="stat-row" id="row-new-edges" hidden><span class="stat-label">new links</span><span class="stat-value positive" id="stat-new-edges">—</span></div>
+      <div class="stat-row" id="row-weight"><span class="stat-label">total weight</span><span class="stat-value" id="stat-weight">—</span></div>
+      <div class="stat-row" id="row-self"><span class="stat-label">self-loops</span><span class="stat-value" id="stat-self">—</span></div>
+      <div class="stat-row" id="row-communities"><span class="stat-label">communities</span><span class="stat-value" id="stat-communities">—</span></div>
+      <div class="stat-row"><span class="stat-label">density</span><span class="stat-value" id="stat-density">—</span></div>
+      <div class="stat-row"><span class="stat-label">avg degree</span><span class="stat-value" id="stat-avg-degree">—</span></div>
+      <div class="stat-row"><span class="stat-label">components</span><span class="stat-value" id="stat-components">—</span></div>
+      <div class="stat-row"><span class="stat-label">largest comp.</span><span class="stat-value" id="stat-largest">—</span></div>
+    </div>
+  </div>
+
+  <div class="canvas-container" id="canvas-container">
+    <svg id="network-svg"></svg>
+    <div class="tooltip" id="tooltip"></div>
+    <div class="search-banner" id="search-banner">
+      <span id="search-banner-text"></span>
+      <button class="search-banner-clear" onclick="clearSearch()">✕</button>
+    </div>
+    <button class="btn fit-btn" id="btn-fit" title="Zoom to fit the whole network">⤢ fit</button>
+    <div class="canvas-loading" id="canvas-loading">
+      <span class="spinner">◎</span>
+      <span id="canvas-loading-text">Loading network data…</span>
+    </div>
+  </div>
+</div>
+
+<!-- Year controls: only shown for the "over time" networks -->
+<div class="controls" id="timeline-controls" hidden>
+  <button class="btn" id="btn-prev">◀ prev</button>
+  <button class="btn" id="btn-play">▶ play</button>
+  <button class="btn" id="btn-next">next ▶</button>
+  <div class="slider-container">
+    <span class="slider-label" id="slider-min">—</span>
+    <input type="range" class="year-slider" id="year-slider" min="0" max="0" value="0">
+    <span class="slider-label" id="slider-max">—</span>
+  </div>
+  <div class="speed-control">
+    <span class="speed-label">speed</span>
+    <select id="speed-select">
+      <option value="3000">slow</option>
+      <option value="1800" selected>normal</option>
+      <option value="900">fast</option>
+      <option value="400">turbo</option>
+    </select>
+  </div>
+</div>
+
+<footer>
+  Visualisation adapted from the <a href="https://n0g.at/soups-network/" target="_blank" rel="noopener">SOUPS Co-authorship Network</a>.
+</footer>
+
+
+<script>
+// ══════════════════════════════════════════════════════════════════════════
+//  CONFIGURATION — edit this block to rename, regroup, reorder or add networks
+// ══════════════════════════════════════════════════════════════════════════
+// file:  GraphML file inside data/
+// group: heading the network is listed under in the dropdown
+// label: name shown in the dropdown
+// type:  one of the keys in TYPES below (controls wording in search / tooltips)
+// note:  optional extra sentence shown under "About this network"
+// layout: optional; 'bubbles' packs nodes into one cluster per value of the node attribute named
+//         in groupBy (e.g. groupBy:'venueType'), for networks with few or no links
+// groupBy: node attribute used by layout:'bubbles' (leave out for a single cluster)
+// colorAttr: optional node attribute (e.g. 'venueType'); with "Colour nodes by" set to None,
+//         each value gets its own colour from GROUP_COLORS and a legend in the sidebar
+// labelTopN: optional; how many of the biggest nodes get a label (default LABEL_TOP_N; networks of
+//         150 nodes or fewer label every node)
+// labelPerGroup: optional, layout:'bubbles' with groupBy; label only the N biggest nodes in each cluster
+// groupLayout: optional, layout:'bubbles'; 'packed' packs the clusters against each other into one
+//         round shape (biggest in the middle) instead of rows
+// groupGap: optional, layout:'bubbles'; space (px) between clusters (default 60)
+// labelFontSize: optional; node label size in px for this network (default LABEL_FONT_SIZE)
+// labelWrap: optional; false = one-line labels cut to 22 characters (default LABEL_WRAP: full name on two lines)
+// series: use instead of file for a network that changes over time. The yearly files are
+//         <series>_<year>.graphml (e.g. AUTHOR_network_2020.graphml); the years are read from
+//         data/manifest.json, and the network gets a year slider and play button.
+const TIMELINE_NOTE = 'Each year shows every publication up to and including that year. ' +
+  'Use the slider or press play to watch the network grow; nodes and links new that year are shown in pink.';
+const NETWORKS = [
+
+  {group: 'Current Research Habits', file:'VENUE_network.graphml',   label:'All venues',              type:'venue',
+   layout:'bubbles', colorAttr:'venueType', labelTopN:15, labelFontSize:11},
+  {group: 'Current Research Habits', file:'Non_Eng_Terms_network.graphml',   label:'Non-English Terms',              type:'terms',
+   layout:'bubbles', groupBy:'language', colorAttr:'language', labelPerGroup:1, groupLayout:'packed', groupGap:6, labelFontSize:11},
+   
+
+  {group:'Topics and Themes', file: 'PAPER_TOPIC_network.graphml',   label:'Publications by topic',            type:'paper_topic', labelWrap:false},
+  {group:'Publications over time', series:'PAPER_TOPIC_network',   label:'All publications, cumulative by year',            type:'paper_topic', note:TIMELINE_NOTE, labelWrap:false},
+
+
+  {group:'Author collaboration', file:'AUTHOR_network.graphml',   label:'All publications',              type:'author'},
+  {group:'Author collaboration', file:'W_AUTHOR_network.graphml', label:'All publications (weighted)',   type:'author'},
+  {group:'Author collaboration', file:'J_AUTHOR_network.graphml', label:'Journal articles',              type:'author'},
+  {group:'Author collaboration', file:'C_AUTHOR_network.graphml', label:'Conference papers',             type:'author'},
+  {group:'Author collaboration', file:'R_AUTHOR_network.graphml', label:'Reports',                       type:'author'},
+  {group:'Author collaboration', file:'B_AUTHOR_network.graphml', label:'Books & book chapters',         type:'author'},
+  {group:'Author collaboration', file:'T_AUTHOR_network.graphml', label:'Theses',                        type:'author'},
+  {group:'Author collaboration', file:'O_AUTHOR_network.graphml', label:'Other publications',            type:'author'},
+
+  {group:'Country collaboration', file:'Between_Countries_network.graphml',  label:'Between countries',            type:'country'},
+  {group:'Country collaboration', file:'Single_Countries_network.graphml',   label:'Single countries',             type:'country'},
+  {group:'Country collaboration', file:'W_Single_Countries_network.graphml', label:'Single countries (weighted)',  type:'country'},
+  {group:'Country collaboration', file:'Intra_Countries_network.graphml',    label:'Within countries (weighted)',  type:'country',
+   note:'A country’s self-loop counts collaborations between researchers in that country (see the tooltip).'},
+
+  {group:'Keywords', file:'KEYWORD_network.graphml',    label:'Keyword co-occurrence',            type:'keyword'},
+  {group:'Keywords', file:'KEYWORD_WG_network.graphml', label:'Keyword co-occurrence (weighted)', type:'keyword'},
+
+  {group:'Author collaboration over time', series:'AUTHOR_network',   label:'All publications, cumulative by year',            type:'author', note:TIMELINE_NOTE}, 
+  {group:'Author collaboration over time', series:'W_AUTHOR_network', label:'All publications (weighted), cumulative by year', type:'author', note:TIMELINE_NOTE},
+
+];
+
+const TYPES = {
+  author:  {plural:'authors',   neighbours:'collaborators',          selfLabel:'Self-links',
+            desc:'Each node is an author (or organisation). Two authors are linked if they co-authored a publication, node size reflects the number of papers.'},
+  country: {plural:'countries', neighbours:'partner countries',      selfLabel:'Within-country',
+            desc:'Each node is a country. Two countries are linked if researchers based in them co-authored a publication.'},
+  keyword: {plural:'keywords',  neighbours:'co-occurring keywords',  selfLabel:'Self-links',
+            desc:'Each node is a keyword. Two keywords are linked if they appear on the same publication.'},
+  venue:   {plural:'venues',    neighbours:null,                     selfLabel:'Self-links',   // neighbours:null = no link count in tooltip / banner
+            desc:'Each node is a publication venue; node size reflects how often the venue appears.'},
+  terms:   {plural:'terms',     neighbours:null,                     selfLabel:'Self-links',
+            desc:'Each node is a non-English term, grouped by language; node size reflects how often the term appears.'},
+  paper_topic: {plural:'publications and topics', neighbours:'linked publications', selfLabel:'Self-links',
+            desc:'Each node is either a publication or a research topic. A publication is linked to the topic(s) it belongs to. The default colours show topics as orange and papers as blue.'},
+};
+
+const HIDDEN_NODES   = new Set(['---NONE---']);           // placeholder nodes to leave out
+const RESOLUTIONS    = [0.25, 0.5, 0.75, 1, 1.5, 2, 3];   // community-detection resolutions on the slider
+const MIN_COMM_SIZE  = 3;                                 // smaller groups are shown in grey
+const LABEL_TOP_N    = 20;                                // big networks: label only the N best-connected nodes
+const SPREAD         = 1.5;                               // how far apart nodes sit: 1 = compact, 2 = very spread out
+const LABEL_PADDING  = 2;                                 // extra space (px) kept clear around each label
+const BUBBLE_PADDING = 1;                                 // layout:'bubbles': gap (px) between neighbouring circles
+const SIZE_BY        = 'attribute';                       // node size: 'attribute' (first of SIZE_ATTRS the network has) or 'degree'
+const SIZE_ATTRS     = ['papers', 'frequency'];         // node attributes that can set node size, in order of preference;
+                                                          // networks with none of them use number of connections
+
+// Node colouring (the "Colour nodes by" dropdown)
+const DEFAULT_COLOR_BY = 'none';                          // what the page starts with: 'none', 'degree' or 'community'
+const PLAIN_NODE_COLOR = null;                            // colour for "None"; null = use the --accent colour from the CSS
+const PAPER_NODE_COLOR = '#498fb3';                       // paper-topic networks, "None": publication nodes
+const TOPIC_NODE_COLOR = '#ff7c24';                       // paper-topic networks, "None": topic nodes
+const PLAIN_LINK_COLOR = '#94a3b8';                      // link colour for "None" and "Degree"
+const DEGREE_COLORS    = ['#9ecae1', '#08306b'];          // "Degree": fewest → most connections
+const NEW_COLOR        = '#e63ebf';                       // over-time networks: nodes / links that are new that year
+// ══════════════════════════════════════════════════════════════════════════
+
+const COMM_PALETTE = [
+  '#6366f1','#ef4444','#f59e0b','#10b981','#06b6d4',
+  '#e879f9','#f97316','#84cc16','#ec4899','#14b8a6',
+  '#a78bfa','#fbbf24','#34d399','#60a5fa','#f87171',
+  '#2dd4bf','#c084fc','#fb923c','#86efac','#f9a8d4',
+];
+const GROUP_COLORS = ['#498fb3', '#ff7c24', '#59a14f', '#e15759', '#b07aa1', '#edc948'];  // layout:'bubbles' clusters, "None" colouring
+const SMALL_GROUP_COLOR ='#4b5563';  // nodes in groups below MIN_COMM_SIZE
+const CROSS_LINK_COLOR  = '#475569';  // edges between two different communities
+const commColor = i => i < 0 ? SMALL_GROUP_COLOR : COMM_PALETTE[i % COMM_PALETTE.length];
+
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const shortName = s => s.length > 22 ? s.slice(0, 21) + '…' : s;
+// Node labels. Defaults below; a network can override them with labelFontSize / labelWrap in NETWORKS.
+// Wrapped labels show the full name: lines are at least LABEL_LINE_CHARS long, and long names get longer
+// lines so they usually fit on two lines (a very long single word can still make a third).
+// Unwrapped labels are one line, cut to 22 characters with "…".
+const LABEL_FONT_SIZE  = 9;                             // default node label size in px (all label spacing scales with it)
+const LABEL_WRAP       = true;                          // default: wrap long labels onto two lines
+const LABEL_LINE_CHARS = 22;                            // characters per line (minimum)
+// Label sizes for the network being shown; set by setLabelStyle() each time a network is drawn
+let LS = {};
+function setLabelStyle(cfg) {
+  const size = cfg.labelFontSize ?? LABEL_FONT_SIZE;
+  LS = {size, wrap: cfg.labelWrap ?? LABEL_WRAP,
+        lineHeight: Math.round(size * 1.15),   // px between wrapped lines
+        charHalf: size * 0.36,                 // ≈px each character adds either side of centre (monospace ≈0.6em wide, plus a margin)
+        gap: size + 1};                        // px from the node's edge to the first line's baseline
+  document.documentElement.style.setProperty('--label-size', size + 'px');
+}
+const labelLines = s => {
+  if (!LS.wrap) return [shortName(s)];
+  const width = Math.max(LABEL_LINE_CHARS, Math.ceil(s.length / 2));
+  const lines = [];
+  for (const word of s.split(/\s+/)) {
+    const last = lines.length - 1;
+    if (last >= 0 && (lines[last] + ' ' + word).length <= width) lines[last] += ' ' + word;
+    else lines.push(word);
+  }
+  return lines;
+};
+const labelHalfWidth = s => Math.max(...labelLines(s).map(l => l.length)) * LS.charHalf;   // ≈px either side of centre
+const labelDepth = (s, r) => r + LS.gap + LS.size * 0.4 + (labelLines(s).length - 1) * LS.lineHeight;  // px from node centre to label bottom
+const fmt = x => Number.isInteger(x) ? x.toLocaleString() : x.toFixed(1);
+
+const state = {
+  cfg: null,              // NETWORKS entry currently shown
+  file: null,             // GraphML file currently shown (for an over-time network: the current year's file)
+  graphs: {},             // file -> parsed + prepared graph (cached)
+  commLevel: RESOLUTIONS.indexOf(1),
+  colorBy: DEFAULT_COLOR_BY,
+  searchTarget: null,
+  loadToken: 0,           // guards against out-of-order loads when switching quickly
+  manifest: null,         // list of files in data/manifest.json (loaded when first needed)
+  timeline: {years: [], idx: 0, playing: false, timer: null},
+  seriesPos: {},          // series -> {node id: {x, y}}, so nodes keep their place from year to year
+};
+const currentGraph = () => state.file && state.graphs[state.file];
+const typeOf = cfg => TYPES[cfg.type] ?? TYPES.author;
+const keyOf = cfg => cfg.series ? `${cfg.series}_by_year` : cfg.file;  // value used in the dropdown and the URL
+const yearFile = (cfg, idx) => `${cfg.series}_${state.timeline.years[idx]}.graphml`;
+const pairKey = (a, b) => a < b ? `${a}||${b}` : `${b}||${a}`;
+
+// ── GraphML parser ────────────────────────────────────────────────────────
+// Attributes are looked up by name (NetworkX writes keys as d0, d1, …).
+function parseGraphML(xml) {
+  const doc = new DOMParser().parseFromString(xml, 'application/xml');
+  if (doc.querySelector('parsererror')) throw new Error('file is not valid GraphML');
+  const keys = {node: {}, edge: {}};
+  // NetworkX can write two keys with the same name (e.g. a text one plus a number one when
+  // some values are missing/NaN), so keep every key id for each attribute name.
+  const addKey = (f, name, id) => (keys[f][name] ??= []).push(id);
+  doc.querySelectorAll('key').forEach(k => {
+    const f = k.getAttribute('for'), name = k.getAttribute('attr.name'), id = k.getAttribute('id');
+    if (f === 'all') { addKey('node', name, id); addKey('edge', name, id); }
+    else if (keys[f]) addKey(f, name, id);
+  });
+  // first non-missing value for any of the attribute's key ids ('nan' = missing value from pandas)
+  const val = (el, keyIds) => {
+    if (!keyIds) return undefined;
+    for (const d of el.children)
+      if (keyIds.includes(d.getAttribute('key'))) {
+        const v = d.textContent.trim();
+        if (v !== '' && v.toLowerCase() !== 'nan') return v;
+      }
+  };
+  const num = s => (s === undefined || isNaN(+s)) ? undefined : +s;
+  const nodes = [...doc.getElementsByTagName('node')]
+    .map(n => {
+      const id = n.getAttribute('id'), papers = val(n, keys.node.papers);
+      return {id, name: val(n, keys.node.name) ?? val(n, keys.node.label) ?? id,
+              papers: papers === undefined ? undefined : +papers,
+              nodeType: val(n, keys.node.node_type),
+              pubType: val(n, keys.node.types),
+              authors: val(n, keys.node.authors),
+              venue: val(n, keys.node.venue),
+              venueType: val(n, keys.node.venue_type),
+              frequency: num(val(n, keys.node.count) ?? val(n, keys.node.freq)),
+              language: val(n, keys.node.language),
+              topTitle: val(n, keys.node.top_title),
+              pubYear: num(val(n, keys.node.year)) === undefined ? undefined : Math.round(num(val(n, keys.node.year)))};
+    })
+    .filter(n => !HIDDEN_NODES.has(n.id));
+  const keep = new Set(nodes.map(n => n.id));
+  const weighted = !!keys.edge.weight;
+  const edges = [...doc.getElementsByTagName('edge')]
+    .map(e => ({source: e.getAttribute('source'), target: e.getAttribute('target'),
+                weight: weighted ? (+val(e, keys.edge.weight) || 1) : 1}))
+    .filter(e => keep.has(e.source) && keep.has(e.target));
+  return {nodes, edges, weighted};
+}
+
+// Degrees, strengths, self-loops and static statistics — computed once per file
+function prepareGraph(g) {
+  const deg = {}, str = {}, self = {}, nameOf = {};
+  g.nodes.forEach(n => { deg[n.id] = 0; str[n.id] = 0; self[n.id] = 0; nameOf[n.id] = n.name; });
+  g.links = [];
+  let selfLoops = 0, totalWeight = 0, maxW = 0;
+  g.edges.forEach(e => {
+    totalWeight += e.weight;
+    if (e.source === e.target) { self[e.source] += e.weight; selfLoops++; return; }
+    deg[e.source]++; deg[e.target]++;
+    str[e.source] += e.weight; str[e.target] += e.weight;
+    maxW = Math.max(maxW, e.weight);
+    g.links.push(e);
+  });
+  const parent = {};
+  g.nodes.forEach(n => parent[n.id] = n.id);
+  const find = x => parent[x] === x ? x : (parent[x] = find(parent[x]));
+  g.links.forEach(e => { const a = find(e.source), b = find(e.target); if (a !== b) parent[a] = b; });
+  const compSize = {};
+  g.nodes.forEach(n => { const r = find(n.id); compSize[r] = (compSize[r] || 0) + 1; });
+  const n = g.nodes.length, e = g.links.length;
+  Object.assign(g, {deg, str, self, nameOf, maxW: maxW || 1,
+    maxDeg: Math.max(1, ...Object.values(deg)), commCache: {}, positions: null,
+    // attribute used for node size: the first of SIZE_ATTRS that this network has
+    sizeAttr: SIZE_ATTRS.find(a => g.nodes.some(nd => nd[a] !== undefined)),
+    maxSizeAttr: Math.max(1, ...g.nodes.map(nd => nd[SIZE_ATTRS.find(a => g.nodes.some(x => x[a] !== undefined))] || 0)),
+    stats: {n, e, selfLoops, totalWeight,
+      density: n > 1 ? (2*e)/(n*(n-1)) : 0, avgDeg: n ? 2*e/n : 0,
+      components: Object.keys(compSize).length, largest: Math.max(0, ...Object.values(compSize))}});
+  return g;
+}
+
+// ── Community detection (Louvain, with resolution) ────────────────────────
+function mulberry32(a) { return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a);
+  t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+
+function louvain(nodeIds, edges, resolution) {
+  const n = nodeIds.length, index = new Map(nodeIds.map((id, i) => [id, i]));
+  let adj = Array.from({length: n}, () => new Map()), self = new Float64Array(n);
+  edges.forEach(e => {
+    const s = index.get(e.source), t = index.get(e.target);
+    if (s === undefined || t === undefined) return;
+    if (s === t) self[s] += e.weight;
+    else { adj[s].set(t, (adj[s].get(t) || 0) + e.weight); adj[t].set(s, (adj[t].get(s) || 0) + e.weight); }
+  });
+  let membership = Array.from({length: n}, (_, i) => i);
+  const rand = mulberry32(42);  // fixed seed → same communities every visit
+  for (let level = 0; level < 20; level++) {
+    const size = adj.length, k = new Float64Array(size);
+    let m2 = 0;
+    for (let i = 0; i < size; i++) { let s = 2*self[i]; for (const w of adj[i].values()) s += w; k[i] = s; m2 += s; }
+    if (m2 === 0) break;
+    const comm = Int32Array.from({length: size}, (_, i) => i), tot = Float64Array.from(k);
+    const order = [...Array(size).keys()];
+    for (let i = size-1; i > 0; i--) { const j = Math.floor(rand()*(i+1)); [order[i], order[j]] = [order[j], order[i]]; }
+    let improved = false, moved = true, passes = 0;
+    while (moved && passes++ < 50) {
+      moved = false;
+      for (const i of order) {
+        const ci = comm[i], links = new Map();
+        for (const [j, w] of adj[i]) { const c = comm[j]; links.set(c, (links.get(c) || 0) + w); }
+        tot[ci] -= k[i];
+        const f = resolution * k[i] / m2;
+        let best = ci, bestGain = (links.get(ci) || 0) - f*tot[ci];
+        for (const [c, w] of links) { const gain = w - f*tot[c]; if (gain > bestGain + 1e-10) { best = c; bestGain = gain; } }
+        tot[best] += k[i];
+        if (best !== ci) { comm[i] = best; moved = true; improved = true; }
+      }
+    }
+    if (!improved) break;
+    // aggregate each community into a single node and repeat
+    const remap = new Map();
+    comm.forEach(c => { if (!remap.has(c)) remap.set(c, remap.size); });
+    const nc = remap.size, newAdj = Array.from({length: nc}, () => new Map()), newSelf = new Float64Array(nc);
+    for (let i = 0; i < size; i++) {
+      const ci = remap.get(comm[i]);
+      newSelf[ci] += self[i];
+      for (const [j, w] of adj[i]) {
+        const cj = remap.get(comm[j]);
+        if (ci === cj) newSelf[ci] += w/2; else newAdj[ci].set(cj, (newAdj[ci].get(cj) || 0) + w);
+      }
+    }
+    membership = membership.map(s => remap.get(comm[s]));
+    adj = newAdj; self = newSelf;
+    if (nc === size) break;
+  }
+  return membership;
+}
+
+// Communities for one resolution: numbered largest-first, named after their two strongest members
+function getCommunities(g, levelIdx) {
+  if (g.commCache[levelIdx]) return g.commCache[levelIdx];
+  const ids = g.nodes.map(n => n.id);
+  const raw = louvain(ids, g.edges, RESOLUTIONS[levelIdx]);
+  const members = {};
+  raw.forEach((c, i) => (members[c] ??= []).push(ids[i]));
+  const groups = Object.values(members).filter(m => m.length >= MIN_COMM_SIZE).sort((a, b) => b.length - a.length);
+  const map = {}, names = [], sizes = [];
+  ids.forEach(id => map[id] = -1);
+  const weightOf = id => g.str[id] + g.self[id];
+  groups.forEach((m, c) => {
+    m.forEach(id => map[id] = c);
+    sizes.push(m.length);
+    names.push([...m].sort((a, b) => weightOf(b) - weightOf(a)).slice(0, 2).map(id => shortName(g.nameOf[id])).join(' · '));
+  });
+  const small = ids.length - sizes.reduce((a, b) => a + b, 0);
+  return g.commCache[levelIdx] = {map, names, sizes, small};
+}
+const commName = c => c < 0 ? `not in a community (group < ${MIN_COMM_SIZE})` : (sim.comm?.names[c] ?? `Community ${c}`);
+
+// ── Fuzzy search ──────────────────────────────────────────────────────────
+function fuzzyMatch(query, target) {
+  query = query.toLowerCase(); target = target.toLowerCase();
+  if (target.includes(query)) return {match: true, score: target.indexOf(query)};
+  let qi = 0;
+  for (let ti = 0; ti < target.length && qi < query.length; ti++) if (target[ti] === query[qi]) qi++;
+  return {match: qi === query.length, score: 1000 + target.length};
+}
+function highlightMatch(q, text) {
+  const idx = text.toLowerCase().indexOf(q.toLowerCase());
+  if (idx === -1) return esc(text);
+  return esc(text.slice(0, idx)) + '<mark>' + esc(text.slice(idx, idx+q.length)) + '</mark>' + esc(text.slice(idx+q.length));
+}
+
+// ── Loading ───────────────────────────────────────────────────────────────
+// Retries, because simple local servers (python -m http.server) sometimes refuse requests.
+async function fetchText(url, attempts = 4) {
+  for (let i = 1; ; i++) {
+    try {
+      const res = await fetch(url);
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      return await res.text();
+    } catch (err) {
+      if (i >= attempts) throw err;
+      await new Promise(r => setTimeout(r, 200 * i));
+    }
+  }
+}
+
+function setLoading(msg) {
+  document.getElementById('canvas-loading').hidden = !msg;
+  if (msg) document.getElementById('canvas-loading-text').textContent = msg;
+}
+function showError(msg) {
+  setLoading(null);
+  document.getElementById('error-container').innerHTML = `<div class="error-state">⚠ ${msg}</div>`;
+}
+
+// Load + prepare a GraphML file once; later calls reuse it
+const pendingLoads = {};
+function loadGraph(file) {
+  if (state.graphs[file]) return Promise.resolve(state.graphs[file]);
+  return pendingLoads[file] ??= fetchText(`data/${file}`)
+    .then(xml => state.graphs[file] = prepareGraph(parseGraphML(xml)))
+    .finally(() => delete pendingLoads[file]);
+}
+
+// Years available for an over-time network, read from data/manifest.json
+async function yearsOf(series) {
+  if (!state.manifest) {
+    const m = JSON.parse(await fetchText('data/manifest.json'));
+    state.manifest = Array.isArray(m) ? m : m.files;
+  }
+  const pattern = new RegExp(`^${series}_(\\d{4})\\.graphml$`);
+  return state.manifest.map(f => f.match(pattern)).filter(Boolean).map(m => +m[1]).sort((a, b) => a - b);
+}
+
+async function selectNetwork(key) {
+  const cfg = NETWORKS.find(n => keyOf(n) === key) ?? NETWORKS[0];
+  const token = ++state.loadToken;
+  stopPlay();
+  savePositions();
+  clearSearch();
+  document.getElementById('error-container').innerHTML = '';
+  setLoading(`Loading ${cfg.label}…`);
+  let file = cfg.file;
+  try {
+    if (cfg.series) {
+      const years = await yearsOf(cfg.series);
+      if (!years.length) throw new Error(`data/manifest.json lists no ${cfg.series}_<year>.graphml files`);
+      state.timeline.years = years;
+      state.timeline.idx = 0;
+      file = yearFile(cfg, 0);
+    }
+    await loadGraph(file);
+  } catch (err) {
+    if (token === state.loadToken) showError(`Could not load data/${esc(file ?? 'manifest.json')}<br><br>${esc(err.message)}`);
+    return;
+  }
+  if (token !== state.loadToken) return;
+  state.cfg = cfg;
+  state.file = file;
+  history.replaceState(null, '', '#' + encodeURIComponent(keyOf(cfg).replace(/\.graphml$/, '')));
+  updateInfoUI();
+  updateTimelineUI();
+  await renderNetwork(token);
+}
+
+// ── Over-time networks: year slider + play ────────────────────────────────
+async function showYear(idx) {
+  const tl = state.timeline, cfg = state.cfg;
+  if (!cfg?.series || idx < 0 || idx >= tl.years.length) return;
+  const token = ++state.loadToken;
+  tl.idx = idx;
+  updateTimelineUI();               // move the slider / year straight away
+  const file = yearFile(cfg, idx);
+  try {
+    await loadGraph(file);
+    if (idx > 0) await loadGraph(yearFile(cfg, idx - 1));  // needed to work out what is new this year
+  } catch (err) {
+    if (token === state.loadToken) { stopPlay(); showError(`Could not load data/${esc(file)}<br><br>${esc(err.message)}`); }
+    return;
+  }
+  if (token !== state.loadToken) return;
+  savePositions();
+  state.file = file;
+  await renderNetwork(token);
+  if (tl.playing && token === state.loadToken) scheduleNextYear();
+}
+
+function scheduleNextYear() {
+  const tl = state.timeline;
+  clearTimeout(tl.timer);
+  if (tl.idx < tl.years.length - 1) loadGraph(yearFile(state.cfg, tl.idx + 1)).catch(() => {});  // fetch ahead
+  tl.timer = setTimeout(() => {
+    if (tl.idx >= tl.years.length - 1) stopPlay();
+    else showYear(tl.idx + 1);
+  }, +document.getElementById('speed-select').value);
+}
+
+function startPlay() {
+  const tl = state.timeline;
+  if (!state.cfg?.series) return;
+  tl.playing = true;
+  updateTimelineUI();
+  if (tl.idx >= tl.years.length - 1) showYear(0);  // at the end: start again from the first year
+  else scheduleNextYear();
+}
+
+function stopPlay() {
+  const tl = state.timeline;
+  tl.playing = false;
+  clearTimeout(tl.timer);
+  updateTimelineUI();
+}
+
+function updateTimelineUI() {
+  const on = !!state.cfg?.series, tl = state.timeline;
+  ['timeline-controls', 'year-display', 'row-new-nodes', 'row-new-edges']
+    .forEach(id => document.getElementById(id).hidden = !on);
+  if (!on) return;
+  const last = tl.years.length - 1, slider = document.getElementById('year-slider');
+  slider.max = last; slider.value = tl.idx;
+  document.getElementById('slider-min').textContent = tl.years[0];
+  document.getElementById('slider-max').textContent = tl.years[last];
+  document.getElementById('year-display').textContent = tl.years[tl.idx];
+  document.getElementById('btn-prev').disabled = tl.idx <= 0;
+  document.getElementById('btn-next').disabled = tl.idx >= last;
+  const play = document.getElementById('btn-play');
+  play.textContent = tl.playing ? '⏸ pause' : '▶ play';
+  play.classList.toggle('active', tl.playing);
+}
+
+// ── UI setup ──────────────────────────────────────────────────────────────
+function setupUI() {
+  const select = document.getElementById('network-select');
+  const groups = {};
+  NETWORKS.forEach(n => {
+    if (!groups[n.group]) { groups[n.group] = document.createElement('optgroup'); groups[n.group].label = n.group; select.appendChild(groups[n.group]); }
+    groups[n.group].appendChild(new Option(n.label, keyOf(n)));
+  });
+  select.addEventListener('change', () => selectNetwork(select.value));
+
+  const commSlider = document.getElementById('comm-slider');
+  commSlider.max = RESOLUTIONS.length - 1; commSlider.value = state.commLevel;
+  commSlider.title = 'Resolution: lower = fewer, larger communities';
+  document.getElementById('comm-slider-val').textContent = RESOLUTIONS[state.commLevel];
+
+  // a link like index.html#KEYWORD_network opens that network directly
+  const fromHash = NETWORKS.find(n => keyOf(n).replace(/\.graphml$/, '') === decodeURIComponent(location.hash.slice(1)));
+  select.value = keyOf(fromHash ?? NETWORKS[0]);
+  selectNetwork(select.value);
+}
+
+const sizeAttrOf = graph => SIZE_BY === 'attribute' ? graph.sizeAttr : undefined;  // undefined = size by connections
+
+function updateInfoUI() {
+  const cfg = state.cfg, t = typeOf(cfg), g = currentGraph();
+  ['info-section', 'color-section', 'stats-panel'].forEach(id => document.getElementById(id).style.display = 'block');
+  document.getElementById('info-text').textContent = t.desc + (cfg.note ? ' ' + cfg.note : '');
+  document.getElementById('info-tag').textContent = (g.weighted ? 'weighted edges' : 'unweighted edges') +
+    ` · size = ${sizeAttrOf(g) ?? 'connections'}`;
+  searchInput.placeholder = `Search ${t.plural}...`;
+}
+
+// ── SVG + simulation ──────────────────────────────────────────────────────
+const svg = d3.select('#network-svg');
+let width, height, g, linkGroup, nodeGroup, zoomBehavior, linkSel, nodeSel;
+
+const sim = {
+  simulation: null,
+  file: null,     // file whose layout is currently drawn
+  series: null,   // over-time network currently drawn (null for ordinary networks)
+  nodes: [], links: [], nodeMap: {},
+  comm: null,     // result of getCommunities for the current network + resolution
+};
+
+function initSVG() {
+  const c = document.getElementById('canvas-container');
+  width = c.clientWidth; height = c.clientHeight;
+  svg.attr('viewBox', `0 0 ${width} ${height}`);
+  svg.selectAll('*').remove();
+  zoomBehavior = d3.zoom().scaleExtent([0.02, 10]).on('zoom', e => g.attr('transform', e.transform));
+  svg.call(zoomBehavior);
+  g = svg.append('g');
+  linkGroup = g.append('g').attr('class', 'links');
+  nodeGroup = g.append('g').attr('class', 'nodes');
+  linkSel = linkGroup.selectAll('line'); nodeSel = nodeGroup.selectAll('g');
+}
+
+function ticked() {
+  linkSel.attr('x1', d => d.source.x).attr('y1', d => d.source.y)
+         .attr('x2', d => d.target.x).attr('y2', d => d.target.y);
+  nodeSel.attr('transform', d => `translate(${d.x},${d.y})`);
+}
+
+function savePositions() {
+  if (!sim.file || !state.graphs[sim.file]) return;
+  const pos = {};
+  sim.nodes.forEach(n => pos[n.id] = {x: n.x, y: n.y});
+  state.graphs[sim.file].positions = pos;
+  if (sim.series) Object.assign(state.seriesPos[sim.series] ??= {}, pos);
+}
+
+async function renderNetwork(token) {
+  const graph = currentGraph(), cfg = state.cfg, series = cfg.series ?? null;
+  setLabelStyle(cfg);   // this network's label size / wrapping, used by the spacing and the drawing below
+  const stepping = !!series && sim.series === series;  // moving between years of the same over-time network
+  if (sim.simulation) sim.simulation.stop();
+  sim.file = null;
+  initSVG();
+  if (stepping) g.attr('transform', d3.zoomTransform(svg.node()));  // keep the current view, then zoom smoothly
+
+  // Over-time networks: what is new compared with the year before
+  const tl = state.timeline;
+  const prev = series && tl.idx > 0 ? state.graphs[yearFile(cfg, tl.idx - 1)] : null;
+  const prevLinks = prev ? new Set(prev.links.map(e => pairKey(e.source, e.target))) : null;
+
+  sim.comm = state.colorBy === 'community' ? getCommunities(graph, state.commLevel) : null;
+  // Over-time networks start every node where it was in the year shown before; new nodes start next to a neighbour
+  const known = series ? (state.seriesPos[series] ??= {}) : null;
+  const unplaced = series ? graph.nodes.filter(n => !known[n.id]).length : (graph.positions ? 0 : graph.nodes.length);
+  const start = series ? initialPositions(graph, known) : (graph.positions ?? initialPositions(graph));
+  // Node size: the network's size attribute (papers, frequency, …) if it has one, otherwise number of connections
+  const attr = sizeAttrOf(graph);
+  const sizeOf = n => attr ? (n[attr] || 0) : graph.deg[n.id];
+  const maxSize = attr ? graph.maxSizeAttr : graph.maxDeg;
+  sim.nodeMap = {};
+  sim.nodes = graph.nodes.map(n => {
+    const o = {id: n.id, name: n.name, papers: n.papers, nodeType: n.nodeType, pubType: n.pubType, authors: n.authors, venue: n.venue, pubYear: n.pubYear, degree: graph.deg[n.id], strength: graph.str[n.id], selfW: graph.self[n.id], venueType: n.venueType, frequency: n.frequency, language: n.language, topTitle: n.topTitle,
+      size: sizeOf(n),
+      community: sim.comm ? sim.comm.map[n.id] : -1, r: 3 + 17*Math.sqrt(sizeOf(n)/maxSize),
+      isNew: !!prev && !(n.id in prev.deg),
+      x: start[n.id].x, y: start[n.id].y};
+    sim.nodeMap[n.id] = o;
+    return o;
+  });
+  sim.links = graph.links.map(e => ({source: e.source, target: e.target, weight: e.weight,
+    isNew: !!prevLinks && !prevLinks.has(pairKey(e.source, e.target))}));
+
+  const bubbles = cfg.layout === 'bubbles';
+
+  // Labels: every connected node in small networks, otherwise only the biggest nodes
+  // (bubble layouts label the biggest nodes even when they have no links)
+  const ranked = sim.nodes.filter(d => d.degree > 0 || bubbles).sort((a, b) => b.size - a.size || b.degree - a.degree);
+  if (bubbles && cfg.groupBy && cfg.labelPerGroup) {
+    // label only the biggest node(s) in each cluster
+    const perGroup = new Map();
+    ranked.forEach(d => {
+      const key = d[cfg.groupBy] || 'Other', n = perGroup.get(key) ?? 0;
+      if (n < cfg.labelPerGroup) { d.labelled = true; perGroup.set(key, n + 1); }
+    });
+  } else
+    (sim.nodes.length <= 150 ? ranked : ranked.slice(0, cfg.labelTopN ?? LABEL_TOP_N)).forEach(d => d.labelled = true);
+
+  // Bubble layout: one packed cluster per group, clusters side by side, sized to fit their nodes.
+  // A labelled node is packed as a circle big enough to hold its bubble AND its label underneath
+  // (sizes from labelHalfWidth / labelDepth, which scale with the label font size), so no label overlaps anything.
+  const packRadius = d => d.labelled
+    ? Math.hypot(labelHalfWidth(d.name), labelDepth(d.name, d.r)) + LABEL_PADDING
+    : d.r + BUBBLE_PADDING / 2;
+  sim.groups = null;
+  if (bubbles) {
+    const names = [...new Set(sim.nodes.map(d => (cfg.groupBy && d[cfg.groupBy]) || 'Other'))]
+      .sort((a, b) => sim.nodes.filter(d => (d[cfg.groupBy] || 'Other') === b).length -
+                      sim.nodes.filter(d => (d[cfg.groupBy] || 'Other') === a).length);  // biggest group first
+    // Exact circle packing (d3.packSiblings): circles never overlap. Biggest circles go in first, so they sit in the middle.
+    sim.groups = names.map(name => {
+      const members = sim.nodes.filter(d => ((cfg.groupBy && d[cfg.groupBy]) || 'Other') === name)
+        .sort((a, b) => packRadius(b) - packRadius(a));
+      const circles = members.map(d => ({r: packRadius(d), d}));
+      d3.packSiblings(circles);
+      const outer = d3.packEnclose(circles);
+      return {name, count: members.length, R: outer.r, circles, cx: outer.x, cy: outer.y};
+    });
+    // Clusters are laid out left to right, wrapping into rows so the whole picture keeps
+    // roughly the shape of the screen (many groups would otherwise make one very long row)
+    const gap = cfg.groupGap ?? 60, titleRoom = 40;
+    if (cfg.groupLayout === 'packed') {
+      // Clusters packed against each other into one round shape, biggest in the middle.
+      // Each cluster's packing circle also holds its title just above it (16px font, ≈0.6em per character).
+      const titleHalf = gr => `${gr.name} (${gr.count})`.length * 16 * 0.6 / 2 + 4;
+      const outerCircles = sim.groups.map(gr => ({gr, r: Math.hypot(titleHalf(gr), gr.R + 24) + gap / 2}))
+        .sort((a, b) => b.r - a.r);
+      d3.packSiblings(outerCircles);
+      const all = d3.packEnclose(outerCircles);
+      outerCircles.forEach(c => { c.gr.x = width / 2 + c.x - all.x; c.gr.y = height / 2 + c.y - all.y + 12; });
+    } else {
+    const area = d3.sum(sim.groups, gr => (2 * gr.R + gap) * (2 * gr.R + gap + titleRoom));
+    const rowWidth = Math.max(d3.max(sim.groups, gr => 2 * gr.R), Math.sqrt(area * width / height));
+    const rows = [];
+    sim.groups.forEach(gr => {
+      const row = rows[rows.length - 1];
+      if (row && row.w + gap + 2 * gr.R <= rowWidth) { row.items.push(gr); row.w += gap + 2 * gr.R; row.h = Math.max(row.h, 2 * gr.R); }
+      else rows.push({items: [gr], w: 2 * gr.R, h: 2 * gr.R});
+    });
+    const totalH = d3.sum(rows, r => r.h) + (gap + titleRoom) * (rows.length - 1);
+    let y = height / 2 - totalH / 2;
+    rows.forEach(row => {
+      let x = width / 2 - row.w / 2;
+      row.items.forEach(gr => { gr.x = x + gr.R; gr.y = y + row.h / 2; x += 2 * gr.R + gap; });
+      y += row.h + gap + titleRoom;
+    });
+    }
+    sim.groups.forEach((gr, i) => {
+      gr.circles.forEach(c => {
+        c.d.groupIdx = i;
+        c.d.x = gr.x + c.x - gr.cx; c.d.y = gr.y + c.y - gr.cy;
+        c.d.vx = c.d.vy = 0;
+      });
+      delete gr.circles;
+    });
+  }
+
+  // Colour by attribute (cfg.colorAttr): one colour per value, most common value first
+  sim.attrColors = null;
+  if (cfg.colorAttr) {
+    const counts = d3.rollup(sim.nodes, v => v.length, d => d[cfg.colorAttr] ?? 'Unknown');
+    sim.attrColors = [...counts].sort((a, b) => b[1] - a[1]).map(([name, count]) => ({name, count}));
+    const idx = new Map(sim.attrColors.map((c, i) => [c.name, i]));
+    sim.nodes.forEach(d => d.colorIdx = idx.get(d[cfg.colorAttr] ?? 'Unknown'));
+  }
+
+  // Labelled nodes take up as much room as their label (labelHalfWidth / labelDepth),
+  // so neighbouring nodes are pushed out of the way of the text
+  const collideRadius = d => d.labelled
+    ? Math.max(labelDepth(d.name, d.r), labelHalfWidth(d.name)) + LABEL_PADDING
+    : d.r + 2;
+
+  const big = sim.nodes.length > 1500;
+  sim.simulation = d3.forceSimulation(sim.nodes)
+    .force('link', d3.forceLink(sim.links).id(d => d.id).distance(30 * SPREAD).strength(0.25))
+    .force('charge', d3.forceManyBody().strength(-60 * SPREAD).distanceMax(250 * SPREAD).theta(big ? 1.2 : 0.9))
+    .force('x', d3.forceX(width/2).strength(0.04))
+    .force('y', d3.forceY(height/2).strength(0.04))
+    .force('collide', d3.forceCollide(collideRadius).strength(0.8).iterations(2))
+    .velocityDecay(0.45)
+    .stop();
+  if (bubbles) {   // positions come from the packing above; only keep a collision force so dragged nodes push others aside
+    sim.simulation
+      .force('link', null).force('charge', null).force('x', null).force('y', null)
+      .force('collide', d3.forceCollide(packRadius).strength(1).iterations(3));
+  }
+
+  // Nodes without a position yet: settle the layout before drawing (much faster than animating thousands of nodes).
+  // Over-time networks only need a short settle for the nodes added since the last year shown.
+  // (Bubble layouts are already packed, so they skip this.)
+  if (unplaced && !bubbles) {
+    const n = sim.nodes.length, full = n <= 1000 ? 300 : n <= 3000 ? 180 : 100;
+    const ticks = series ? Math.min(full, 30 + Math.ceil(full * unplaced / n)) : full;
+    if (!stepping || unplaced > 500) setLoading(`Laying out ${n.toLocaleString()} ${typeOf(cfg).plural}…`);
+    await new Promise(r => setTimeout(r, 30));
+    if (token !== state.loadToken) return;
+    for (let i = 0; i < ticks; i++) sim.simulation.tick();
+  }
+  if (token !== state.loadToken) return;
+  setLoading(null);
+
+  drawElements(graph);
+  ticked();
+  fitView(stepping);
+  sim.file = state.file;
+  sim.series = series;
+  sim.simulation.on('tick', ticked).alpha(series ? 0.05 : graph.positions ? 0.02 : 0.08).restart();
+
+  updateStatsUI(graph, prev);
+  updateColorUI(graph);
+  // keep a searched-for node highlighted when moving between years (if it exists that year)
+  if (state.searchTarget) sim.nodeMap[state.searchTarget] ? applySearchHighlight(state.searchTarget) : clearSearch();
+}
+
+function drawElements(graph) {
+  const nLinks = sim.links.length;
+  const linkOpacity = nLinks > 5000 ? 0.22 : nLinks > 1000 ? 0.35 : 0.5;
+  linkSel = linkGroup.selectAll('line').data(sim.links).join('line')
+    .attr('class', 'link')
+    .attr('stroke-opacity', linkOpacity)
+    .attr('stroke-width', d => graph.weighted ? 0.6 + 3.4*Math.sqrt(d.weight/graph.maxW) : 1);
+  colorLinks(false);
+  // links new this year flash green, then fade to their normal colour
+  linkSel.filter(d => d.isNew).attr('stroke', NEW_COLOR).attr('stroke-opacity', 0.9)
+    .transition().delay(900).duration(600).attr('stroke', linkStroke).attr('stroke-opacity', linkOpacity);
+
+  nodeSel = nodeGroup.selectAll('g').data(sim.nodes, d => d.id).join('g')
+    .attr('class', 'node')
+    .call(d3.drag()
+      .on('start', (e, d) => { if (!e.active) sim.simulation.alphaTarget(0.2).restart(); d.fx = d.x; d.fy = d.y; })
+      .on('drag',  (e, d) => { d.fx = e.x; d.fy = e.y; })
+      .on('end',   (e, d) => { if (!e.active) sim.simulation.alphaTarget(0); d.fx = null; d.fy = null; }));
+  nodeSel.append('circle').attr('r', d => d.r)
+    .attr('stroke', d => d.isNew ? NEW_COLOR : 'rgba(255,255,255,0.15)').attr('stroke-width', d => d.isNew ? 2 : 1);
+  colorNodes(false);
+  // nodes new this year: green outline plus a short pulse
+  nodeSel.filter(d => d.isNew).append('circle').attr('class', 'new-node-pulse').attr('r', d => d.r);
+
+  // full name below the node, one <tspan> per wrapped line
+  nodeSel.filter(d => d.labelled).append('text')
+    .attr('y', d => d.r + LS.gap)
+    .selectAll('tspan').data(d => labelLines(d.name)).join('tspan')
+      .attr('x', 0).attr('dy', (l, i) => i ? LS.lineHeight : 0).text(l => l);
+
+  // Bubble layout: a title above each cluster
+  g.selectAll('text.group-label').data(state.cfg.groupBy ? sim.groups ?? [] : []).join('text')
+    .attr('class', 'group-label').attr('text-anchor', 'middle')
+    .attr('x', d => d.x).attr('y', d => d.y - d.R - 16)
+    .text(d => `${d.name} (${d.count.toLocaleString()})`);
+
+  bindNodeInteractions();
+}
+
+// ── Node colouring ────────────────────────────────────────────────────────
+const plainNodeColor = () => PLAIN_NODE_COLOR ||
+  getComputedStyle(document.documentElement).getPropertyValue('--accent').trim() || '#6366f1';
+const degreeColor = d3.interpolateRgb(DEGREE_COLORS[0], DEGREE_COLORS[1]);
+// square root, because most nodes have few connections and a handful have very many
+const degreeFill = deg => degreeColor(Math.sqrt(deg / currentGraph().maxDeg));
+
+function nodeFill(d) {
+  if (state.colorBy === 'community') return commColor(d.community);
+  if (state.colorBy === 'degree') return degreeFill(d.degree);
+  if (d.colorIdx !== undefined) return GROUP_COLORS[d.colorIdx % GROUP_COLORS.length];
+  if (sim.groups?.length > 1 && d.groupIdx !== undefined) return GROUP_COLORS[d.groupIdx % GROUP_COLORS.length];
+  if (d.nodeType === 'Topic') return TOPIC_NODE_COLOR;
+  if (d.nodeType === 'Publication') return PAPER_NODE_COLOR;
+  return plainNodeColor();
+}
+
+function colorNodes(animate) {
+  const sel = nodeSel.select('circle');
+  (animate ? sel.transition().duration(300) : sel).attr('fill', nodeFill);
+}
+function linkStroke(d) {
+  if (state.colorBy !== 'community') return PLAIN_LINK_COLOR;
+  const a = sim.comm.map[d.source.id ?? d.source], b = sim.comm.map[d.target.id ?? d.target];
+  return a === b && a >= 0 ? commColor(a) : CROSS_LINK_COLOR;
+}
+function colorLinks(animate) {
+  (animate ? linkSel.transition().duration(300) : linkSel).attr('stroke', linkStroke);
+}
+
+// Recolour the drawn network after the dropdown or resolution slider changes
+function applyColoring() {
+  const graph = currentGraph();
+  if (!graph || !sim.file) return;
+  sim.comm = state.colorBy === 'community' ? getCommunities(graph, state.commLevel) : null;
+  sim.nodes.forEach(n => n.community = sim.comm ? sim.comm.map[n.id] : -1);
+  colorNodes(true); colorLinks(true);
+  updateColorUI(graph);
+  if (state.searchTarget) applySearchHighlight(state.searchTarget);
+}
+
+// Show the legend / controls that belong to the chosen colouring
+function updateColorUI(graph) {
+  const mode = state.colorBy;
+  document.getElementById('degree-legend').hidden = mode !== 'degree';
+  // colour-by-attribute legend (cfg.colorAttr), shown with "None"
+  const attrLegend = document.getElementById('attr-legend');
+  attrLegend.hidden = mode !== 'none' || !sim.attrColors;
+  if (!attrLegend.hidden)
+    attrLegend.innerHTML = sim.attrColors.map((c, i) =>
+      `<div class="comm-item"><div class="comm-dot" style="background:${GROUP_COLORS[i % GROUP_COLORS.length]}"></div>
+        <span class="comm-label">${esc(c.name)}</span><span class="comm-count">${c.count.toLocaleString()}</span></div>`).join('');
+  document.getElementById('comm-controls').hidden = mode !== 'community';
+  document.getElementById('row-communities').hidden = mode !== 'community';
+  if (mode === 'degree') {
+    document.getElementById('degree-bar').style.background =
+      `linear-gradient(to right, ${d3.range(0, 1.01, 0.1).map(degreeColor).join(', ')})`;
+    document.getElementById('degree-max').textContent = `${graph.maxDeg.toLocaleString()} connections`;
+  }
+  if (mode === 'community') {
+    updateCommunityLegend();
+    document.getElementById('stat-communities').textContent = sim.comm.sizes.length;
+  }
+}
+
+function fitView(animate = true) {
+  if (!sim.nodes.length) return;
+  const x0 = d3.min(sim.nodes, d => d.x - d.r), x1 = d3.max(sim.nodes, d => d.x + d.r);
+  let y0 = d3.min(sim.nodes, d => d.y - d.r);
+  const y1 = d3.max(sim.nodes, d => d.y + d.r);
+  if (sim.groups && state.cfg.groupBy) y0 = Math.min(y0, d3.min(sim.groups, gr => gr.y - gr.R - 40));   // room for cluster titles
+  const k = Math.min(2, 0.92*Math.min(width/((x1-x0) || 1), height/((y1-y0) || 1)));
+  const t = d3.zoomIdentity.translate(width/2 - k*(x0+x1)/2, height/2 - k*(y0+y1)/2).scale(k);
+  (animate ? svg.transition().duration(600) : svg).call(zoomBehavior.transform, t);
+}
+
+// Starting positions: each node starts next to an already-placed neighbour,
+// and each disconnected group is seeded somewhere around the centre.
+// known: positions to reuse (over-time networks pass where nodes were in the previous year)
+function initialPositions(graph, known = {}) {
+  const pos = {}, adj = {};
+  graph.nodes.forEach(n => { if (known[n.id]) pos[n.id] = {...known[n.id]}; });
+  graph.links.forEach(e => { (adj[e.source] ??= []).push(e.target); (adj[e.target] ??= []).push(e.source); });
+  const jitter = r => (Math.random()-.5)*r;
+  const spread = Math.min(width, height) * (graph.nodes.length > 1500 ? 0.8 : 0.45);
+  let pending = graph.nodes.filter(n => !pos[n.id]);
+  while (pending.length) {
+    const rest = pending.filter(n => {
+      const anchor = (adj[n.id] || []).find(nb => pos[nb]);
+      if (anchor) pos[n.id] = {x: pos[anchor].x + jitter(30), y: pos[anchor].y + jitter(30)};
+      return !anchor;
+    });
+    if (rest.length === pending.length) {
+      const seed = rest.shift();
+      const a = Math.random()*2*Math.PI, r = spread*Math.sqrt(Math.random());
+      pos[seed.id] = {x: width/2 + r*Math.cos(a), y: height/2 + r*Math.sin(a)};
+    }
+    pending = rest.filter(n => !pos[n.id]);
+  }
+  return pos;
+}
+
+// ── Communities UI ────────────────────────────────────────────────────────
+function updateCommunityLegend() {
+  const container = document.getElementById('community-items');
+  const {sizes, small} = sim.comm, MAX_SHOWN = 60;
+  let html = sizes.slice(0, MAX_SHOWN).map((size, c) =>
+    `<div class="comm-item"><div class="comm-dot" style="background:${commColor(c)}"></div>
+      <span class="comm-label" title="${esc(commName(c))}">${esc(commName(c))}</span><span class="comm-count">${size}</span></div>`).join('');
+  if (sizes.length > MAX_SHOWN)
+    html += `<div class="comm-item"><span class="comm-label">+ ${sizes.length - MAX_SHOWN} smaller communities</span></div>`;
+  if (small)
+    html += `<div class="comm-item"><div class="comm-dot" style="background:${SMALL_GROUP_COLOR}"></div>
+      <span class="comm-label">${esc(commName(-1))}</span><span class="comm-count">${small}</span></div>`;
+  container.innerHTML = html;
+}
+
+// ── Node interactions ─────────────────────────────────────────────────────
+function bindNodeInteractions() {
+  nodeSel
+    .on('mouseover', (event, d) => {
+      const t = document.getElementById('tooltip'), ty = typeOf(state.cfg), weighted = currentGraph().weighted;
+      t.innerHTML = `<strong>${esc(d.name)}</strong>
+        ${d.pubType ? `<span>Type of Publication: ${esc(d.pubType)}</span>` : ''}
+        ${d.authors ? `<span>Authors: ${esc(d.authors.replaceAll(';', '; '))}</span>` : ''}
+        ${d.venue ? `<span>(Normalised) Publication Venue: ${esc(d.venue)}</span>` : ''}
+        ${d.pubYear !== undefined ? `<span> Publication Year: ${d.pubYear}</span>` : ''}
+        ${d.venueType ? `<span>Venue Type: ${esc(d.venueType)}</span>` : ''}
+        ${d.frequency !== undefined && state.cfg.type !== 'terms' ? `<span>Number of Publications: ${fmt(d.frequency)}</span>` : ''}
+        ${d.topTitle ? `<span>Most Cited Publication: ${esc(d.topTitle)}</span>` : ''}
+        ${d.papers !== undefined ? `<span>Papers: ${fmt(d.papers)}</span>` : ''}
+        ${d.nodeType !== 'Publication' && ty.neighbours   // publication nodes / types without a neighbours label: no linked-nodes count
+          ? `<span>${ty.neighbours[0].toUpperCase() + ty.neighbours.slice(1)}: ${d.degree}</span>` : ''}
+        ${weighted ? `<span>Total edge weight: ${fmt(d.strength)}</span>` : ''}
+        ${d.selfW ? `<span>${ty.selfLabel}: ${fmt(d.selfW)}</span>` : ''}
+        ${state.colorBy === 'community'
+          ? `<span><span class="comm-badge" style="background:${commColor(d.community)}"></span>${esc(commName(d.community))}</span>` : ''}
+        ${d.isNew ? `<span style="color:${NEW_COLOR}">✦ New in ${state.timeline.years[state.timeline.idx]}</span>` : ''}`;
+      t.className = 'tooltip visible';
+    })
+    .on('mousemove', event => {
+      const t = document.getElementById('tooltip');
+      const r = document.getElementById('canvas-container').getBoundingClientRect();
+      t.style.left = (event.clientX - r.left + 12) + 'px';
+      t.style.top = (event.clientY - r.top - 30) + 'px';
+    })
+    .on('mouseout', () => { document.getElementById('tooltip').className = 'tooltip'; })
+    .on('click', (event, d) => { event.stopPropagation(); selectNode(d.id); });
+
+  svg.on('click', () => { if (state.searchTarget) clearSearch(); });
+}
+
+// ── Search ────────────────────────────────────────────────────────────────
+const searchInput = document.getElementById('search-input');
+const searchResultsEl = document.getElementById('search-results');
+
+searchInput.addEventListener('input', function () {
+  const q = this.value.trim();
+  if (q.length < 2) { searchResultsEl.style.display = 'none'; return; }
+  const matches = Object.values(sim.nodeMap)
+    .map(n => ({id: n.id, name: n.name, ...fuzzyMatch(q, n.name)}))
+    .filter(r => r.match)
+    .sort((a, b) => a.score - b.score)
+    .slice(0, 8);
+  if (!matches.length) { searchResultsEl.style.display = 'none'; return; }
+  searchResultsEl.innerHTML = matches.map(m =>
+    `<div class="search-result-item" data-id="${esc(m.id)}">${highlightMatch(q, m.name)}</div>`).join('');
+  searchResultsEl.style.display = 'block';
+  searchResultsEl.querySelectorAll('.search-result-item').forEach(el => {
+    el.addEventListener('click', () => {
+      selectNode(el.dataset.id);
+      searchResultsEl.style.display = 'none';
+      searchInput.value = sim.nodeMap[el.dataset.id].name;
+    });
+  });
+});
+
+searchInput.addEventListener('keydown', function (e) {
+  if (e.key === 'Escape') { searchResultsEl.style.display = 'none'; clearSearch(); }
+  if (e.key === 'Enter') { const f = searchResultsEl.querySelector('.search-result-item'); if (f) f.click(); }
+});
+
+document.addEventListener('click', e => {
+  if (!document.getElementById('search-box').contains(e.target)) searchResultsEl.style.display = 'none';
+});
+
+function selectNode(id) { state.searchTarget = id; applySearchHighlight(id); }
+
+function applySearchHighlight(id) {
+  if (!sim.nodeMap[id]) return;
+  const neighbors = new Set(), neighborLinks = new Set();
+  sim.links.forEach(l => {
+    if (l.source.id === id || l.target.id === id) {
+      neighbors.add(l.source.id === id ? l.target.id : l.source.id);
+      neighborLinks.add(l);
+    }
+  });
+  nodeSel
+    .classed('dimmed', d => d.id !== id && !neighbors.has(d.id))
+    .classed('search-highlight', d => d.id === id)
+    .classed('neighbor-highlight', d => neighbors.has(d.id) && d.id !== id);
+  linkSel
+    .classed('dimmed', d => !neighborLinks.has(d))
+    .classed('highlighted', d => neighborLinks.has(d));
+
+  const n = sim.nodeMap[id];
+  let html = `<strong>${esc(n.name)}</strong>`;
+  if (n.nodeType === 'Publication') {
+    if (n.pubType) html += `<span>Type of Publication: ${esc(n.pubType)}</span>`;
+    if (n.authors) html += `<span>Authors: ${esc(n.authors.replaceAll(';', '; '))}</span>`;
+    if (n.venue) html += `<span>(Normalised) Publication Venue: ${esc(n.venue)}</span>`;
+    if (n.pubYear !== undefined) html += `<span>Publication Year: ${n.pubYear}</span>`;
+  } else if (typeOf(state.cfg).neighbours) {
+    html += `  ·  ${neighbors.size} ${typeOf(state.cfg).neighbours}`;
+  }
+  if (n.venueType) html += `<span>Venue Type: ${esc(n.venueType)}</span>`;
+  if (n.frequency !== undefined && state.cfg.type !== 'terms') html += `<span>Number of Publications: ${fmt(n.frequency)}</span>`;
+  if (n.topTitle) html += `<span>Most Cited Publication: ${esc(n.topTitle)}</span>`;
+  document.getElementById('search-banner-text').innerHTML = html;
+  document.getElementById('search-banner').classList.add('visible');
+}
+
+
+function clearSearch() {
+  state.searchTarget = null;
+  searchInput.value = '';
+  searchResultsEl.style.display = 'none';
+  if (nodeSel) nodeSel.classed('dimmed search-highlight neighbor-highlight', false);
+  if (linkSel) linkSel.classed('dimmed highlighted', false);
+  document.getElementById('search-banner').classList.remove('visible');
+}
+
+// ── Stats ─────────────────────────────────────────────────────────────────
+function updateStatsUI(graph, prev) {
+  const s = graph.stats, set = (id, v) => document.getElementById(id).textContent = v;
+  if (state.cfg.series) {  // over-time networks: growth since the year before
+    const plus = prev ? '+' : '';
+    set('label-new-nodes', `new ${typeOf(state.cfg).plural}`);
+    set('stat-new-nodes', plus + sim.nodes.filter(d => d.isNew || !prev).length.toLocaleString());
+    set('stat-new-edges', plus + sim.links.filter(d => d.isNew || !prev).length.toLocaleString());
+  }
+  set('stat-nodes', s.n.toLocaleString());
+  set('stat-edges', s.e.toLocaleString());
+  set('stat-weight', fmt(s.totalWeight));
+  set('stat-self', s.selfLoops.toLocaleString());
+  document.getElementById('row-weight').hidden = !graph.weighted;
+  document.getElementById('row-self').hidden = !s.selfLoops;
+  set('stat-density', s.density.toFixed(4));
+  set('stat-avg-degree', s.avgDeg.toFixed(2));
+  set('stat-components', s.components.toLocaleString());
+  set('stat-largest', s.largest.toLocaleString());
+}
+
+// ── Events ────────────────────────────────────────────────────────────────
+document.getElementById('comm-slider').addEventListener('input', function () {
+  state.commLevel = parseInt(this.value);
+  document.getElementById('comm-slider-val').textContent = RESOLUTIONS[state.commLevel];
+  applyColoring();
+});
+const colorBySelect = document.getElementById('color-by');
+colorBySelect.value = state.colorBy;
+colorBySelect.addEventListener('change', () => { state.colorBy = colorBySelect.value; applyColoring(); });
+document.getElementById('btn-fit').addEventListener('click', () => fitView(true));
+
+// Year controls (over-time networks)
+document.getElementById('btn-play').addEventListener('click', () => state.timeline.playing ? stopPlay() : startPlay());
+document.getElementById('btn-next').addEventListener('click', () => { stopPlay(); showYear(state.timeline.idx + 1); });
+document.getElementById('btn-prev').addEventListener('click', () => { stopPlay(); showYear(state.timeline.idx - 1); });
+document.getElementById('year-slider').addEventListener('input', function () {
+  const idx = parseInt(this.value);  // read before stopPlay(), which resets the slider to the year on screen
+  stopPlay();
+  showYear(idx);
+});
+document.getElementById('speed-select').addEventListener('change', () => { if (state.timeline.playing) scheduleNextYear(); });
+
+window.addEventListener('resize', () => {
+  if (!sim.simulation) return;
+  const c = document.getElementById('canvas-container');
+  width = c.clientWidth; height = c.clientHeight;
+  svg.attr('viewBox', `0 0 ${width} ${height}`);
+  if (state.cfg?.layout === 'bubbles') return;   // packed clusters keep their places
+  sim.simulation.force('x', d3.forceX(width/2).strength(0.04)).force('y', d3.forceY(height/2).strength(0.04));
+  sim.simulation.alpha(0.1).restart();
+});
+
+setupUI();
+</script>
+</body>
+</html>

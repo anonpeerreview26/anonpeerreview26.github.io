@@ -1,0 +1,511 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d0" for="node" attr.name="papers" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="EUROPEAN UNION AGENCY FOR FUNDAMENTAL RIGHTS">
+      <data key="d0">1</data>
+    </node>
+    <node id="NADINE WATHEN">
+      <data key="d0">1</data>
+    </node>
+    <node id="SANDRA MCKEOWN">
+      <data key="d0">1</data>
+    </node>
+    <node id="BURKE T WARD">
+      <data key="d0">1</data>
+    </node>
+    <node id="JANICE C SIPIOR">
+      <data key="d0">1</data>
+    </node>
+    <node id="MELISSA P SCHNURR">
+      <data key="d0">1</data>
+    </node>
+    <node id="DUHITA MAHATMYA">
+      <data key="d0">1</data>
+    </node>
+    <node id="RICHARD A BASCHE">
+      <data key="d0">1</data>
+    </node>
+    <node id="NOEMÍ PEREDA">
+      <data key="d0">1</data>
+    </node>
+    <node id="AKIRA URANO">
+      <data key="d0">1</data>
+    </node>
+    <node id="PHILIPPE LIN">
+      <data key="d0">1</data>
+    </node>
+    <node id="NORIAKI HAYASHI">
+      <data key="d0">1</data>
+    </node>
+    <node id="LION GU">
+      <data key="d0">1</data>
+    </node>
+    <node id="RYAN FLORES">
+      <data key="d0">1</data>
+    </node>
+    <node id="JOEY COSTOYA">
+      <data key="d0">1</data>
+    </node>
+    <node id="KOVILA COOPAMOOTOO">
+      <data key="d0">1</data>
+    </node>
+    <node id="ROBERT S TOKUNAGA">
+      <data key="d0">1</data>
+    </node>
+    <node id="JESSE FOX">
+      <data key="d0">1</data>
+    </node>
+    <node id="MARTIE THOMPSON">
+      <data key="d0">1</data>
+    </node>
+    <node id="DEIDRA J MORRISON">
+      <data key="d0">1</data>
+    </node>
+    <node id="CHRISTINE E MURRAY">
+      <data key="d0">2</data>
+    </node>
+    <node id="EMILY C CAMPBELL">
+      <data key="d0">2</data>
+    </node>
+    <node id="SARAH TUCKER">
+      <data key="d0">1</data>
+    </node>
+    <node id="CYNTHIA SOUTHWORTH">
+      <data key="d0">1</data>
+    </node>
+    <node id="CYNTHIA FRASER">
+      <data key="d0">1</data>
+    </node>
+    <node id="JERRY FINN">
+      <data key="d0">1</data>
+    </node>
+    <node id="SHAWNDELL DAWSON">
+      <data key="d0">1</data>
+    </node>
+    <node id="MICHAEL L SULKOWSKI">
+      <data key="d0">1</data>
+    </node>
+    <node id="ERIC A STORCH">
+      <data key="d0">1</data>
+    </node>
+    <node id="JACK DEMPSEY">
+      <data key="d0">1</data>
+    </node>
+    <node id="ALLISON G DEMPSEY">
+      <data key="d0">1</data>
+    </node>
+    <node id="BEHRAM F T MISTREE">
+      <data key="d0">1</data>
+    </node>
+    <node id="CARTER JERNIGAN">
+      <data key="d0">1</data>
+    </node>
+    <node id="ALICE YICK-FLANAGAN">
+      <data key="d0">1</data>
+    </node>
+    <node id="SLOANE BURKE WINKELMAN">
+      <data key="d0">1</data>
+    </node>
+    <node id="ASHLEY D WALKER">
+      <data key="d0">1</data>
+    </node>
+    <node id="JODY OOMEN EARLY">
+      <data key="d0">1</data>
+    </node>
+    <node id="LAWRENCE CHU">
+      <data key="d0">1</data>
+    </node>
+    <node id="CASEY FIESLER">
+      <data key="d0">1</data>
+    </node>
+    <node id="JILL P DIMOND">
+      <data key="d0">1</data>
+    </node>
+    <node id="AMY BRUCKMAN">
+      <data key="d0">1</data>
+    </node>
+    <node id="AAD VAN MOORSEL">
+      <data key="d0">3</data>
+    </node>
+    <node id="GEMMA RENDELL">
+      <data key="d0">1</data>
+    </node>
+    <node id="MARTIN EMMS">
+      <data key="d0">3</data>
+    </node>
+    <node id="BUDI ARIEF">
+      <data key="d0">3</data>
+    </node>
+    <node id="PETER WRIGHT">
+      <data key="d0">1</data>
+    </node>
+    <node id="JOHN MCCARTHY">
+      <data key="d0">1</data>
+    </node>
+    <node id="RACHEL CLARKE">
+      <data key="d0">1</data>
+    </node>
+    <node id="MADELINE BALAAM">
+      <data key="d0">1</data>
+    </node>
+    <node id="EMMA SHORT">
+      <data key="d0">1</data>
+    </node>
+    <node id="CARSTEN MAPLE">
+      <data key="d0">1</data>
+    </node>
+    <node id="ANTONY BROWN">
+      <data key="d0">1</data>
+    </node>
+    <node id="SARAH KOON-MAGNIN">
+      <data key="d0">1</data>
+    </node>
+    <node id="STEVEN D HAZELWOOD">
+      <data key="d0">1</data>
+    </node>
+    <node id="MANUEL GAMEZ-GUADIX">
+      <data key="d0">2</data>
+    </node>
+    <node id="ESTHER CALVETE">
+      <data key="d0">2</data>
+    </node>
+    <node id="ERIKA BORRAJO">
+      <data key="d0">2</data>
+    </node>
+    <node id="SARA WIGDERSON">
+      <data key="d0">1</data>
+    </node>
+    <node id="MICHAEL LYNCH">
+      <data key="d0">1</data>
+    </node>
+    <node id="MARY ANNE FRANKS">
+      <data key="d0">1</data>
+    </node>
+    <node id="JANINE M ZWEIG">
+      <data key="d0">2</data>
+    </node>
+    <node id="JENNIFER YAHNER">
+      <data key="d0">2</data>
+    </node>
+    <node id="PAMELA LACHMAN">
+      <data key="d0">2</data>
+    </node>
+    <node id="MEREDITH DANK">
+      <data key="d0">2</data>
+    </node>
+    <node id="NICOLA HENRY">
+      <data key="d0">3</data>
+    </node>
+    <node id="MYRON MINN-THU-AYE">
+      <data key="d0">1</data>
+    </node>
+    <node id="AILY SHIMIZU">
+      <data key="d0">1</data>
+    </node>
+    <node id="ANITA L ALLEN">
+      <data key="d0">3</data>
+    </node>
+    <node id="NEHA KUMAR">
+      <data key="d0">1</data>
+    </node>
+    <node id="MELISSA GREGG">
+      <data key="d0">1</data>
+    </node>
+    <node id="TERESA A MILLER">
+      <data key="d0">1</data>
+    </node>
+    <node id="DELANIE WOODLOCK">
+      <data key="d0">3</data>
+    </node>
+    <node id="DALE SPENDER">
+      <data key="d0">1</data>
+    </node>
+    <node id="DANIELLE KEATS CITRON">
+      <data key="d0">3</data>
+    </node>
+    <node id="KAREN LEVY">
+      <data key="d0">1</data>
+    </node>
+    <node id="LYNN WESTBROOK">
+      <data key="d0">1</data>
+    </node>
+    <node id="SALLY HACKER">
+      <data key="d0">1</data>
+    </node>
+    <node id="JESSICA WEST">
+      <data key="d0">1</data>
+    </node>
+    <node id="RACHEL HILL">
+      <data key="d0">1</data>
+    </node>
+    <node id="ANASTASIA POWELL">
+      <data key="d0">5</data>
+    </node>
+    <node id="CYNTHIA COCKBURN">
+      <data key="d0">1</data>
+    </node>
+    <edge source="NADINE WATHEN" target="SANDRA MCKEOWN" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="BURKE T WARD" target="JANICE C SIPIOR" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="MELISSA P SCHNURR" target="DUHITA MAHATMYA" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="MELISSA P SCHNURR" target="RICHARD A BASCHE" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="DUHITA MAHATMYA" target="RICHARD A BASCHE" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="NOEMÍ PEREDA" target="MANUEL GAMEZ-GUADIX" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="NOEMÍ PEREDA" target="ESTHER CALVETE" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="NOEMÍ PEREDA" target="ERIKA BORRAJO" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="AKIRA URANO" target="PHILIPPE LIN" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="AKIRA URANO" target="NORIAKI HAYASHI" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="AKIRA URANO" target="LION GU" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="AKIRA URANO" target="RYAN FLORES" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="AKIRA URANO" target="JOEY COSTOYA" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PHILIPPE LIN" target="NORIAKI HAYASHI" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PHILIPPE LIN" target="LION GU" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PHILIPPE LIN" target="RYAN FLORES" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PHILIPPE LIN" target="JOEY COSTOYA" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="NORIAKI HAYASHI" target="LION GU" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="NORIAKI HAYASHI" target="RYAN FLORES" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="NORIAKI HAYASHI" target="JOEY COSTOYA" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="LION GU" target="RYAN FLORES" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="LION GU" target="JOEY COSTOYA" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="RYAN FLORES" target="JOEY COSTOYA" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="KOVILA COOPAMOOTOO" target="AAD VAN MOORSEL" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="KOVILA COOPAMOOTOO" target="MARTIN EMMS" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="KOVILA COOPAMOOTOO" target="BUDI ARIEF" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ROBERT S TOKUNAGA" target="JESSE FOX" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="MARTIE THOMPSON" target="DEIDRA J MORRISON" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CHRISTINE E MURRAY" target="EMILY C CAMPBELL" id="0">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="SARAH TUCKER" target="CYNTHIA SOUTHWORTH" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="SARAH TUCKER" target="CYNTHIA FRASER" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="SARAH TUCKER" target="JERRY FINN" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="SARAH TUCKER" target="SHAWNDELL DAWSON" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CYNTHIA SOUTHWORTH" target="CYNTHIA FRASER" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CYNTHIA SOUTHWORTH" target="JERRY FINN" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CYNTHIA SOUTHWORTH" target="SHAWNDELL DAWSON" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CYNTHIA FRASER" target="JERRY FINN" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CYNTHIA FRASER" target="SHAWNDELL DAWSON" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JERRY FINN" target="SHAWNDELL DAWSON" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="MICHAEL L SULKOWSKI" target="ERIC A STORCH" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="MICHAEL L SULKOWSKI" target="JACK DEMPSEY" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="MICHAEL L SULKOWSKI" target="ALLISON G DEMPSEY" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ERIC A STORCH" target="JACK DEMPSEY" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ERIC A STORCH" target="ALLISON G DEMPSEY" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JACK DEMPSEY" target="ALLISON G DEMPSEY" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="BEHRAM F T MISTREE" target="CARTER JERNIGAN" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ALICE YICK-FLANAGAN" target="SLOANE BURKE WINKELMAN" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ALICE YICK-FLANAGAN" target="ASHLEY D WALKER" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ALICE YICK-FLANAGAN" target="JODY OOMEN EARLY" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ALICE YICK-FLANAGAN" target="LAWRENCE CHU" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="SLOANE BURKE WINKELMAN" target="ASHLEY D WALKER" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="SLOANE BURKE WINKELMAN" target="JODY OOMEN EARLY" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="SLOANE BURKE WINKELMAN" target="LAWRENCE CHU" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ASHLEY D WALKER" target="JODY OOMEN EARLY" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ASHLEY D WALKER" target="LAWRENCE CHU" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JODY OOMEN EARLY" target="LAWRENCE CHU" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CASEY FIESLER" target="JILL P DIMOND" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CASEY FIESLER" target="AMY BRUCKMAN" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JILL P DIMOND" target="AMY BRUCKMAN" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="AAD VAN MOORSEL" target="GEMMA RENDELL" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="AAD VAN MOORSEL" target="MARTIN EMMS" id="0">
+      <data key="d1">3</data>
+    </edge>
+    <edge source="AAD VAN MOORSEL" target="BUDI ARIEF" id="0">
+      <data key="d1">3</data>
+    </edge>
+    <edge source="GEMMA RENDELL" target="MARTIN EMMS" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="GEMMA RENDELL" target="BUDI ARIEF" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="MARTIN EMMS" target="BUDI ARIEF" id="0">
+      <data key="d1">3</data>
+    </edge>
+    <edge source="PETER WRIGHT" target="JOHN MCCARTHY" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PETER WRIGHT" target="RACHEL CLARKE" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="PETER WRIGHT" target="MADELINE BALAAM" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JOHN MCCARTHY" target="RACHEL CLARKE" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JOHN MCCARTHY" target="MADELINE BALAAM" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="RACHEL CLARKE" target="MADELINE BALAAM" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="EMMA SHORT" target="CARSTEN MAPLE" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="EMMA SHORT" target="ANTONY BROWN" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="CARSTEN MAPLE" target="ANTONY BROWN" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="SARAH KOON-MAGNIN" target="STEVEN D HAZELWOOD" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="MANUEL GAMEZ-GUADIX" target="ESTHER CALVETE" id="0">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="MANUEL GAMEZ-GUADIX" target="ERIKA BORRAJO" id="0">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="ESTHER CALVETE" target="ERIKA BORRAJO" id="0">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="SARA WIGDERSON" target="MICHAEL LYNCH" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="MARY ANNE FRANKS" target="DANIELLE KEATS CITRON" id="0">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="JANINE M ZWEIG" target="JENNIFER YAHNER" id="0">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="JANINE M ZWEIG" target="PAMELA LACHMAN" id="0">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="JANINE M ZWEIG" target="MEREDITH DANK" id="0">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="JENNIFER YAHNER" target="PAMELA LACHMAN" id="0">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="JENNIFER YAHNER" target="MEREDITH DANK" id="0">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="PAMELA LACHMAN" target="MEREDITH DANK" id="0">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="NICOLA HENRY" target="ANASTASIA POWELL" id="0">
+      <data key="d1">3</data>
+    </edge>
+  </graph>
+</graphml>
