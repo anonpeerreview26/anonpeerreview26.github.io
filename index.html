@@ -78,6 +78,7 @@
   .stat-value { font-size: 14px; font-weight: 500; font-family: var(--mono); color: var(--text); }
   .stat-value.highlight { color: var(--accent2); }
 
+  .canvas-column { flex: 1; min-width: 0; display: flex; flex-direction: column; }   /* title strip + network */
   .canvas-container { flex: 1; position: relative; overflow: hidden; }
   #network-svg { width: 100%; height: 100%; }
 
@@ -117,6 +118,8 @@
 
   /* Timeline (cumulative networks by year) */
   .year-display { font-family: var(--mono); font-size: 40px; font-weight: 300; color: var(--accent); line-height: 1; letter-spacing: -0.02em; }
+  /* title of a static network, in a strip above the network */
+  .network-title { font-family: var(--mono); font-size: 30px; font-weight: 500; color: #498fb3; text-align: center; line-height: 1.2; padding: 14px 20px 6px; flex-shrink: 0; }
   .controls { padding: 12px 28px; border-top: 1px solid var(--border); background: var(--bg2); display: flex; align-items: center; gap: 16px; flex-wrap: wrap; flex-shrink: 0; }
   .btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
   .btn:disabled { opacity: 0.3; cursor: not-allowed; }
@@ -139,9 +142,11 @@
   </div>
   <div class="year-display" id="year-display" hidden></div>
   <div class="network-picker">
+    <a class="about-link" href="Home.html">Home</a>
     <a class="about-link" href="about.html">About</a>
-    <label for="network-select">Network</label>
-    <select id="network-select"></select>
+    <a class="about-link" href="networks.html">All Networks</a>
+    <!-- network dropdown: switch networks without going back to the Networks page -->
+    <select id="network-select" aria-label="Network"></select>
   </div>
 </header>
 
@@ -200,6 +205,9 @@
     </div>
   </div>
 
+  <div class="canvas-column">
+  <!-- title of a static network, above the drawing (over-time networks show the year in the header instead) -->
+  <div class="network-title" id="network-title" hidden></div>
   <div class="canvas-container" id="canvas-container">
     <svg id="network-svg"></svg>
     <div class="tooltip" id="tooltip"></div>
@@ -212,6 +220,7 @@
       <span class="spinner">◎</span>
       <span id="canvas-loading-text">Loading network data…</span>
     </div>
+  </div>
   </div>
 </div>
 
@@ -248,6 +257,7 @@
 // file:  GraphML file inside data/
 // group: heading the network is listed under in the dropdown
 // label: name shown in the dropdown
+// title: optional; heading shown in the middle of the header for static networks (default: the label)
 // type:  one of the keys in TYPES below (controls wording in search / tooltips)
 // note:  optional extra sentence shown under "About this network"
 // layout: optional; 'bubbles' packs nodes into one cluster per value of the node attribute named
@@ -287,20 +297,20 @@ const NETWORKS = [
   {group:'Author collaboration', file:'C_AUTHOR_network.graphml', label:'Conference papers',             type:'author'},
   {group:'Author collaboration', file:'R_AUTHOR_network.graphml', label:'Reports',                       type:'author'},
   {group:'Author collaboration', file:'B_AUTHOR_network.graphml', label:'Books & book chapters',         type:'author'},
-  {group:'Author collaboration', file:'T_AUTHOR_network.graphml', label:'Theses',                        type:'author'},
-  {group:'Author collaboration', file:'O_AUTHOR_network.graphml', label:'Other publications',            type:'author'},
-
+ 
   {group:'Country collaboration', file:'Between_Countries_network.graphml',  label:'Between countries',            type:'country'},
-  {group:'Country collaboration', file:'Single_Countries_network.graphml',   label:'Single countries',             type:'country'},
+  //{group:'Country collaboration', file:'Single_Countries_network.graphml',   label:'Single countries',             type:'country'},
   {group:'Country collaboration', file:'W_Single_Countries_network.graphml', label:'Single countries (weighted)',  type:'country'},
-  {group:'Country collaboration', file:'Intra_Countries_network.graphml',    label:'Within countries (weighted)',  type:'country',
-   note:'A country’s self-loop counts collaborations between researchers in that country (see the tooltip).'},
+  //{group:'Country collaboration', file:'Intra_Countries_network.graphml',    label:'Within countries (weighted)',  type:'country',
+   note:'A country\'s self-loop counts collaborations between researchers in that country (see the tooltip).'},
 
   {group:'Keywords', file:'KEYWORD_network.graphml',    label:'Keyword co-occurrence',            type:'keyword'},
   {group:'Keywords', file:'KEYWORD_WG_network.graphml', label:'Keyword co-occurrence (weighted)', type:'keyword'},
 
   {group:'Author collaboration over time', series:'AUTHOR_network',   label:'All publications, cumulative by year',            type:'author', note:TIMELINE_NOTE}, 
   {group:'Author collaboration over time', series:'W_AUTHOR_network', label:'All publications (weighted), cumulative by year', type:'author', note:TIMELINE_NOTE},
+
+  
 
 ];
 
@@ -747,6 +757,9 @@ function updateInfoUI() {
   document.getElementById('info-tag').textContent = (g.weighted ? 'weighted edges' : 'unweighted edges') +
     ` · size = ${sizeAttrOf(g) ?? 'connections'}`;
   searchInput.placeholder = `Search ${t.plural}...`;
+  const title = document.getElementById('network-title');
+  title.textContent = cfg.title ?? cfg.label;
+  title.hidden = !!cfg.series;           // over-time networks show the year here instead
 }
 
 // ── SVG + simulation ──────────────────────────────────────────────────────

@@ -21,12 +21,15 @@
   .header-left h1 a { color: inherit; text-decoration: none; }
   .header-left p { font-size: 12px; color: var(--text-dim); margin-top: 2px; }
   .nav-link { font-size: 11px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--text-dim); text-decoration: none; }
-  .nav-link:hover { color: var(--accent); }
+  .nav { display: flex; gap: 20px; }
+  .nav-link:hover, .nav-link.current { color: var(--accent); }
 
   main { flex: 1; width: 100%; max-width: 720px; margin: 0 auto; padding: 40px 28px 56px; }
   main h2 { font-size: 22px; font-weight: 600; color: var(--accent); margin-bottom: 20px; }
   main h3 { font-size: 15px; font-weight: 600; color: var(--text-dim); margin: 28px 0 8px; }
   main p { font-size: 14px; line-height: 1.75; margin-bottom: 14px; }
+  main ul { padding-left: 22px; margin-bottom: 14px; }
+  main li { font-size: 14px; line-height: 1.75; }
   main a { color: var(--accent); }
 
   /* Helper classes: add to any element, e.g. <p class="center"> */
@@ -43,7 +46,11 @@
     <h1><a href="index.html">TECH ABUSE RESEARCH DATABASE</a></h1>
     <p>Networks of the Tech Abuse Research Field</p>
   </div>
-  <a class="nav-link" href="index.html">← Back to networks</a>
+  <nav class="nav">
+    <a class="nav-link" href="Home.html">Home</a>
+    <a class="nav-link current" href="about.html">About</a>
+    <a class="nav-link" href="networks.html">All Networks</a>
+  </nav>
 </header>
 
 <main>
@@ -58,15 +65,17 @@
 
   <h3 class = "center"> Existing Resources </h3>
   <p> We also want to shed light on the different existing tech abuse research resources: </p>
-  <p> -	<a href="https://ipvtechbib.maynier.eu/" target="_blank">Selected Research Papers on Technology used in Intimate Partner Violence</a>; Tech Abuse Bibliography by Etienne Maynier </p>
-  <p> -	<a href ="https://www.svri.org/global-library/technology-facilitated-gbv/" target="_blank">Technology Facilitated Gender Based Violence Global Library </a> by the Sexual Violence Research Initiative (SVRI) </p>
+  <ul>
+      <li><a href="https://ipvtechbib.maynier.eu/" target="_blank">Selected Research Papers on Technology used in Intimate Partner Violence</a>; Tech Abuse Bibliography by Etienne Maynier </li>
+      <li><a href ="https://www.svri.org/global-library/technology-facilitated-gbv/" target="_blank">Technology Facilitated Gender Based Violence Global Library </a> by the Sexual Violence Research Initiative (SVRI) </li>
+  </ul>
+
+  <h3 class = "center"> Acknowledgement </h3>
+  <p> This visualisation was adapted, with permission, from the <a href="https://n0g.at/soups-network/">SOUPS Co-authorship network</a> . </p>
+  
 
 
 </main>
-
-<footer>
-  Visualisation adapted from the <a href="https://n0g.at/soups-network/" target="_blank" rel="noopener">SOUPS Co-authorship Network</a>.
-</footer>
 
 </body>
 </html>
