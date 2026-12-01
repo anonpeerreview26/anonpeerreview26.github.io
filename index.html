@@ -258,6 +258,7 @@
 // groupLayout: optional, layout:'bubbles'; 'packed' packs the clusters against each other into one
 //         round shape (biggest in the middle) instead of rows
 // groupGap: optional, layout:'bubbles'; space (px) between clusters (default 60)
+// groupTitles: optional, layout:'bubbles'; false = no title above each cluster
 // labelFontSize: optional; node label size in px for this network (default LABEL_FONT_SIZE)
 // labelWrap: optional; false = one-line labels cut to 22 characters (default LABEL_WRAP: full name on two lines)
 // series: use instead of file for a network that changes over time. The yearly files are
@@ -270,7 +271,7 @@ const NETWORKS = [
   {group: 'Current Research Habits', file:'VENUE_network.graphml',   label:'All venues',              type:'venue',
    layout:'bubbles', colorAttr:'venueType', labelTopN:15, labelFontSize:11},
   {group: 'Current Research Habits', file:'Non_Eng_Terms_network.graphml',   label:'Non-English Terms',              type:'terms',
-   layout:'bubbles', groupBy:'language', colorAttr:'language', labelPerGroup:1, groupLayout:'packed', groupGap:6, labelFontSize:11},
+   layout:'bubbles', groupBy:'theme', colorAttr:'language', labelPerGroup:0, groupLayout:'packed', groupGap:6, labelFontSize:11},
    
 
   {group:'Topics and Themes', file: 'PAPER_TOPIC_network.graphml',   label:'Publications by topic',            type:'paper_topic', labelWrap:false},
@@ -302,17 +303,17 @@ const NETWORKS = [
 
 const TYPES = {
   author:  {plural:'authors',   neighbours:'collaborators',          selfLabel:'Self-links',
-            desc:'Each node is an author (or organisation). Two authors are linked if they co-authored a publication, node size reflects the number of papers.'},
+            desc:'Each node is an author of a tech abuse publications. Two authors are linked if they co-authored a publication, and the node size reflects the number of papers an author published.'},
   country: {plural:'countries', neighbours:'partner countries',      selfLabel:'Within-country',
-            desc:'Each node is a country. Two countries are linked if researchers based in them co-authored a publication.'},
+            desc:'Each node is a affiliate country, based on authors\' public affiliation in their publiction. Two countries are linked if researchers based in them co-authored a publication.'},
   keyword: {plural:'keywords',  neighbours:'co-occurring keywords',  selfLabel:'Self-links',
-            desc:'Each node is a keyword. Two keywords are linked if they appear on the same publication.'},
+            desc:'Each node is a keyword or index term associated with a publication. Two keywords are linked if they appear on the same publication.'},
   venue:   {plural:'venues',    neighbours:null,                     selfLabel:'Self-links',   // neighbours:null = no link count in tooltip / banner
-            desc:'Each node is a publication venue; node size reflects how often the venue appears.'},
+            desc:'Each node is a publication venue; node size reflects how often the venue appears within this dataset. Journals appear blue and Conferences orange. Clicking each node tells the venue type, the number of publications represented, and it\'s most cited tech abuse publication. '},
   terms:   {plural:'terms',     neighbours:null,                     selfLabel:'Self-links',
-            desc:'Each node is a non-English term, grouped by language; node size reflects how often the term appears.'},
+            desc:'Each node is a non-English term, with the nodes grouped by theme. The different colours differentiate different languages.'},
   paper_topic: {plural:'publications and topics', neighbours:'linked publications', selfLabel:'Self-links',
-            desc:'Each node is either a publication or a research topic. A publication is linked to the topic(s) it belongs to. The default colours show topics as orange and papers as blue.'},
+            desc:'Each node is either a publication (blue) or a research topic (orange). A publication is linked to the topic it was assigned to through BERTopic Modelling.'},
 };
 
 const HIDDEN_NODES   = new Set(['---NONE---']);           // placeholder nodes to leave out
@@ -342,7 +343,7 @@ const COMM_PALETTE = [
   '#a78bfa','#fbbf24','#34d399','#60a5fa','#f87171',
   '#2dd4bf','#c084fc','#fb923c','#86efac','#f9a8d4',
 ];
-const GROUP_COLORS = ['#498fb3', '#ff7c24', '#59a14f', '#e15759', '#b07aa1', '#edc948'];  // layout:'bubbles' clusters, "None" colouring
+const GROUP_COLORS = ['#498fb3', '#ff7c24', '#59a14f', '#e15759', '#b07aa1', '#edc948', '#76b7b2', '#ff9da7', '#9c755f', '#bab0ac'];  // layout:'bubbles' clusters, "None" colouring
 const SMALL_GROUP_COLOR ='#4b5563';  // nodes in groups below MIN_COMM_SIZE
 const CROSS_LINK_COLOR  = '#475569';  // edges between two different communities
 const commColor = i => i < 0 ? SMALL_GROUP_COLOR : COMM_PALETTE[i % COMM_PALETTE.length];
@@ -433,8 +434,10 @@ function parseGraphML(xml) {
               authors: val(n, keys.node.authors),
               venue: val(n, keys.node.venue),
               venueType: val(n, keys.node.venue_type),
-              frequency: num(val(n, keys.node.count) ?? val(n, keys.node.freq)),
+              frequency: num(val(n, keys.node.count) ?? val(n, keys.node.frequency) ?? val(n, keys.node.freq)),
               language: val(n, keys.node.language),
+              theme: val(n, keys.node.theme),
+              translation: val(n, keys.node.translation),
               topTitle: val(n, keys.node.top_title),
               pubYear: num(val(n, keys.node.year)) === undefined ? undefined : Math.round(num(val(n, keys.node.year)))};
     })
@@ -807,7 +810,7 @@ async function renderNetwork(token) {
   const maxSize = attr ? graph.maxSizeAttr : graph.maxDeg;
   sim.nodeMap = {};
   sim.nodes = graph.nodes.map(n => {
-    const o = {id: n.id, name: n.name, papers: n.papers, nodeType: n.nodeType, pubType: n.pubType, authors: n.authors, venue: n.venue, pubYear: n.pubYear, degree: graph.deg[n.id], strength: graph.str[n.id], selfW: graph.self[n.id], venueType: n.venueType, frequency: n.frequency, language: n.language, topTitle: n.topTitle,
+    const o = {id: n.id, name: n.name, papers: n.papers, nodeType: n.nodeType, pubType: n.pubType, authors: n.authors, venue: n.venue, pubYear: n.pubYear, degree: graph.deg[n.id], strength: graph.str[n.id], selfW: graph.self[n.id], venueType: n.venueType, frequency: n.frequency, language: n.language, theme: n.theme, translation: n.translation, topTitle: n.topTitle,
       size: sizeOf(n),
       community: sim.comm ? sim.comm.map[n.id] : -1, r: 3 + 17*Math.sqrt(sizeOf(n)/maxSize),
       isNew: !!prev && !(n.id in prev.deg),
@@ -823,7 +826,7 @@ async function renderNetwork(token) {
   // Labels: every connected node in small networks, otherwise only the biggest nodes
   // (bubble layouts label the biggest nodes even when they have no links)
   const ranked = sim.nodes.filter(d => d.degree > 0 || bubbles).sort((a, b) => b.size - a.size || b.degree - a.degree);
-  if (bubbles && cfg.groupBy && cfg.labelPerGroup) {
+  if (bubbles && cfg.groupBy && cfg.labelPerGroup !== undefined) {   // 0 = no node labels
     // label only the biggest node(s) in each cluster
     const perGroup = new Map();
     ranked.forEach(d => {
@@ -859,12 +862,13 @@ async function renderNetwork(token) {
     if (cfg.groupLayout === 'packed') {
       // Clusters packed against each other into one round shape, biggest in the middle.
       // Each cluster's packing circle also holds its title just above it (16px font, ≈0.6em per character).
-      const titleHalf = gr => `${gr.name} (${gr.count})`.length * 16 * 0.6 / 2 + 4;
-      const outerCircles = sim.groups.map(gr => ({gr, r: Math.hypot(titleHalf(gr), gr.R + 24) + gap / 2}))
+      const titleHalf = gr => gr.name.length * 16 * 0.6 / 2 + 4;
+      const titles = cfg.groupTitles !== false;
+      const outerCircles = sim.groups.map(gr => ({gr, r: (titles ? Math.hypot(titleHalf(gr), gr.R + 24) : gr.R) + gap / 2}))
         .sort((a, b) => b.r - a.r);
       d3.packSiblings(outerCircles);
       const all = d3.packEnclose(outerCircles);
-      outerCircles.forEach(c => { c.gr.x = width / 2 + c.x - all.x; c.gr.y = height / 2 + c.y - all.y + 12; });
+      outerCircles.forEach(c => { c.gr.x = width / 2 + c.x - all.x; c.gr.y = height / 2 + c.y - all.y + (titles ? 12 : 0); });
     } else {
     const area = d3.sum(sim.groups, gr => (2 * gr.R + gap) * (2 * gr.R + gap + titleRoom));
     const rowWidth = Math.max(d3.max(sim.groups, gr => 2 * gr.R), Math.sqrt(area * width / height));
@@ -980,10 +984,10 @@ function drawElements(graph) {
       .attr('x', 0).attr('dy', (l, i) => i ? LS.lineHeight : 0).text(l => l);
 
   // Bubble layout: a title above each cluster
-  g.selectAll('text.group-label').data(state.cfg.groupBy ? sim.groups ?? [] : []).join('text')
+  g.selectAll('text.group-label').data(state.cfg.groupBy && state.cfg.groupTitles !== false ? sim.groups ?? [] : []).join('text')
     .attr('class', 'group-label').attr('text-anchor', 'middle')
     .attr('x', d => d.x).attr('y', d => d.y - d.R - 16)
-    .text(d => `${d.name} (${d.count.toLocaleString()})`);
+    .text(d => d.name);
 
   bindNodeInteractions();
 }
@@ -1058,7 +1062,7 @@ function fitView(animate = true) {
   const x0 = d3.min(sim.nodes, d => d.x - d.r), x1 = d3.max(sim.nodes, d => d.x + d.r);
   let y0 = d3.min(sim.nodes, d => d.y - d.r);
   const y1 = d3.max(sim.nodes, d => d.y + d.r);
-  if (sim.groups && state.cfg.groupBy) y0 = Math.min(y0, d3.min(sim.groups, gr => gr.y - gr.R - 40));   // room for cluster titles
+  if (sim.groups && state.cfg.groupBy && state.cfg.groupTitles !== false) y0 = Math.min(y0, d3.min(sim.groups, gr => gr.y - gr.R - 40));   // room for cluster titles
   const k = Math.min(2, 0.92*Math.min(width/((x1-x0) || 1), height/((y1-y0) || 1)));
   const t = d3.zoomIdentity.translate(width/2 - k*(x0+x1)/2, height/2 - k*(y0+y1)/2).scale(k);
   (animate ? svg.transition().duration(600) : svg).call(zoomBehavior.transform, t);
@@ -1116,6 +1120,8 @@ function bindNodeInteractions() {
         ${d.venue ? `<span>(Normalised) Publication Venue: ${esc(d.venue)}</span>` : ''}
         ${d.pubYear !== undefined ? `<span> Publication Year: ${d.pubYear}</span>` : ''}
         ${d.venueType ? `<span>Venue Type: ${esc(d.venueType)}</span>` : ''}
+        ${d.translation ? `<span>English Translation: ${esc(d.translation)}</span>` : ''}
+        ${d.language ? `<span>Language: ${esc(d.language)}</span>` : ''}
         ${d.frequency !== undefined && state.cfg.type !== 'terms' ? `<span>Number of Publications: ${fmt(d.frequency)}</span>` : ''}
         ${d.topTitle ? `<span>Most Cited Publication: ${esc(d.topTitle)}</span>` : ''}
         ${d.papers !== undefined ? `<span>Papers: ${fmt(d.papers)}</span>` : ''}
@@ -1204,6 +1210,8 @@ function applySearchHighlight(id) {
     html += `  ·  ${neighbors.size} ${typeOf(state.cfg).neighbours}`;
   }
   if (n.venueType) html += `<span>Venue Type: ${esc(n.venueType)}</span>`;
+  if (n.translation) html += `<span>English Translation: ${esc(n.translation)}</span>`;
+  if (n.language) html += `<span>Language: ${esc(n.language)}</span>`;
   if (n.frequency !== undefined && state.cfg.type !== 'terms') html += `<span>Number of Publications: ${fmt(n.frequency)}</span>`;
   if (n.topTitle) html += `<span>Most Cited Publication: ${esc(n.topTitle)}</span>`;
   document.getElementById('search-banner-text').innerHTML = html;

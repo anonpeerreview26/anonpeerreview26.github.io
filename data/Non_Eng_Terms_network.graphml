@@ -1,587 +1,867 @@
 <?xml version='1.0' encoding='utf-8'?>
 <graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
-  <key id="d1" for="node" attr.name="freq" attr.type="long" />
+  <key id="d3" for="node" attr.name="translation" attr.type="string" />
+  <key id="d2" for="node" attr.name="theme" attr.type="string" />
+  <key id="d1" for="node" attr.name="frequency" attr.type="long" />
   <key id="d0" for="node" attr.name="language" attr.type="string" />
   <graph edgedefault="undirected">
-    <node id="DIGITALE GEWALT">
-      <data key="d0">German</data>
-      <data key="d1">9</data>
-    </node>
-    <node id="CIBERACOSO">
-      <data key="d0">Spanish</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="CIBERVIOLENCIA">
-      <data key="d0">Spanish</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="CYBERGEWALT">
-      <data key="d0">German</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="VIOLENCIA DIGITAL">
-      <data key="d0">Spanish</data>
-      <data key="d1">4</data>
-    </node>
-    <node id="ONLINE-GEWALT">
-      <data key="d0">German</data>
-      <data key="d1">3</data>
-    </node>
-    <node id="CYBERGEWELD">
-      <data key="d0">Dutch</data>
-      <data key="d1">2</data>
-    </node>
-    <node id="CYBERSTALKING">
-      <data key="d0">German</data>
-      <data key="d1">2</data>
-    </node>
-    <node id="CYBERVIOLENCES CONJUGALES">
-      <data key="d0">French</data>
-      <data key="d1">2</data>
-    </node>
-    <node id="HARCÈLEMENT EN LIGNE">
-      <data key="d0">French</data>
-      <data key="d1">2</data>
-    </node>
-    <node id="VIOLENCIA DE GÉNERO ONLINE">
-      <data key="d0">Spanish</data>
-      <data key="d1">2</data>
-    </node>
-    <node id="VIOLENCIA ONLINE">
-      <data key="d0">Spanish</data>
-      <data key="d1">2</data>
-    </node>
-    <node id="VIOLENZA DIGITALE">
-      <data key="d0">Italian</data>
-      <data key="d1">2</data>
-    </node>
-    <node id="ABUSI FACILITATI DALLA TECNOLOGIA">
-      <data key="d0">Italian</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ABUSO DIGITAL NOS RELACIONAMENTOS AFETIVOSEXUAIS">
-      <data key="d0">Brazilian Portuguese</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ABUSO DIGITAL NOS RELACIONAMENTOS AMOROSOS">
-      <data key="d0">Brazilian Portuguese</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ABUSO FACILITADO PELA TECNOLOGIA">
-      <data key="d0">Portuguese</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ABUSO ÍNTIMO CIBERNÉTICO">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ABUSO MEDIADO POR LA TECNOLOGÍ­A">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ABUSO SEXUAL EN LINEAL">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ABUSO SEXUAL ONLINE">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ABUSO TECNOLÓGICO">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ACOSO DIGITAL">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ACOSO ONLINE">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ACOSO SEXUAL EN LÍNEA">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ACOSO SEXUAL ONLINE">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ACOSO TECNOLÓGICO">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="BILDBASIERTE (SEXUALISIERTE) GEWALT">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="BULLYING DIGITAL">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CIBERATAQUE">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CIBERBULLYING">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CIBERCRIMINAL">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CIBEREMBAUCAMIENTO">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CIBERHOSTIGAMIENTO">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CIBERVIGILANCIA">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CIBERVIOLÊNCIA">
-      <data key="d0">Portuguese</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CIBERVIOLENCIAS DE GÉNERO">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CONTROLE COERCITIVO FACILITADO PELA TECNOLOGIA">
-      <data key="d0">Portuguese</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CYBER ANTRANG SAATHI HINSA">
-      <data key="d0">Hindi</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CYBER APRAADH">
-      <data key="d0">Hindi</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CYBER EMBAUCAMIENTO">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CYBER HARCÈLEMENT">
-      <data key="d0">French</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CYBER NASILJE">
-      <data key="d0">Hrvatski</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CYBER VIOLENCE">
-      <data key="d0">French</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CYBER VIOLENZA DI GENERE">
-      <data key="d0">Italian</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CYBER YAUN UTPIDAN">
-      <data key="d0">Hindi</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CYBERACOSO">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CYBERHARCÈLEMENT">
-      <data key="d0">French</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CYBERVIOLENCE">
-      <data key="d0">French</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CYBERVIOLENCE SEXISTE">
-      <data key="d0">French</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CYBERVIOLENCE SEXUELLE">
-      <data key="d0">French</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="CYBER-VIOLENZA">
-      <data key="d0">Italian</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="DIGITAAL HUISELIJK GEWELD">
-      <data key="d0">Dutch</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="DIGITAAL INTRAFAMILAAL GEWELD">
-      <data key="d0">Dutch</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="DIGITAL SEX KRÆNKELSER">
-      <data key="d0">Danish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="DIGITAL VOLD">
-      <data key="d0">Danish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="DIGITALE GESCHLECHTSSPEZIFISCHE GEWALT">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="DIGITALE ORTUNG UND ÜBERWACHUNG">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="DIGITALE OVERGREB">
-      <data key="d0">Danish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="DIGITALISIERTE GESCHLECHTSSPEZIFISCHE GEWALT">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="DIGITALISIERTE GEWALT IM SOZIALEN NAHRAUM">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="DIGITALNO NASILJE">
-      <data key="d0">Hrvatski</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="DIJITAL FLÖRT ŞIDDETI">
-      <data key="d0">Turkish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="EKSPLOITASI PEREMPUAN BERBASIS TEKNOLOGI">
-      <data key="d0">Malay</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="E-VIOLENCIAS">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="EXPOSEN">
-      <data key="d0">Dutch</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="EXPOSICION INVOLUNTARIA A MATERIAL SEXUAL">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="GESCHT">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="GEWALT IM DIGITALEN RAUM">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="GEWALTDYNAMIKEN MIT DIGITALEN ASPEKTEN / MIT DIGITALEN KOMPONENTEN / UNTER EINBEZIEHUNG DIGITALER MITTEL">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="HACKEOS">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="HÆVN PORNO">
-      <data key="d0">Danish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="HASS IM NETZ">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="HASS UND HETZE IM NETZ">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="HATE SPEECH">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="IKT-GEWALT">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="INCITACIÓN A CONDUCTAS DAÑINAS">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="INTERNETSKO NASILJE">
-      <data key="d0">Hrvatski</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="KEKERASAN BERBASIS GENDER ONLINE">
-      <data key="d0">Indonesian</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="KUYALUSANA">
-      <data key="d0">Chichewa</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="LES CYBERVIOLENCES FAITES AUX FEMMES ET AUX MINORITÉS DE GENRE">
-      <data key="d0">French</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="LES CYBERVIOLENCES SEXISTES">
-      <data key="d0">French</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="MHARAPATSETSE">
-      <data key="d0">Shona</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="NÄHAT">
-      <data key="d0">Swedish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="NASILJE PUTEM INTERNETA">
-      <data key="d0">Hrvatski</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="NÄTBLOTTNING">
-      <data key="d0">Swedish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="NÄTMOBBNING">
-      <data key="d0">Swedish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="NHARADADA">
-      <data key="d0">Shona</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="NHUNDIRAMUTSIME">
-      <data key="d0">Shona</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="NKHANZA ZOCHITIKA PA MAKINA A TEKILOJE">
-      <data key="d0">Chichewa</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="NYASIRE">
-      <data key="d0">Shona</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="OKUTYOBOOLA EDEMBER LYABAKYALA KU MIKUTU GYA YINTANEETI">
-      <data key="d0">Luganda</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ONLINE HUISELIJK GEWELD">
-      <data key="d0">Dutch</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ONLINE/DIGITAAL SEKSUEEL GEWELD">
-      <data key="d0">Dutch</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ONLINE/DIGITALE SEKSUELE INTIMIDATIE">
-      <data key="d0">Dutch</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ONLINE-HASSREDE">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="ONLINE-SEXISMUS">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="PLATTFORMBASIERTE GEWALT">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="PORNO UDEN SAMTYKKE">
-      <data key="d0">Danish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="PORNO VENGANZA">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="RACHE PORNOGRAPHIE">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="RACHEPORN">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="RACHE-PORNO">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="RACHE-PORNOGRAFIE">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="SEXTING">
-      <data key="d0">French</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="SEXTING NON-CONSENSUEL">
-      <data key="d0">French</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="SEXTING SECONDAIRE">
-      <data key="d0">French</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="SEXTING SIN CONSENTIMIENTO">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="SEXTING-MISBRUIK">
-      <data key="d0">Dutch</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="SEXTORSIÓN">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="SIBER FLÖRT İSTISMARI">
-      <data key="d0">Turkish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="SIBER FLÖRT ŞIDDETI">
-      <data key="d0">Turkish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="TECHNIKGESTÜTZTE GEWALT">
-      <data key="d0">German</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="TECNOABUSO">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VAZAMENTO DE NUDES">
-      <data key="d0">Brazilian Portuguese</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VAZAMENTO NÃO CONSENTIDO DE IMAGENS ÍNTIMAS">
-      <data key="d0">Brazilian Portuguese</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENCE EN LIGNE">
-      <data key="d0">French</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENCES DIGITALES">
-      <data key="d0">French</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENCES NUMERIQUES">
-      <data key="d0">French</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENCIA (DE GENERO) FACILITADA POR TECNOLOGÍ­A">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENCIA A TRAVÉS DE LA TECNOLOGÍA">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENCIA A TRAVÉS DE LAS TIC">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENCIA CONTRA LAS MUJERES ONLINE">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENCIA DE GÉNERO EN LÍNEA (VGL)">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENCIA DE GÉNERO FACILITADA POR TECNOLOGÍA">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENCIA DE GÉNERO MEDIADA POR TECNOLOGÍA">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLÊNCIA DE GÊNERO ONLINE">
-      <data key="d0">Brazilian Portuguese</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENCIA DE PAREJA">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLÊNCIA ONLINE">
-      <data key="d0">Portuguese</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLÊNCIA POR PARCEIROS ÍNTIMOS FACILITADA PELA TECNOLOGIA">
-      <data key="d0">Portuguese</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENCIA SEXUAL DIGITAL">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENCIA USANDO LA TECNOLOGIA">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENCIAS DE GÉNERO DIGITALES">
-      <data key="d0">Spanish</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENZA DI GENERE ONLINE">
-      <data key="d0">Italian</data>
-      <data key="d1">1</data>
-    </node>
-    <node id="VIOLENZA ONLINE">
-      <data key="d0">Italian</data>
-      <data key="d1">1</data>
-    </node>
     <node id="العنف السيبراني">
       <data key="d0">Arabic</data>
       <data key="d1">1</data>
-    </node>
-    <node id="آن لائن ہراساں">
-      <data key="d0">Urdu</data>
-      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Cyber violence</data>
     </node>
     <node id="سوء اسنخدام التكنولوجيات">
       <data key="d0">Arabic</data>
       <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Misuse of technologies</data>
+    </node>
+    <node id="ABUSO DIGITAL NOS RELACIONAMENTOS AFETIVOSEXUAIS">
+      <data key="d0">Brazilian Portuguese</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Digital abuse in affective-sexual relationships</data>
+    </node>
+    <node id="ABUSO DIGITAL NOS RELACIONAMENTOS AMOROSOS">
+      <data key="d0">Brazilian Portuguese</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Digital abuse in romantic relationships</data>
+    </node>
+    <node id="VAZAMENTO DE NUDES">
+      <data key="d0">Brazilian Portuguese</data>
+      <data key="d1">1</data>
+      <data key="d2">Image-based</data>
+      <data key="d3">Leaking of nudes</data>
+    </node>
+    <node id="VAZAMENTO NÃO CONSENTIDO DE IMAGENS ÍNTIMAS">
+      <data key="d0">Brazilian Portuguese</data>
+      <data key="d1">1</data>
+      <data key="d2">Image-based</data>
+      <data key="d3">Non-consensual leaking of intimate images</data>
+    </node>
+    <node id="VIOLÊNCIA DE GÊNERO ONLINE">
+      <data key="d0">Brazilian Portuguese</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Online gender-based violence</data>
+    </node>
+    <node id="KUYALUSANA">
+      <data key="d0">Chichewa</data>
+      <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Cyberbullying / Online gossip and harassment</data>
+    </node>
+    <node id="NKHANZA ZOCHITIKA PA MAKINA A TEKILOJE">
+      <data key="d0">Chichewa</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Technology-facilitated violence / abuse</data>
     </node>
     <node id="互联网喷子">
       <data key="d0">Chinese</data>
       <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Internet troll</data>
     </node>
     <node id="人肉搜索">
       <data key="d0">Chinese</data>
       <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Doxxing (human flesh search)</data>
     </node>
     <node id="网络暴力">
       <data key="d0">Chinese</data>
       <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Cyber violence</data>
     </node>
     <node id="网络欺凌">
       <data key="d0">Chinese</data>
       <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Cyberbullying</data>
     </node>
     <node id="诽谤">
       <data key="d0">Chinese</data>
       <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Defamation / Slander</data>
     </node>
     <node id="追踪">
       <data key="d0">Chinese</data>
       <data key="d1">1</data>
+      <data key="d2">Stalking</data>
+      <data key="d3">Stalking / Tracking</data>
     </node>
     <node id="骚扰">
       <data key="d0">Chinese</data>
       <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Harassment</data>
+    </node>
+    <node id="DIGITAL SEX KRÆNKELSER">
+      <data key="d0">Danish</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Digital sexual offenses / violations</data>
+    </node>
+    <node id="DIGITAL VOLD">
+      <data key="d0">Danish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Digital violence</data>
+    </node>
+    <node id="DIGITALE OVERGREB">
+      <data key="d0">Danish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Digital abuse / assault</data>
+    </node>
+    <node id="HÆVN PORNO">
+      <data key="d0">Danish</data>
+      <data key="d1">1</data>
+      <data key="d2">Image-based</data>
+      <data key="d3">Revenge porn</data>
+    </node>
+    <node id="PORNO UDEN SAMTYKKE">
+      <data key="d0">Danish</data>
+      <data key="d1">1</data>
+      <data key="d2">Image-based</data>
+      <data key="d3">Non-consensual pornography</data>
+    </node>
+    <node id="CYBERGEWELD">
+      <data key="d0">Dutch</data>
+      <data key="d1">2</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Cyberviolence</data>
+    </node>
+    <node id="DIGITAAL HUISELIJK GEWELD">
+      <data key="d0">Dutch</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Digital domestic violence</data>
+    </node>
+    <node id="DIGITAAL INTRAFAMILAAL GEWELD">
+      <data key="d0">Dutch</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Digital intrafamilial violence</data>
+    </node>
+    <node id="EXPOSEN">
+      <data key="d0">Dutch</data>
+      <data key="d1">1</data>
+      <data key="d2">Image-based</data>
+      <data key="d3">Exposing (non-consensual sharing of intimate images)</data>
+    </node>
+    <node id="ONLINE HUISELIJK GEWELD">
+      <data key="d0">Dutch</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Online domestic violence</data>
+    </node>
+    <node id="ONLINE/DIGITAAL SEKSUEEL GEWELD">
+      <data key="d0">Dutch</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Online/digital sexual violence</data>
+    </node>
+    <node id="ONLINE/DIGITALE SEKSUELE INTIMIDATIE">
+      <data key="d0">Dutch</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Online/digital sexual harassment</data>
+    </node>
+    <node id="SEXTING-MISBRUIK">
+      <data key="d0">Dutch</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Sexting abuse</data>
+    </node>
+    <node id="CYBER HARCÈLEMENT">
+      <data key="d0">French</data>
+      <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Cyber harassment</data>
+    </node>
+    <node id="CYBER VIOLENCE">
+      <data key="d0">French</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Cyber violence</data>
+    </node>
+    <node id="CYBERVIOLENCE SEXISTE">
+      <data key="d0">French</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Sexist cyberviolence</data>
+    </node>
+    <node id="CYBERVIOLENCE SEXUELLE">
+      <data key="d0">French</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Sexual cyberviolence</data>
+    </node>
+    <node id="CYBERVIOLENCES CONJUGALES">
+      <data key="d0">French</data>
+      <data key="d1">2</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Intimate partner cyberviolence</data>
+    </node>
+    <node id="HARCÈLEMENT EN LIGNE">
+      <data key="d0">French</data>
+      <data key="d1">2</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Online harassment</data>
+    </node>
+    <node id="LES CYBERVIOLENCES FAITES AUX FEMMES ET AUX MINORITÉS DE GENRE">
+      <data key="d0">French</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Cyberviolence against women and gender minorities</data>
+    </node>
+    <node id="LES CYBERVIOLENCES SEXISTES">
+      <data key="d0">French</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Sexist cyberviolence</data>
+    </node>
+    <node id="SEXTING">
+      <data key="d0">French</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Sexting</data>
+    </node>
+    <node id="SEXTING NON-CONSENSUEL">
+      <data key="d0">French</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Non-consensual sexting</data>
+    </node>
+    <node id="SEXTING SECONDAIRE">
+      <data key="d0">French</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Secondary sexting</data>
+    </node>
+    <node id="VIOLENCE EN LIGNE">
+      <data key="d0">French</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Online violence</data>
+    </node>
+    <node id="VIOLENCES DIGITALES">
+      <data key="d0">French</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Digital violence</data>
+    </node>
+    <node id="VIOLENCES NUMERIQUES">
+      <data key="d0">French</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Digital violence</data>
+    </node>
+    <node id="BILDBASIERTE (SEXUALISIERTE) GEWALT">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Image-based</data>
+      <data key="d3">Image-based (sexualized) violence</data>
+    </node>
+    <node id="CYBERGEWALT">
+      <data key="d0">German</data>
+      <data key="d1">4</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Cyberviolence</data>
+    </node>
+    <node id="CYBERSTALKING">
+      <data key="d0">German</data>
+      <data key="d1">2</data>
+      <data key="d2">Stalking</data>
+      <data key="d3">Cyberstalking</data>
+    </node>
+    <node id="DIGITALE GESCHLECHTSSPEZIFISCHE GEWALT">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Digital gender-specific violence</data>
+    </node>
+    <node id="DIGITALE GEWALT">
+      <data key="d0">German</data>
+      <data key="d1">9</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Digital violence</data>
+    </node>
+    <node id="DIGITALE ORTUNG UND ÜBERWACHUNG">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Stalking</data>
+      <data key="d3">Digital tracking and surveillance</data>
+    </node>
+    <node id="DIGITALISIERTE GESCHLECHTSSPEZIFISCHE GEWALT">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Digitalized gender-specific violence</data>
+    </node>
+    <node id="DIGITALISIERTE GEWALT IM SOZIALEN NAHRAUM">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Digitalized violence in close social relationships</data>
+    </node>
+    <node id="GESCHT">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Gender-specific (abbreviation / truncated term)</data>
+    </node>
+    <node id="GEWALT IM DIGITALEN RAUM">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Violence in the digital space</data>
+    </node>
+    <node id="GEWALTDYNAMIKEN MIT DIGITALEN ASPEKTEN / MIT DIGITALEN KOMPONENTEN / UNTER EINBEZIEHUNG DIGITALER MITTEL">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Violence dynamics with digital aspects / with digital components / involving digital means</data>
+    </node>
+    <node id="HASS IM NETZ">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Hate</data>
+      <data key="d3">Online hate</data>
+    </node>
+    <node id="HASS UND HETZE IM NETZ">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Hate</data>
+      <data key="d3">Online hate and incitement</data>
+    </node>
+    <node id="HATE SPEECH">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Hate</data>
+      <data key="d3">Hate speech</data>
+    </node>
+    <node id="IKT GEWALT">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">ICT violence</data>
+    </node>
+    <node id="ONLINE GEWALT">
+      <data key="d0">German</data>
+      <data key="d1">3</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Online violence</data>
+    </node>
+    <node id="ONLINE HASSREDE">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Hate</data>
+      <data key="d3">Online hate speech</data>
+    </node>
+    <node id="ONLINE SEXISMUS">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Online sexism</data>
+    </node>
+    <node id="PLATTFORMBASIERTE GEWALT">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Platform-based violence</data>
+    </node>
+    <node id="RACHE PORN">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Image-based</data>
+      <data key="d3">Revenge porn</data>
+    </node>
+    <node id="RACHE PORNO">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Image-based</data>
+      <data key="d3">Revenge porn</data>
+    </node>
+    <node id="RACHE PORNOGRAFIE">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Image-based</data>
+      <data key="d3">Revenge pornography</data>
+    </node>
+    <node id="RACHE PORNOGRAPHIE">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Image-based</data>
+      <data key="d3">Revenge pornography</data>
+    </node>
+    <node id="TECHNIKGESTÜTZTE GEWALT">
+      <data key="d0">German</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Technology-assisted violence</data>
+    </node>
+    <node id="CYBER ANTRANG SAATHI HINSA">
+      <data key="d0">Hindi</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Cyber intimate partner violence</data>
+    </node>
+    <node id="CYBER APRAADH">
+      <data key="d0">Hindi</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Cybercrime</data>
+    </node>
+    <node id="CYBER YAUN UTPIDAN">
+      <data key="d0">Hindi</data>
+      <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Cyber sexual harassment</data>
+    </node>
+    <node id="CYBER NASILJE">
+      <data key="d0">Hrvatski</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Cyber violence</data>
+    </node>
+    <node id="DIGITALNO NASILJE">
+      <data key="d0">Hrvatski</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Digital violence</data>
+    </node>
+    <node id="INTERNETSKO NASILJE">
+      <data key="d0">Hrvatski</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Internet violence</data>
+    </node>
+    <node id="NASILJE PUTEM INTERNETA">
+      <data key="d0">Hrvatski</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Violence via the internet</data>
+    </node>
+    <node id="KEKERASAN BERBASIS GENDER ONLINE">
+      <data key="d0">Indonesian</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Online gender-based violence</data>
+    </node>
+    <node id="ABUSI FACILITATI DALLA TECNOLOGIA">
+      <data key="d0">Italian</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Technology-facilitated abuse</data>
+    </node>
+    <node id="CYBER VIOLENZA">
+      <data key="d0">Italian</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Cyber-violence</data>
+    </node>
+    <node id="CYBER VIOLENZA DI GENERE">
+      <data key="d0">Italian</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Gender-based cyber violence</data>
+    </node>
+    <node id="VIOLENZA DI GENERE ONLINE">
+      <data key="d0">Italian</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Online gender-based violence</data>
+    </node>
+    <node id="VIOLENZA DIGITALE">
+      <data key="d0">Italian</data>
+      <data key="d1">2</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Digital violence</data>
+    </node>
+    <node id="VIOLENZA ONLINE">
+      <data key="d0">Italian</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Online violence</data>
+    </node>
+    <node id="OKUTYOBOOLA EDEMBER LYABAKYALA KU MIKUTU GYA YINTANEETI">
+      <data key="d0">Luganda</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Violation of women's dignity on internet platforms</data>
+    </node>
+    <node id="EKSPLOITASI PEREMPUAN BERBASIS TEKNOLOGI">
+      <data key="d0">Malay</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Technology-based exploitation of women</data>
+    </node>
+    <node id="ABUSO FACILITADO PELA TECNOLOGIA">
+      <data key="d0">Portuguese</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Technology-facilitated abuse</data>
+    </node>
+    <node id="CIBERVIOLÊNCIA">
+      <data key="d0">Portuguese</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Cyberviolence</data>
+    </node>
+    <node id="CONTROLE COERCITIVO FACILITADO PELA TECNOLOGIA">
+      <data key="d0">Portuguese</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Technology-facilitated coercive control</data>
+    </node>
+    <node id="VIOLÊNCIA ONLINE">
+      <data key="d0">Portuguese</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Online violence</data>
+    </node>
+    <node id="VIOLÊNCIA POR PARCEIROS ÍNTIMOS FACILITADA PELA TECNOLOGIA">
+      <data key="d0">Portuguese</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Technology-facilitated intimate partner violence</data>
+    </node>
+    <node id="MHARAPATSETSE">
+      <data key="d0">Shona</data>
+      <data key="d1">1</data>
+      <data key="d2">Perpetrator</data>
+      <data key="d3">Harassment / Bullying</data>
+    </node>
+    <node id="NHARADADA">
+      <data key="d0">Shona</data>
+      <data key="d1">1</data>
+      <data key="d2">Perpetrator</data>
+      <data key="d3">Bullying / Harassment</data>
+    </node>
+    <node id="NHUNDIRAMUTSIME">
+      <data key="d0">Shona</data>
+      <data key="d1">1</data>
+      <data key="d2">Perpetrator</data>
+      <data key="d3">Peer pressure / Incitement / Harassment</data>
+    </node>
+    <node id="NYASIRE">
+      <data key="d0">Shona</data>
+      <data key="d1">1</data>
+      <data key="d2">Perpetrator</data>
+      <data key="d3">Mockery / Ridicule / Derision</data>
+    </node>
+    <node id="ABUSO ÍNTIMO CIBERNÉTICO">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Intimate cyber abuse</data>
+    </node>
+    <node id="ABUSO MEDIADO POR LA TECNOLOGÍ­A">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Technology-mediated abuse</data>
+    </node>
+    <node id="ABUSO SEXUAL EN LINEAL">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Online sexual abuse</data>
+    </node>
+    <node id="ABUSO SEXUAL ONLINE">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Online sexual abuse</data>
+    </node>
+    <node id="ABUSO TECNOLÓGICO">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Technological abuse</data>
+    </node>
+    <node id="ACOSO DIGITAL">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Digital harassment</data>
+    </node>
+    <node id="ACOSO ONLINE">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Online harassment</data>
+    </node>
+    <node id="ACOSO SEXUAL EN LÍNEA">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Online sexual harassment</data>
+    </node>
+    <node id="ACOSO SEXUAL ONLINE">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Online sexual harassment</data>
+    </node>
+    <node id="ACOSO TECNOLÓGICO">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Technological harassment</data>
+    </node>
+    <node id="BULLYING DIGITAL">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Stalking</data>
+      <data key="d3">Digital bullying</data>
+    </node>
+    <node id="CIBERACOSO">
+      <data key="d0">Spanish</data>
+      <data key="d1">4</data>
+      <data key="d2">Stalking</data>
+      <data key="d3">Cyberstalking / Cyberbullying</data>
+    </node>
+    <node id="CIBERATAQUE">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Cyberattack</data>
+    </node>
+    <node id="CIBERBULLYING">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Cyberbullying</data>
+    </node>
+    <node id="CIBERCRIMINAL">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Cybercriminal</data>
+    </node>
+    <node id="CIBEREMBAUCAMIENTO">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Cyber grooming / Online luring</data>
+    </node>
+    <node id="CIBERHOSTIGAMIENTO">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Stalking</data>
+      <data key="d3">Cyberstalking / Cyber harassment</data>
+    </node>
+    <node id="CIBERVIGILANCIA">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Stalking</data>
+      <data key="d3">Cybersurveillance</data>
+    </node>
+    <node id="CIBERVIOLENCIA">
+      <data key="d0">Spanish</data>
+      <data key="d1">4</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Cyberviolence</data>
+    </node>
+    <node id="CIBERVIOLENCIAS DE GÉNERO">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Gender-based cyberviolence</data>
+    </node>
+    <node id="CYBER EMBAUCAMIENTO">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Cyber grooming / Online luring</data>
+    </node>
+    <node id="CYBERACOSO">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Stalking</data>
+      <data key="d3">Cyberstalking / Cyberbullying</data>
+    </node>
+    <node id="E VIOLENCIAS">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">E-violence</data>
+    </node>
+    <node id="EXPOSICION INVOLUNTARIA A MATERIAL SEXUAL">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Image-based</data>
+      <data key="d3">Involuntary exposure to sexual material</data>
+    </node>
+    <node id="HACKEOS">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Technical</data>
+      <data key="d3">Hacking</data>
+    </node>
+    <node id="INCITACIÓN A CONDUCTAS DAÑINAS">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Incitement to harmful behaviors</data>
+    </node>
+    <node id="PORNO VENGANZA">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Image-based</data>
+      <data key="d3">Revenge porn</data>
+    </node>
+    <node id="SEXTING SIN CONSENTIMIENTO">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Sexting without consent</data>
+    </node>
+    <node id="SEXTORSIÓN">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Sextortion</data>
+    </node>
+    <node id="TECNOABUSO">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Techno-abuse</data>
+    </node>
+    <node id="VIOLENCIA (DE GENERO) FACILITADA POR TECNOLOGÍ­A">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Technology-facilitated (gender-based) violence</data>
+    </node>
+    <node id="VIOLENCIA A TRAVÉS DE LA TECNOLOGÍA">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Violence through technology</data>
+    </node>
+    <node id="VIOLENCIA A TRAVÉS DE LAS TIC">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Violence through ICT</data>
+    </node>
+    <node id="VIOLENCIA CONTRA LAS MUJERES ONLINE">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Online violence against women</data>
+    </node>
+    <node id="VIOLENCIA DE GÉNERO EN LÍNEA">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Online gender-based violence (OGBV)</data>
+    </node>
+    <node id="VIOLENCIA DE GÉNERO FACILITADA POR TECNOLOGÍA">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Technology-facilitated gender-based violence</data>
+    </node>
+    <node id="VIOLENCIA DE GÉNERO MEDIADA POR TECNOLOGÍA">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Technology-mediated gender-based violence</data>
+    </node>
+    <node id="VIOLENCIA DE GÉNERO ONLINE">
+      <data key="d0">Spanish</data>
+      <data key="d1">2</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Online gender-based violence</data>
+    </node>
+    <node id="VIOLENCIA DE PAREJA">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Intimate partner violence</data>
+    </node>
+    <node id="VIOLENCIA DIGITAL">
+      <data key="d0">Spanish</data>
+      <data key="d1">4</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Digital violence</data>
+    </node>
+    <node id="VIOLENCIA ONLINE">
+      <data key="d0">Spanish</data>
+      <data key="d1">2</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Online violence</data>
+    </node>
+    <node id="VIOLENCIA SEXUAL DIGITAL">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Digital sexual violence</data>
+    </node>
+    <node id="VIOLENCIA USANDO LA TECNOLOGIA">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Violence using technology</data>
+    </node>
+    <node id="VIOLENCIAS DE GÉNERO DIGITALES">
+      <data key="d0">Spanish</data>
+      <data key="d1">1</data>
+      <data key="d2">TFGBV</data>
+      <data key="d3">Digital gender-based violence</data>
+    </node>
+    <node id="NÄHAT">
+      <data key="d0">Swedish</data>
+      <data key="d1">1</data>
+      <data key="d2">Hate</data>
+      <data key="d3">Online hate</data>
+    </node>
+    <node id="NÄTBLOTTNING">
+      <data key="d0">Swedish</data>
+      <data key="d1">1</data>
+      <data key="d2">Sexual</data>
+      <data key="d3">Cyberflashing / Online indecent exposure</data>
+    </node>
+    <node id="NÄTMOBBNING">
+      <data key="d0">Swedish</data>
+      <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Cyberbullying</data>
+    </node>
+    <node id="DIJITAL FLÖRT ŞIDDETI">
+      <data key="d0">Turkish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Digital dating violence</data>
+    </node>
+    <node id="SIBER FLÖRT İSTISMARI">
+      <data key="d0">Turkish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Cyber dating abuse</data>
+    </node>
+    <node id="SIBER FLÖRT ŞIDDETI">
+      <data key="d0">Turkish</data>
+      <data key="d1">1</data>
+      <data key="d2">Umbrella</data>
+      <data key="d3">Cyber dating violence</data>
+    </node>
+    <node id="آن لائن ہراساں">
+      <data key="d0">Urdu</data>
+      <data key="d1">1</data>
+      <data key="d2">Harassment</data>
+      <data key="d3">Online harassment</data>
     </node>
   </graph>
 </graphml>
